@@ -396,6 +396,9 @@ public class ComicCutsceneManager : MonoBehaviour
 
         Debug.Log("Comic Cutscene Finished!");
 
+            SteamAchWatcher.instance.SetOutro();
+            SteamAchWatcher.instance.FinishStory();
+
         onCutsceneFinished?.Invoke();
     }
 

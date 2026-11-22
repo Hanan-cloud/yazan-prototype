@@ -1,51 +1,34 @@
 
 public enum AnomalyList 
 {
-   
-    ChurnStretching,
-    ChurnLeather,
-    ChurnBleeding,
-    BloodTrail,
-    ExcessMugs,
-    CushionShadow,
+    // == Tent
     DatePlate,
-    HairBraids,
-    UnclearVoices,
-    EyesOnFabric,
     NoReflection,
-    MirrorFigure,
-    FootprintsTrail,
     MabkharahSmoke,
-    CamelPeeking,
-    ObjectsMultiply,
     ChestMoving,
     LanternColor,
     MugsResize,
-    ShadowOutside,
+
+    // == Road
+    SignWrongFigure,
+    SignTurnBack,
+    SignsMultiply,
     CamelTwoHeaded,
     CamelTwistedLegs,
     CamelTaxidermy,
     CamelDeadBaby,
-    SignWrongFigure,
-    SignTurnBack,
-    SignsMultiply,
-    FaceInWell,
-    SnakeRopes,
-    WellBleeding,
-    HandsFromWell,
-    RedEyes,
-    ExcessFoxes,
+    // == General
     ShadowGrowing,
     ShadowClone,
-    TwinPlants,
-    SkyPlanet,
     CarvedTrees,
+    IdenticalPlants,
     HollowTree,
     BloodyDoll,
     StepSound,
     RavenScream,
-    Camouflaged,
-    MismatchedCreature,
+    FootprintsTrail,
+    // == Ruins
+    RedEyes,
     InfantCry
 
 

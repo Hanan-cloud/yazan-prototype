@@ -1,27 +1,32 @@
+
 using UnityEngine;
 using Steamworks;
 using System.Collections.Generic;
 
 public class SteamAch : MonoBehaviour
 {
-
     public static SteamAch instance;
 
     protected Callback<GameOverlayActivated_t> m_GameOverlayActivated;
 
- 
-
-    private void OnGameOverlayActivated(GameOverlayActivated_t pCallback)
+    public enum AchievKey
     {
-        if (pCallback.m_bActive != 0)
-        {
-            Time.timeScale = 0f;
-        }
-        else
-        {
-            Time.timeScale = 1f;
-        }
+        FinishGame,
+        AllAnomalies,
+        StoryLore,
+        NoMistake,
+        FastRun
     }
+
+    private Dictionary<AchievKey, string> Achievements = new Dictionary<AchievKey, string>()
+    {
+        { AchievKey.FinishGame,   "FINISH_GAME" },
+        { AchievKey.AllAnomalies, "DISCOVER_ALL_ANOMALIES" },
+        { AchievKey.StoryLore,    "STORY_LORE" },
+        { AchievKey.NoMistake,    "NO_MISTAKE" },
+        { AchievKey.FastRun,      "FAST_RUN" },
+    };
+
     private void Awake()
     {
         if (instance == null)
@@ -33,89 +38,104 @@ public class SteamAch : MonoBehaviour
         {
             Destroy(gameObject);
         }
-
-    }
-
-    public enum AchievKey
-    {
-        FinishGame,
-        AllAnomalies,
-        StoryLore,
-        NoMistake,
-        FastRun
     }
 
     private void Start()
     {
         if (SteamManager.Initialized)
         {
-            m_GameOverlayActivated = Callback<GameOverlayActivated_t>.Create(OnGameOverlayActivated);
-
-            //Debug.Log("SteamManager.Initialized");
-            string name = SteamFriends.GetPersonaName();
-           // Debug.Log(name);
+            m_GameOverlayActivated =
+                Callback<GameOverlayActivated_t>.Create(OnGameOverlayActivated);
         }
-        else
-        {
-           // Debug.Log("SteamManager.Initialized nooooooooo");
-        }
-
-        //SteamAPI.RunCallbacks();
-
     }
- 
-    private Dictionary<AchievKey, string> Achievements = new Dictionary<AchievKey, string>()
+
+    private void OnGameOverlayActivated(GameOverlayActivated_t callback)
     {
-            { AchievKey.FinishGame,   "FINISH_GAME" },
-            { AchievKey.AllAnomalies, "DISCOVER_ALL_ANOMALIES" },
-            { AchievKey.StoryLore,    "STORY_LORE" },
-            { AchievKey.NoMistake,    "NO_MISTAKE" },
-            { AchievKey.FastRun,      "FAST_RUN" },
-    };
-    
+        Time.timeScale = callback.m_bActive != 0 ? 0f : 1f;
+    }
 
-
- 
-
-
+    // Unlock achievement
     public void SetAchievment(AchievKey key)
     {
-        //if (!SteamManager.Initialized) return;
+        if (!SteamManager.Initialized) return;
 
-        //    Achievements.TryGetValue(key, out string achId);
-        //    SteamUserStats.GetAchievement(achId, out bool achievementCompleted);
-        //Debug.Log(achId + ": " + achievementCompleted);
+        if (!Achievements.TryGetValue(key, out string achId)) return;
 
-        //if (!achievementCompleted)
-        //{
+        if (!SteamUserStats.GetAchievement(achId, out bool achievementCompleted))
+            return;
 
-        //   bool b= SteamUserStats.SetAchievement(achId);
-        //    Debug.Log(achId +": "+ b);
+        if (achievementCompleted) return;
 
-        //    bool a=  SteamUserStats.StoreStats();
-        //    Debug.Log(achId + ": " + a);
-
-
-
-
-        //}
+        if (SteamUserStats.SetAchievement(achId))
+        {
+            SteamUserStats.StoreStats();
+        }
     }
 
+    // Check if achievement is unlocked
+    public bool IsAchieved(AchievKey key)
+    {
+        if (!SteamManager.Initialized) return false;
 
-    //public void Checkkkk(AchievKey key)
-    //{
-    //    Achievements.TryGetValue(key, out string achId);
+        if (!Achievements.TryGetValue(key, out string achId)) return false;
 
-    //    Debug.Log(achId +": " + SteamUserStats.GetAchievement(achId, out bool isUnlocked));
+        if (SteamUserStats.GetAchievement(achId, out bool isUnlocked))
+            return isUnlocked;
 
-    //}
+        return false;
+    }
 
-    //public void ClearAchievement(AchievKey key)
-    //{
-    //    Achievements.TryGetValue(key, out string achId);
-    //    SteamUserStats.ClearAchievement(achId);
-    //    SteamUserStats.StoreStats();
-    //    Debug.Log($"[Steam] Reset achievement: {achId}");
-    //}
+    // Reset one achievement
+    public void ClearAchievement(AchievKey key)
+    {
+        if (!SteamManager.Initialized) return;
 
+        if (!Achievements.TryGetValue(key, out string achId)) return;
+
+        SteamUserStats.ClearAchievement(achId);
+        SteamUserStats.StoreStats();
+    }
+
+    // Reset ALL achievements
+    [ContextMenu("Clear All Achievements")]
+    public void ClearAllAchievements()
+    {
+        if (!SteamManager.Initialized) return;
+
+        foreach (var achievement in Achievements)
+        {
+            SteamUserStats.ClearAchievement(achievement.Value);
+        }
+
+        SteamUserStats.StoreStats();
+
+        Debug.Log("[Steam] All achievements cleared.");
+    }
+
+    // Print ALL achievements and their status
+    [ContextMenu("Print All Achievements")]
+    public void PrintAllAchievements()
+    {
+        if (!SteamManager.Initialized) return;
+
+        foreach (var achievement in Achievements)
+        {
+            bool success = SteamUserStats.GetAchievement(
+                achievement.Value, out bool isUnlocked);
+
+            if (success)
+            {
+                Debug.Log(
+                    $"{achievement.Key} ({achievement.Value}): " +
+                    (isUnlocked ? "UNLOCKED" : "LOCKED")
+                );
+            }
+            else
+            {
+                Debug.LogWarning(
+                    $"Failed to retrieve achievement: {achievement.Value}"
+                );
+            }
+        }
+    }
 }

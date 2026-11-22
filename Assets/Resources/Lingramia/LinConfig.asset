@@ -47,6 +47,8 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 9d2436b94e7b94848ac494573323903f, type: 2}
     - {fileID: 11400000, guid: f1f16e4c760ad6442bcd39d0b6b47384, type: 2}
     - {fileID: 11400000, guid: 5bec6eccf3941b34590472d4179bd412, type: 2}
+    - {fileID: 11400000, guid: 96e3bf802632a9f45b2daf14fd9cc435, type: 2}
+    - {fileID: 11400000, guid: 34ea36208057fab4895e769127ad7689, type: 2}
     DefaultStartingLanguageCode: en
     LanguageOptionSaveKey: language
     AutoUpdateLocbooks: 1

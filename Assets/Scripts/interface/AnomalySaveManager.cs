@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -11,19 +12,15 @@ public class AnomalySaveManager : MonoBehaviour
     private void Awake()
     {
         if (instance == null)
-        instance = this;
+            instance = this;
         Load();
     }
 
 
-    private void Start()
-    {
-        
-    }
 
     public void Load()
     {
-     
+
         if (ES3.KeyExists(Key))
         {
             data = ES3.Load<Dictionary<string, AnomalyData>>(Key);
@@ -31,7 +28,7 @@ public class AnomalySaveManager : MonoBehaviour
         else
         {
             data = new Dictionary<string, AnomalyData>();
-            SaveAllDic( data); // first run: write an empty save
+            SaveAllDic(data); // first run: write an empty save
 
         }
 
@@ -39,12 +36,24 @@ public class AnomalySaveManager : MonoBehaviour
     }
 
 
-    public void Save(string a , AnomalyData d )
+    public void Save(string a, AnomalyData d)
     {
         data[a] = d;
         SaveAllDic(data);
+        CheckAllAnomaliesDiscovered();
 
+    }
 
+    void CheckAllAnomaliesDiscovered()
+    {
+        foreach (AnomalyList name in Enum.GetValues(typeof(AnomalyList)))
+        {
+            if (!data.TryGetValue(name.ToString(), out AnomalyData d) || !d.isDiscovered)
+                return;
+        }
+
+        if (SteamAchWatcher.instance != null)
+            SteamAchWatcher.instance.AllAnomaliesDiscovered();
     }
 
     void SaveAllDic(Dictionary<string, AnomalyData> d)
@@ -68,14 +77,14 @@ public class AnomalySaveManager : MonoBehaviour
 
 
 
-        void InitializeSaveData(string Key)
+    void InitializeSaveData(string Key)
     {
         Dictionary<string, AnomalyData> dataIni = new();
         List<string> anomalyNames = new();
 
 
 
-        for (int i = 0; i < anomalyNames.Count; i++) 
+        for (int i = 0; i < anomalyNames.Count; i++)
         {
             dataIni[anomalyNames[i]] = new AnomalyData();
 

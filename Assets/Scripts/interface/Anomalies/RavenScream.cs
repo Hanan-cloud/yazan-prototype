@@ -33,7 +33,7 @@ public class RavenScream : AnomalyBase
     {
         while (true)
         {
-            yield return new WaitForSeconds(Random.Range(4f, 6f));
+            yield return new WaitForSeconds(Random.Range(3f, 5f));
 
             screamCount++;
 

@@ -13,6 +13,8 @@ public class AudioFilterTrigger : MonoBehaviour
     [Tooltip("Optional center point. Defaults to this trigger object's position.")]
     [SerializeField] private Transform center;
 
+[Tooltip("Distance (world units) from the center where the filter is already fully cut (minFrequency).")]
+[SerializeField] private float fullCutRadius = 2f;
     private Collider2D triggerCollider;
     private Transform player;
     private readonly HashSet<Collider2D> playerColliders = new HashSet<Collider2D>();
@@ -64,7 +66,8 @@ public class AudioFilterTrigger : MonoBehaviour
         );
         float distance = Vector2.Distance(player.position, triggerCenter);
 
-        return Mathf.Clamp01(distance / Mathf.Max(maxDistance, Mathf.Epsilon));
+        float innerRadius = Mathf.Min(fullCutRadius, maxDistance);
+return Mathf.InverseLerp(innerRadius, maxDistance, distance);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -126,4 +129,10 @@ public class AudioFilterTrigger : MonoBehaviour
             environmentSounds.ResetFilterFrequency();
         }
     }
+    private void OnDrawGizmosSelected()
+{
+    Vector3 c = center != null ? center.position : transform.position;
+    Gizmos.color = Color.red;
+    Gizmos.DrawWireSphere(c, fullCutRadius);
+}
 }

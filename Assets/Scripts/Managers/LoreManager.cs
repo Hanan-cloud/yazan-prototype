@@ -160,7 +160,14 @@ public class LoreManager : MonoBehaviour
 
         ES3.Save(GetSaveKey(loreIndex), true);
 
+
+        if (AreAllLoreRead())
+        {
+            SteamAchWatcher.instance.SetReadenLore();
+            SteamAchWatcher.instance.FinishStory();
+        }
         readThisSession.Add(loreIndex);
+
 
         RefreshLoreStates();
     }
@@ -222,4 +229,14 @@ public class LoreManager : MonoBehaviour
             default: return null;
         }
     }
+
+public bool AreAllLoreRead()
+{
+    for (int i = 1; i <= LoreCount; i++)
+    {
+        if (!IsLoreRead(i))
+            return false;
+    }
+    return true;
+}
 }

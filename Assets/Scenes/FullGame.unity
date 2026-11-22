@@ -6152,7 +6152,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 13
+  anomalyName: 2
   areaName: 1
 --- !u!1 &148214243
 GameObject:
@@ -12296,7 +12296,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 23
+  anomalyName: 12
   areaName: 2
 --- !u!114 &166436780
 MonoBehaviour:
@@ -12906,7 +12906,7 @@ GameObject:
   - component: {fileID: 180051259}
   - component: {fileID: 180051258}
   m_Layer: 0
-  m_Name: Crying Sound
+  m_Name: infant Sound
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12954,7 +12954,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 44
+  anomalyName: 23
   areaName: 3
 --- !u!114 &182399496 stripped
 MonoBehaviour:
@@ -20676,7 +20676,7 @@ GameObject:
   - component: {fileID: 238305799}
   - component: {fileID: 238305798}
   m_Layer: 0
-  m_Name: Box
+  m_Name: Chest
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20724,7 +20724,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 16
+  anomalyName: 3
   areaName: 1
 --- !u!1 &239430544
 GameObject:
@@ -22727,7 +22727,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 39
+  anomalyName: 18
   areaName: 0
 --- !u!114 &295207653
 MonoBehaviour:
@@ -24114,7 +24114,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 41
+  anomalyName: 20
   areaName: 0
 --- !u!114 &322627464
 MonoBehaviour:
@@ -24835,7 +24835,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: MainMenu
+          m_StringArgument: Comic scene
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!4 &336657674
@@ -25694,7 +25694,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 40
+  anomalyName: 19
   areaName: 0
 --- !u!1 &376886636
 GameObject:
@@ -29305,30 +29305,30 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 624221720}
-  - {fileID: 238305797}
   - {fileID: 445944912}
-  - {fileID: 1023615092}
-  - {fileID: 533331145}
   - {fileID: 570342213}
   - {fileID: 147182708}
+  - {fileID: 238305797}
+  - {fileID: 533331145}
+  - {fileID: 1023615092}
   - {fileID: 781002302}
-  - {fileID: 1130663599}
-  - {fileID: 817528409}
-  - {fileID: 166436777}
-  - {fileID: 1296764810}
   - {fileID: 1249477729}
   - {fileID: 1052235785}
   - {fileID: 1250037912}
+  - {fileID: 1130663599}
+  - {fileID: 817528409}
+  - {fileID: 1296764810}
+  - {fileID: 166436777}
   - {fileID: 1191849085}
+  - {fileID: 832597614}
   - {fileID: 1587530024}
+  - {fileID: 1517676994}
+  - {fileID: 1947887517}
+  - {fileID: 2069901783}
+  - {fileID: 295207651}
+  - {fileID: 375490446}
   - {fileID: 322627461}
   - {fileID: 2116867295}
-  - {fileID: 1947887517}
-  - {fileID: 1517676994}
-  - {fileID: 2069901783}
-  - {fileID: 832597614}
-  - {fileID: 375490446}
-  - {fileID: 295207651}
   - {fileID: 1487301895}
   - {fileID: 1878262834}
   - {fileID: 180051257}
@@ -29394,7 +29394,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 6
+  anomalyName: 0
   areaName: 1
 --- !u!4 &449725554 stripped
 Transform:
@@ -32653,8 +32653,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 533331145}
-  - component: {fileID: 533331144}
   - component: {fileID: 533331143}
+  - component: {fileID: 533331144}
   m_Layer: 0
   m_Name: lanterns
   m_TagString: Untagged
@@ -32674,7 +32674,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 17
+  anomalyName: 4
   areaName: 1
 --- !u!114 &533331144
 MonoBehaviour:
@@ -33561,7 +33561,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   walkSpeed: 3.5
-  runSpeed: 8
+  runSpeed: 12
   acceleration: 10
   deceleration: 40
   breathing: {fileID: 545108344}
@@ -35049,7 +35049,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 10
+  anomalyName: 1
   areaName: 1
 --- !u!1 &572362984
 GameObject:
@@ -36120,11 +36120,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8010822248485020197, guid: 2966f4391ea074843ad5ed531e939610, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 122.789
+      value: 122.8905
       objectReference: {fileID: 0}
     - target: {fileID: 8010822248485020197, guid: 2966f4391ea074843ad5ed531e939610, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.8135
+      value: -0.9086
       objectReference: {fileID: 0}
     - target: {fileID: 8010822248485020197, guid: 2966f4391ea074843ad5ed531e939610, type: 3}
       propertyPath: m_LocalPosition.z
@@ -41219,7 +41219,7 @@ MonoBehaviour:
   m_text: Settings
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: aca84eff69882f94587b6984308149ad, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: cc66195490e02b247baa71cb55a78f13, type: 2}
+  m_sharedMaterial: {fileID: 2294857525947168270, guid: aca84eff69882f94587b6984308149ad, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -41877,7 +41877,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &728747020
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46466,7 +46466,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 21
+  anomalyName: 10
   areaName: 2
 --- !u!1 &818965838
 GameObject:
@@ -47055,7 +47055,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 33
+  anomalyName: 13
   areaName: 0
 --- !u!1 &832649472
 GameObject:
@@ -54304,7 +54304,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 18
+  anomalyName: 5
   areaName: 1
 --- !u!1 &1025900290
 GameObject:
@@ -56278,7 +56278,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 25
+  anomalyName: 7
   areaName: 2
 --- !u!1001 &1055009945
 PrefabInstance:
@@ -59074,7 +59074,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 20
+  anomalyName: 9
   areaName: 2
 --- !u!114 &1130663602
 MonoBehaviour:
@@ -63840,7 +63840,7 @@ GameObject:
   - component: {fileID: 1249477731}
   - component: {fileID: 1249477730}
   m_Layer: 0
-  m_Name: Camel Road Sign
+  m_Name: Camel Road Wrong Sign
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -63889,7 +63889,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 24
+  anomalyName: 6
   areaName: 2
 --- !u!1 &1250037911
 GameObject:
@@ -63936,7 +63936,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 26
+  anomalyName: 8
   areaName: 2
 --- !u!114 &1250037915
 MonoBehaviour:
@@ -64436,6 +64436,7 @@ MonoBehaviour:
   environmentSounds: {fileID: 865278734}
   minFrequency: 5000
   center: {fileID: 1335536107}
+  fullCutRadius: 2
 --- !u!1 &1260391760
 GameObject:
   m_ObjectHideFlags: 0
@@ -65913,7 +65914,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 22
+  anomalyName: 11
   areaName: 2
 --- !u!114 &1296764813
 MonoBehaviour:
@@ -67284,7 +67285,7 @@ MonoBehaviour:
   m_text: Stop
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: aca84eff69882f94587b6984308149ad, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: cc66195490e02b247baa71cb55a78f13, type: 2}
+  m_sharedMaterial: {fileID: 2294857525947168270, guid: aca84eff69882f94587b6984308149ad, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -76867,7 +76868,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 37
+  anomalyName: 15
   areaName: 0
 --- !u!1 &1519227854
 GameObject:
@@ -79662,7 +79663,7 @@ GameObject:
   - component: {fileID: 1587530025}
   - component: {fileID: 1587530023}
   m_Layer: 0
-  m_Name: Ano OppositeClone
+  m_Name: OppositeClone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -79710,7 +79711,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 34
+  anomalyName: 14
   areaName: 0
 --- !u!1 &1592479421
 GameObject:
@@ -96237,7 +96238,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1828540477
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -98088,7 +98089,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 31
+  anomalyName: 22
   areaName: 3
 --- !u!1 &1879331017
 GameObject:
@@ -101799,7 +101800,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 35
+  anomalyName: 16
   areaName: 0
 --- !u!114 &1947887520
 MonoBehaviour:
@@ -103829,7 +103830,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 8a7be74d657c57944b0e60abe511cc2b, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 0.505
+  m_Volume: 0.26
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -106957,7 +106958,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 38
+  anomalyName: 17
   areaName: 0
 --- !u!1 &2070968939
 GameObject:
@@ -109102,7 +109103,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9954facc3ff868340a4716c0c8b76a02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnomalyNameSetter
-  anomalyName: 12
+  anomalyName: 21
   areaName: 0
 --- !u!114 &2117826159 stripped
 MonoBehaviour:
@@ -110971,11 +110972,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8010822248485020197, guid: 2966f4391ea074843ad5ed531e939610, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 122.914505
+      value: 123.016
       objectReference: {fileID: 0}
     - target: {fileID: 8010822248485020197, guid: 2966f4391ea074843ad5ed531e939610, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.7059
+      value: -0.801
       objectReference: {fileID: 0}
     - target: {fileID: 8010822248485020197, guid: 2966f4391ea074843ad5ed531e939610, type: 3}
       propertyPath: m_LocalPosition.z

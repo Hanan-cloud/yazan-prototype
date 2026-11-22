@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AHAKuo.Signalia.LocalizationStandalone.Internal.TextStyle
   languageCode: ar
   paragraphStyle: MenuTitle
-  font: {fileID: 11400000, guid: e3ab42e8fdf23ac49b9da5a0f1545e3a, type: 2}
+  font: {fileID: 11400000, guid: a3175a74772c57f428c4cf96174c72b8, type: 2}
   materialOverride: {fileID: 0}
   formattingOptions: 1
   enableRTL: 1

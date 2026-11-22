@@ -42,7 +42,7 @@ public class ResetPoint : MonoBehaviour
                    // Debug.Log("n=10");
                     GameManager.Instance.NailsReset();
                     OnNailsReset?.Invoke();
-
+                    SteamAchWatcher.instance.PlayerMistake();
                     AnomallyManager.Instance.ResetAnomaly();
 
 

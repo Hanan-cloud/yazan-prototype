@@ -62,7 +62,10 @@ public class GameManager : MonoBehaviour
 
         if (nails == 0) { 
         
-        onNailFinish?.Invoke();
+
+            SteamAchWatcher.instance.CheckOnEndAch();
+
+            onNailFinish?.Invoke();
         }
 
      
