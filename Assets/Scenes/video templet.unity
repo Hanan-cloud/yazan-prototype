@@ -1074,7 +1074,7 @@ MonoBehaviour:
   - shot: {fileID: 32900000, guid: cfc33d45d6cd1974bb0ed5c3e1020954, type: 3}
     loopShot: {fileID: 32900000, guid: 080de648c68f7654eaead12d5c9cbf6d, type: 3}
     numberOfTexts: 1
-  - shot: {fileID: 32900000, guid: b94e418f79ac3de4db4779e8980cc53a, type: 3}
+  - shot: {fileID: 32900000, guid: 2178aa902485954468a45540a78b153a, type: 3}
     loopShot: {fileID: 32900000, guid: f289cfe797a7f744a9d0e3fad8075469, type: 3}
     numberOfTexts: 1
   - shot: {fileID: 32900000, guid: fa4301f44ba1e9a4ca2d22362ce83c58, type: 3}

@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5bc60cef16fb84a239e422cb0e81cb8d, type: 3}
-  m_Name: New_Intro
+  m_Name: Story
   m_EditorClassIdentifier: Assembly-CSharp::AHAKuo.Signalia.LocalizationStandalone.Internal.LocBook
   locbookFile: {fileID: 102900000, guid: c2c1fbdf2d4c4054e8b796ed59b47592, type: 3}
   pages:
@@ -912,6 +912,53 @@ MonoBehaviour:
         value: "Torw\xE4chter: \"Die Puppe wei\xDF es \u2026 vertrau dem, was sie
           dir zeigt. Aber denk daran: Die Puppe selbst k\xF6nnte eine Anomalie sein.
           Geh jetzt \u2026 Ich werde hier sein.\u201C"
+      aliases: []
+  - pageId: Outro Scene
+    aboutPage: New Page
+    entries:
+    - key: Comic_1
+      originalValue: New Field
+      variants:
+      - languageCode: en
+        value: test
+      - languageCode: jp
+        value: 
+      - languageCode: ar
+        value: 
+      aliases: []
+    - key: Comic_2
+      originalValue: New Field
+      variants:
+      - languageCode: en
+        value: test2
+      - languageCode: jp
+        value: 
+      - languageCode: ar
+        value: 
+      aliases: []
+    - key: Comic_3
+      originalValue: New Field
+      variants:
+      - languageCode: en
+        value: test
+      - languageCode: jp
+        value: 
+      - languageCode: ar
+        value: 
+      - languageCode: new
+        value: 
+      aliases: []
+    - key: Comic_4
+      originalValue: New Field
+      variants:
+      - languageCode: en
+        value: test4
+      - languageCode: jp
+        value: 
+      - languageCode: ar
+        value: 
+      - languageCode: new
+        value: 
       aliases: []
   audioPages: []
   imagePages: []

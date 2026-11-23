@@ -1,6 +1,8 @@
 
 using UnityEngine;
 using DG.Tweening;
+using UnityEngine.SceneManagement;
+using UnityEngine.Events;
 
 public class CreditsScroll : MonoBehaviour
 {
@@ -10,7 +12,7 @@ public class CreditsScroll : MonoBehaviour
     [Header("Scroll Settings")]
     [SerializeField] private float duration = 40f;
     [SerializeField] private float extraDistance = 500f;
-
+    [SerializeField] private UnityEvent onCreditsFinished;
     private Vector2 startPosition;
     private Tween scrollTween;
 
@@ -18,6 +20,11 @@ public class CreditsScroll : MonoBehaviour
     {
         if (creditsText != null)
             startPosition = creditsText.anchoredPosition;
+
+            if(SceneManager.GetActiveScene().name == "Credits")
+            {
+                OpenCredits();
+            }
     }
 
     public void OpenCredits()
@@ -37,7 +44,10 @@ public class CreditsScroll : MonoBehaviour
             .DOAnchorPosY(startPosition.y + distance, duration)
             .SetDelay(2f)
             .SetEase(Ease.Linear)
-            .SetUpdate(true);
+            .SetUpdate(true).OnComplete(() =>
+            {
+                onCreditsFinished?.Invoke();
+            });
     }
 
     public void CloseCredits()

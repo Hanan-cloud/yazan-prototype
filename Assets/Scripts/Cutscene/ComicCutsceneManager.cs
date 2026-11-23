@@ -1,31 +1,45 @@
 
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
 using TMPro;
 using DG.Tweening;
+using AHAKuo.Signalia.LocalizationStandalone.Internal;
 
 public class ComicCutsceneManager : MonoBehaviour
 {
     [Header("Pages")]
     [SerializeField] private List<ComicPage> pages = new List<ComicPage>();
 
-    [Header("Text")]
+    [Header("Localization")]
     [SerializeField] private TextMeshProUGUI textDisplay;
+    [SerializeField] private string textKey = "Comic_";
 
-    [Header("Image Animation")]
+    private SimpleLocalizedText simpleText;
+
+    [Header("Sprite Animation")]
     [SerializeField] private float imageFadeDuration = 0.5f;
     [SerializeField] private float imageDelay = 0.3f;
 
-    [Header("Page Transition")]
+    [Header("Image Fade In")]
+    [SerializeField] private Ease imageFadeInEase = Ease.OutQuad;
+
+    [Header("Image Fade Out")]
     [SerializeField] private float pageFadeOutDuration = 0.5f;
+    [SerializeField] private Ease imageFadeOutEase = Ease.InQuad;
 
     [Header("Text Animation")]
     [SerializeField] private float textFadeDuration = 0.25f;
 
     [Header("Events")]
     public UnityEvent onCutsceneFinished;
+
+    // Events for ComicInput
+    public event Action OnPageStarted;
+    public event Action OnPageReady;
+    public event Action OnPageTransitionStarted;
 
     // Current State
     private int currentPageIndex = -1;
@@ -34,18 +48,25 @@ public class ComicCutsceneManager : MonoBehaviour
     private bool isTransitioning = false;
     private bool waitingForInput = false;
 
-    // Store original image scales
-    private Dictionary<Transform, Vector3> originalScales =
-        new Dictionary<Transform, Vector3>();
+    private void Awake()
+    {
+        if (textDisplay != null)
+            simpleText = textDisplay.GetComponent<SimpleLocalizedText>();
 
+        if (simpleText == null)
+        {
+            Debug.LogError(
+                "SimpleLocalizedText component is missing from Text Display.",
+                this
+            );
+        }
+    }
 
     private void Start()
     {
         InitializeCutscene();
-
         StartCoroutine(PlayPageRoutine(0));
     }
-
 
     #region Initialization
 
@@ -56,14 +77,7 @@ public class ComicCutsceneManager : MonoBehaviour
             if (page == null || page.images == null)
                 continue;
 
-            if (page.images.Count > 5)
-            {
-                Debug.LogWarning(
-                    "Comic Page contains more than 5 images. Only the first 5 will be used."
-                );
-            }
-
-            int count = Mathf.Min(page.images.Count, 5);
+            int count = page.images.Count;
 
             for (int i = 0; i < count; i++)
             {
@@ -72,36 +86,15 @@ public class ComicCutsceneManager : MonoBehaviour
                 if (image == null || image.spriteRenderer == null)
                     continue;
 
-                SpriteRenderer sprite = image.spriteRenderer;
-
-                // Store original scale
-                if (!originalScales.ContainsKey(sprite.transform))
-                {
-                    originalScales.Add(
-                        sprite.transform,
-                        sprite.transform.localScale
-                    );
-                }
-
-                // Hide image
-                SetSpriteAlpha(sprite, 0);
-
-                // Reset scale
-                sprite.transform.localScale =
-                    originalScales[sprite.transform];
+                SetSpriteAlpha(image.spriteRenderer, 0);
             }
         }
 
-        // Hide text
         if (textDisplay != null)
-        {
             SetTextAlpha(0);
-            textDisplay.text = "";
-        }
     }
 
     #endregion
-
 
     #region Page Animation
 
@@ -110,7 +103,8 @@ public class ComicCutsceneManager : MonoBehaviour
         isTransitioning = true;
         waitingForInput = false;
 
-        // Check if cutscene is finished
+        OnPageStarted?.Invoke();
+
         if (pageIndex >= pages.Count)
         {
             FinishCutscene();
@@ -129,9 +123,11 @@ public class ComicCutsceneManager : MonoBehaviour
         currentPageIndex = pageIndex;
         currentTextIndex = 0;
 
-        int imageCount = Mathf.Min(page.images.Count, 5);
+        int imageCount = page.images != null
+            ? page.images.Count
+            : 0;
 
-        // Show images one by one
+        // Show sprites one by one
         for (int i = 0; i < imageCount; i++)
         {
             ComicImage image = page.images[i];
@@ -145,24 +141,28 @@ public class ComicCutsceneManager : MonoBehaviour
                 yield return new WaitForSeconds(imageDelay);
         }
 
-        // Show first text
-        if (page.texts != null && page.texts.Count > 0)
+        // Show first localized text
+        if (page.numberOfTexts > 0)
         {
-            ShowText(0);
+            SetCurrentText();
 
             if (textDisplay != null)
                 yield return FadeText(1).WaitForCompletion();
 
             waitingForInput = true;
             isTransitioning = false;
+
+            OnPageReady?.Invoke();
         }
         else
         {
-            // No texts: automatically move to next page
-            yield return GoToNextPageRoutine();
+            // No texts: wait for player input
+            waitingForInput = true;
+            isTransitioning = false;
+
+            OnPageReady?.Invoke();
         }
     }
-
 
     private IEnumerator ShowImage(ComicImage image)
     {
@@ -170,75 +170,60 @@ public class ComicCutsceneManager : MonoBehaviour
 
         SetSpriteAlpha(sprite, 0);
 
-        Sequence sequence = DOTween.Sequence();
+        Tween tween = DOTween.To(
+            () => sprite.color.a,
+            value => SetSpriteAlpha(sprite, value),
+            1f,
+            imageFadeDuration
+        ).SetEase(imageFadeInEase);
 
-        // Fade In
-        sequence.Join(
-            DOTween.To(
-                () => sprite.color.a,
-                value => SetSpriteAlpha(sprite, value),
-                1f,
-                imageFadeDuration
-            )
-        );
-
-        // Zoom In
-        if (image.enableZoom)
-        {
-            Vector3 originalScale = originalScales[sprite.transform];
-
-            Vector3 targetScale =
-                originalScale * image.zoomScale;
-
-            sequence.Join(
-                sprite.transform
-                    .DOScale(targetScale, image.zoomDuration)
-                    .SetEase(image.zoomEase)
-            );
-        }
-
-        yield return sequence.WaitForCompletion();
+        yield return tween.WaitForCompletion();
     }
 
     #endregion
 
+    #region Next Input
 
-    #region Next Button
-
-    // Connect this function to your UI Button
     public void Next()
+{
+    if (!waitingForInput || isTransitioning)
+        return;
+
+    ComicPage page = pages[currentPageIndex];
+
+    if (page == null)
+        return;
+
+    waitingForInput = false;
+    isTransitioning = true;
+
+    // No texts: Next moves directly to the next page
+    if (page.numberOfTexts <= 0)
     {
-        if (!waitingForInput || isTransitioning)
-            return;
-
-        waitingForInput = false;
-        isTransitioning = true;
-
-        ComicPage page = pages[currentPageIndex];
-
-        // Check if there are more texts
-        if (currentTextIndex < page.texts.Count - 1)
-        {
-            StartCoroutine(ShowNextTextRoutine());
-        }
-        else
-        {
-            // All texts finished
-            StartCoroutine(GoToNextPageRoutine());
-        }
+        StartCoroutine(GoToNextPageRoutine());
+        return;
     }
 
-
+    // Check if there are more texts
+    if (currentTextIndex < page.numberOfTexts - 1)
+    {
+        StartCoroutine(ShowNextTextRoutine());
+    }
+    else
+    {
+        StartCoroutine(GoToNextPageRoutine());
+    }
+}
     private IEnumerator ShowNextTextRoutine()
     {
         // Fade out current text
         if (textDisplay != null)
             yield return FadeText(0).WaitForCompletion();
 
-        // Move to next text
         currentTextIndex++;
 
-        ShowText(currentTextIndex);
+        // Load next localized text
+        SetCurrentText();
 
         // Fade in next text
         if (textDisplay != null)
@@ -250,6 +235,29 @@ public class ComicCutsceneManager : MonoBehaviour
 
     #endregion
 
+    #region Localization
+
+    private void SetCurrentText()
+    {
+        if (simpleText == null)
+            return;
+
+        int keyIndex = 1;
+
+        // Calculate the first key index of the current page
+        for (int i = 0; i < currentPageIndex; i++)
+        {
+            if (pages[i] != null)
+                keyIndex += Mathf.Max(0, pages[i].numberOfTexts);
+        }
+
+        // Add current text index
+        keyIndex += currentTextIndex;
+
+        simpleText.SetKey(textKey + keyIndex);
+    }
+
+    #endregion
 
     #region Page Transition
 
@@ -258,13 +266,13 @@ public class ComicCutsceneManager : MonoBehaviour
         isTransitioning = true;
         waitingForInput = false;
 
+        OnPageTransitionStarted?.Invoke();
+
         // Fade out text
         if (textDisplay != null && textDisplay.color.a > 0)
-        {
             yield return FadeText(0).WaitForCompletion();
-        }
 
-        // Fade out all current page images
+        // Fade out current page sprites
         if (currentPageIndex >= 0 &&
             currentPageIndex < pages.Count)
         {
@@ -274,7 +282,6 @@ public class ComicCutsceneManager : MonoBehaviour
                 yield return FadeOutPage(page);
         }
 
-        // Start next page
         int nextPageIndex = currentPageIndex + 1;
 
         if (nextPageIndex >= pages.Count)
@@ -286,12 +293,14 @@ public class ComicCutsceneManager : MonoBehaviour
         yield return PlayPageRoutine(nextPageIndex);
     }
 
-
     private IEnumerator FadeOutPage(ComicPage page)
     {
+        if (page.images == null)
+            yield break;
+
         Sequence sequence = DOTween.Sequence();
 
-        int imageCount = Mathf.Min(page.images.Count, 5);
+        int imageCount = page.images.Count;
 
         for (int i = 0; i < imageCount; i++)
         {
@@ -302,27 +311,14 @@ public class ComicCutsceneManager : MonoBehaviour
 
             SpriteRenderer sprite = image.spriteRenderer;
 
-            // Fade Out
             sequence.Join(
                 DOTween.To(
                     () => sprite.color.a,
                     value => SetSpriteAlpha(sprite, value),
                     0f,
                     pageFadeOutDuration
-                )
+                ).SetEase(imageFadeOutEase)
             );
-
-            // Restore original scale
-            if (originalScales.TryGetValue(
-                sprite.transform, out Vector3 originalScale))
-            {
-                sequence.Join(
-                    sprite.transform.DOScale(
-                        originalScale,
-                        pageFadeOutDuration
-                    )
-                );
-            }
         }
 
         if (sequence.Duration() > 0)
@@ -331,19 +327,7 @@ public class ComicCutsceneManager : MonoBehaviour
 
     #endregion
 
-
-    #region Text
-
-    private void ShowText(int index)
-    {
-        if (textDisplay == null)
-            return;
-
-        ComicPage page = pages[currentPageIndex];
-
-        textDisplay.text = page.texts[index];
-    }
-
+    #region Text Animation
 
     private Tween FadeText(float targetAlpha)
     {
@@ -358,7 +342,6 @@ public class ComicCutsceneManager : MonoBehaviour
         );
     }
 
-
     private void SetTextAlpha(float alpha)
     {
         if (textDisplay == null)
@@ -372,12 +355,9 @@ public class ComicCutsceneManager : MonoBehaviour
 
     #endregion
 
-
     #region Helpers
 
-    private void SetSpriteAlpha(
-        SpriteRenderer sprite,
-        float alpha)
+    private void SetSpriteAlpha(SpriteRenderer sprite, float alpha)
     {
         if (sprite == null)
             return;
@@ -388,7 +368,6 @@ public class ComicCutsceneManager : MonoBehaviour
         sprite.color = color;
     }
 
-
     private void FinishCutscene()
     {
         waitingForInput = false;
@@ -396,25 +375,29 @@ public class ComicCutsceneManager : MonoBehaviour
 
         Debug.Log("Comic Cutscene Finished!");
 
-            SteamAchWatcher.instance.SetOutro();
-            SteamAchWatcher.instance.FinishStory();
+        SteamAchWatcher.instance.SetOutro();
+        SteamAchWatcher.instance.FinishStory();
 
         onCutsceneFinished?.Invoke();
     }
 
     #endregion
 
-
     private void OnDisable()
     {
-        // Kill active tweens when cutscene is disabled
-        foreach (var pair in originalScales)
-        {
-            if (pair.Key != null)
-                pair.Key.DOKill();
-        }
-
         if (textDisplay != null)
             textDisplay.DOKill();
+
+        foreach (ComicPage page in pages)
+        {
+            if (page == null || page.images == null)
+                continue;
+
+            foreach (ComicImage image in page.images)
+            {
+                if (image != null && image.spriteRenderer != null)
+                    image.spriteRenderer.DOKill();
+            }
+        }
     }
 }

@@ -589,7 +589,46 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CreditsScroll
   creditsText: {fileID: 1948568459}
   duration: 40
-  extraDistance: 500
+  extraDistance: 0
+  onCreditsFinished:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 222789270}
+        m_TargetAssemblyTypeName: CreditsScroll, Assembly-CSharp
+        m_MethodName: CloseCredits
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 778380413}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 2000113203}
+        m_TargetAssemblyTypeName: UnityEngine.EventSystems.EventSystem, UnityEngine.UI
+        m_MethodName: SetSelectedGameObject
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1741378999}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
 --- !u!1 &247789412
 GameObject:
   m_ObjectHideFlags: 0
@@ -15884,7 +15923,6 @@ GameObject:
   - component: {fileID: 1948568459}
   - component: {fileID: 1948568461}
   - component: {fileID: 1948568460}
-  - component: {fileID: 1948568462}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -16026,21 +16064,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1948568458}
   m_CullTransparentMesh: 1
---- !u!114 &1948568462
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1948568458}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 296a0931822c8024d9ae700074b6d462, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CreditsScroll
-  creditsText: {fileID: 0}
-  duration: 40
-  extraDistance: 500
 --- !u!1 &1964889151
 GameObject:
   m_ObjectHideFlags: 0

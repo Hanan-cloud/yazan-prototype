@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp-firstpass::ES3Defaults
   settings:
     _location: 0
-    path: YazanFv3.3.es3
+    path: YazanFv3.4.es3
     encryptionType: 0
     compressionType: 0
     encryptionPassword: password
@@ -50,5 +50,5 @@ MonoBehaviour:
   updateReferencesWhenSceneIsOpened: 1
   referenceFolders: []
   logDebugInfo: 0
-  logWarnings: 1
+  logWarnings: 0
   logErrors: 1

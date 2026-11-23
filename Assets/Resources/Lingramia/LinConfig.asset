@@ -21,7 +21,8 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 50e8fe7bfdf0d449faa9e70d0cab5811, type: 2}
     - {fileID: 11400000, guid: b145ab90c35ad1143807a0727bcb412b, type: 2}
     - {fileID: 11400000, guid: 9c790d5880a871a43bc83ae87743a1b5, type: 2}
-    - {fileID: 11400000, guid: 957f4e4f89f02044fa4a51f9877b119c, type: 2}
+    - {fileID: 11400000, guid: 408186a92d4177149b12511bd51817b9, type: 2}
+    - {fileID: 11400000, guid: 3b8baf06963208d4aada357642be6b72, type: 2}
     TextStyleCache:
     - {fileID: 11400000, guid: 41c31645740e04f53a7bbec057a380ea, type: 2}
     - {fileID: 11400000, guid: 667aefe1712b8924e87e20ad7d416a23, type: 2}
@@ -49,6 +50,10 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 5bec6eccf3941b34590472d4179bd412, type: 2}
     - {fileID: 11400000, guid: 96e3bf802632a9f45b2daf14fd9cc435, type: 2}
     - {fileID: 11400000, guid: 34ea36208057fab4895e769127ad7689, type: 2}
+    - {fileID: 11400000, guid: cd72e1fd65dcfc5488cc2b88f407989e, type: 2}
+    - {fileID: 11400000, guid: 0b093c6cece30a1419e8c49e843c6f1e, type: 2}
+    - {fileID: 11400000, guid: 7259afd53452c064da626aac2ec2bf24, type: 2}
+    - {fileID: 11400000, guid: 2a75ae8a071caea4ca58a053f40d9195, type: 2}
     DefaultStartingLanguageCode: en
     LanguageOptionSaveKey: language
     AutoUpdateLocbooks: 1

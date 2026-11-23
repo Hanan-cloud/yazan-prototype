@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Logo.unity
+    guid: a6e9ffd5a51a79047ac877bead2ee3db
+  - enabled: 1
     path: Assets/Scenes/MainMenu.unity
     guid: 267c3e734b2b7ba49b71e5b47bedda5b
   - enabled: 1
@@ -29,6 +32,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Comic scene.unity
     guid: 0e6ec0d8e1c1dee46bcbf762e205d498
+  - enabled: 1
+    path: Assets/Scenes/Credits.unity
+    guid: e7150cb11fd120e43bd512d054719f7b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 64324db708edacc4f989e04358a10910, type: 3}
   m_UseUCBPForAssetBundles: 0
