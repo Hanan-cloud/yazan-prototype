@@ -1,0 +1,1921 @@
+{
+  "pages": [
+    {
+      "pageId": "MAIN MENU",
+      "aboutPage": "New Page",
+      "pageFiles": [
+        {
+          "key": "Start_Key",
+          "originalValue": "\u0627\u0628\u062f\u0623",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Start"
+            },
+            {
+              "language": "ko",
+              "_value": "\uac8c\uc784 \uc2dc\uc791"
+            },
+            {
+              "language": "es",
+              "_value": "Empezar"
+            },
+            {
+              "language": "zh",
+              "_value": "\u5f00\u59cb\u6e38\u620f"
+            },
+            {
+              "language": "ja",
+              "_value": "\u30b2\u30fc\u30e0\u958b\u59cb"
+            },
+            {
+              "language": "fr",
+              "_value": "Jouer"
+            },
+            {
+              "language": "pl",
+              "_value": "Rozpocznij gr\u0119"
+            },
+            {
+              "language": "ru",
+              "_value": "\u041d\u0430\u0447\u0430\u0442\u044c \u0438\u0433\u0440\u0443"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Iniciar"
+            },
+            {
+              "language": "de",
+              "_value": "Spiel starten"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u958b\u59cb\u904a\u6232"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "exit",
+          "originalValue": "\u062e\u0631\u0648\u062c",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Exit"
+            },
+            {
+              "language": "ko",
+              "_value": "\uac8c\uc784 \uc885\ub8cc"
+            },
+            {
+              "language": "es",
+              "_value": "Salir del juego"
+            },
+            {
+              "language": "zh",
+              "_value": "\u9000\u51fa\u6e38\u620f"
+            },
+            {
+              "language": "ja",
+              "_value": "\u30b2\u30fc\u30e0\u3092\u7d42\u4e86"
+            },
+            {
+              "language": "fr",
+              "_value": "Quitter le jeu"
+            },
+            {
+              "language": "pl",
+              "_value": "Wyjd\u017a z gry"
+            },
+            {
+              "language": "ru",
+              "_value": "\u0412\u044b\u0439\u0442\u0438 \u0438\u0437 \u0438\u0433\u0440\u044b"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Sair do jogo"
+            },
+            {
+              "language": "de",
+              "_value": "Spiel beenden"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u96e2\u958b\u904a\u6232"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Next",
+          "originalValue": "\u0627\u0644\u062a\u0627\u0644\u064a",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Next"
+            },
+            {
+              "language": "ko",
+              "_value": "\ub2e4\uc74c"
+            },
+            {
+              "language": "es",
+              "_value": "Siguiente"
+            },
+            {
+              "language": "zh",
+              "_value": "\u4e0b\u4e00\u6b65"
+            },
+            {
+              "language": "ja",
+              "_value": "\u6b21\u3078"
+            },
+            {
+              "language": "fr",
+              "_value": "Suivant"
+            },
+            {
+              "language": "pl",
+              "_value": "Dalej"
+            },
+            {
+              "language": "ru",
+              "_value": "\u0414\u0430\u043b\u0435\u0435"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Pr\u00f3ximo"
+            },
+            {
+              "language": "de",
+              "_value": "Weiter"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u4e0b\u4e00\u6b65"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Skip",
+          "originalValue": "\u062a\u062e\u0637\u064a",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Skip"
+            },
+            {
+              "language": "ko",
+              "_value": "\uac74\ub108\ub6f0\uae30"
+            },
+            {
+              "language": "es",
+              "_value": "Omitir"
+            },
+            {
+              "language": "zh",
+              "_value": "\u8df3\u8fc7"
+            },
+            {
+              "language": "ja",
+              "_value": "\u30b9\u30ad\u30c3\u30d7"
+            },
+            {
+              "language": "fr",
+              "_value": "Passer"
+            },
+            {
+              "language": "pl",
+              "_value": "Pomi\u0144"
+            },
+            {
+              "language": "ru",
+              "_value": "\u041f\u0440\u043e\u043f\u0443\u0441\u0442\u0438\u0442\u044c"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Pular"
+            },
+            {
+              "language": "de",
+              "_value": "\u00dcberspringen"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u7565\u904e"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Settings",
+          "originalValue": "\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Settings"
+            },
+            {
+              "language": "ko",
+              "_value": "\uc124\uc815"
+            },
+            {
+              "language": "es",
+              "_value": "Ajustes"
+            },
+            {
+              "language": "zh",
+              "_value": "\u8bbe\u7f6e"
+            },
+            {
+              "language": "ja",
+              "_value": "\u8a2d\u5b9a"
+            },
+            {
+              "language": "fr",
+              "_value": "Param\u00e8tres"
+            },
+            {
+              "language": "pl",
+              "_value": "Ustawienia"
+            },
+            {
+              "language": "ru",
+              "_value": "\u041d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Configura\u00e7\u00f5es"
+            },
+            {
+              "language": "de",
+              "_value": "Einstellungen"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u8a2d\u5b9a"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Language",
+          "originalValue": "\u0627\u0644\u0644\u063a\u0629",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Language"
+            },
+            {
+              "language": "ko",
+              "_value": "\uc5b8\uc5b4"
+            },
+            {
+              "language": "es",
+              "_value": "Idioma"
+            },
+            {
+              "language": "zh",
+              "_value": "\u8bed\u8a00"
+            },
+            {
+              "language": "ja",
+              "_value": "\u8a00\u8a9e"
+            },
+            {
+              "language": "fr",
+              "_value": "Langue"
+            },
+            {
+              "language": "pl",
+              "_value": "J\u0119zyk"
+            },
+            {
+              "language": "ru",
+              "_value": "\u042f\u0437\u044b\u043a"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Idioma"
+            },
+            {
+              "language": "de",
+              "_value": "Sprache"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u8a9e\u8a00"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Screen_mode",
+          "originalValue": "\u0646\u0645\u0637 \u0627\u0644\u0639\u0631\u0636",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Screen mode"
+            },
+            {
+              "language": "ko",
+              "_value": "\ud654\uba74 \ubaa8\ub4dc"
+            },
+            {
+              "language": "es",
+              "_value": "Modo de pantalla"
+            },
+            {
+              "language": "zh",
+              "_value": "\u663e\u793a\u6a21\u5f0f"
+            },
+            {
+              "language": "ja",
+              "_value": "\u753b\u9762\u30e2\u30fc\u30c9"
+            },
+            {
+              "language": "fr",
+              "_value": "Mode d\u2019affichage"
+            },
+            {
+              "language": "pl",
+              "_value": "Tryb wy\u015bwietlania"
+            },
+            {
+              "language": "ru",
+              "_value": "\u0420\u0435\u0436\u0438\u043c \u044d\u043a\u0440\u0430\u043d\u0430"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Modo de tela"
+            },
+            {
+              "language": "de",
+              "_value": "Anzeigemodus"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u986f\u793a\u6a21\u5f0f"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Music",
+          "originalValue": "\u0627\u0644\u0645\u0648\u0633\u064a\u0642\u0649",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Music"
+            },
+            {
+              "language": "ko",
+              "_value": "\uc74c\uc545"
+            },
+            {
+              "language": "es",
+              "_value": "M\u00fasica"
+            },
+            {
+              "language": "zh",
+              "_value": "\u97f3\u4e50\u97f3\u91cf"
+            },
+            {
+              "language": "ja",
+              "_value": "BGM"
+            },
+            {
+              "language": "fr",
+              "_value": "Musique"
+            },
+            {
+              "language": "pl",
+              "_value": "Muzyka"
+            },
+            {
+              "language": "ru",
+              "_value": "\u041c\u0443\u0437\u044b\u043a\u0430"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "M\u00fasica"
+            },
+            {
+              "language": "de",
+              "_value": "Musik"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u97f3\u6a02\u97f3\u91cf"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "SFX",
+          "originalValue": "\u0627\u0644\u0645\u0624\u062b\u0631\u0627\u062a \u0627\u0644\u0635\u0648\u062a\u064a\u0629",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "SFX"
+            },
+            {
+              "language": "ko",
+              "_value": "\ud6a8\uacfc\uc74c"
+            },
+            {
+              "language": "es",
+              "_value": "Efectos de sonido"
+            },
+            {
+              "language": "zh",
+              "_value": "\u97f3\u6548\u97f3\u91cf"
+            },
+            {
+              "language": "ja",
+              "_value": "\u52b9\u679c\u97f3"
+            },
+            {
+              "language": "fr",
+              "_value": "Effets sonores"
+            },
+            {
+              "language": "pl",
+              "_value": "Efekty d\u017awi\u0119kowe"
+            },
+            {
+              "language": "ru",
+              "_value": "\u0417\u0432\u0443\u043a\u043e\u0432\u044b\u0435 \u044d\u0444\u0444\u0435\u043a\u0442\u044b"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Efeitos sonoros"
+            },
+            {
+              "language": "de",
+              "_value": "Soundeffekte"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u97f3\u6548\u97f3\u91cf"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Sounds",
+          "originalValue": "\u0627\u0644\u0623\u0635\u0648\u0627\u062a",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Master Volume"
+            },
+            {
+              "language": "ko",
+              "_value": "\uc804\uccb4 \ubcfc\ub968"
+            },
+            {
+              "language": "es",
+              "_value": "Volumen general"
+            },
+            {
+              "language": "zh",
+              "_value": "\u4e3b\u97f3\u91cf"
+            },
+            {
+              "language": "ja",
+              "_value": "\u30de\u30b9\u30bf\u30fc\u97f3\u91cf"
+            },
+            {
+              "language": "fr",
+              "_value": "Volume g\u00e9n\u00e9ral"
+            },
+            {
+              "language": "pl",
+              "_value": "G\u0142o\u015bno\u015b\u0107 og\u00f3lna"
+            },
+            {
+              "language": "ru",
+              "_value": "\u041e\u0431\u0449\u0430\u044f \u0433\u0440\u043e\u043c\u043a\u043e\u0441\u0442\u044c"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Volume geral"
+            },
+            {
+              "language": "de",
+              "_value": "Gesamtlautst\u00e4rke"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u4e3b\u97f3\u91cf"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Continue",
+          "originalValue": "\u0627\u0633\u062a\u0645\u0631\u0627\u0631",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Continue"
+            },
+            {
+              "language": "ko",
+              "_value": "\uac8c\uc784 \uc7ac\uac1c"
+            },
+            {
+              "language": "es",
+              "_value": "Continuar"
+            },
+            {
+              "language": "zh",
+              "_value": "\u7ee7\u7eed\u6e38\u620f"
+            },
+            {
+              "language": "ja",
+              "_value": "\u7d9a\u3051\u308b"
+            },
+            {
+              "language": "fr",
+              "_value": "Reprendre"
+            },
+            {
+              "language": "pl",
+              "_value": "Wzn\u00f3w gr\u0119"
+            },
+            {
+              "language": "ru",
+              "_value": "\u041f\u0440\u043e\u0434\u043e\u043b\u0436\u0438\u0442\u044c"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Continuar"
+            },
+            {
+              "language": "de",
+              "_value": "Fortsetzen"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u7e7c\u7e8c\u904a\u6232"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "FeedBack",
+          "originalValue": "\u0642\u064a\u0645 \u0627\u0644\u0644\u0639\u0628\u0629",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Feedback"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Ambient",
+          "originalValue": "\u0623\u0635\u0648\u0627\u062a \u0627\u0644\u0628\u064a\u0626\u0629",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Ambient Volume"
+            },
+            {
+              "language": "ko",
+              "_value": "\ud658\uacbd\uc74c \uc74c\ub7c9"
+            },
+            {
+              "language": "es",
+              "_value": "Volumen ambiental"
+            },
+            {
+              "language": "zh",
+              "_value": "\u73af\u5883\u97f3\u91cf"
+            },
+            {
+              "language": "ja",
+              "_value": "\u74b0\u5883\u97f3\u91cf"
+            },
+            {
+              "language": "fr",
+              "_value": "Volume d\u2019ambiance"
+            },
+            {
+              "language": "pl",
+              "_value": "G\u0142o\u015bno\u015b\u0107 otoczenia"
+            },
+            {
+              "language": "ru",
+              "_value": "\u0413\u0440\u043e\u043c\u043a\u043e\u0441\u0442\u044c \u043e\u043a\u0440\u0443\u0436\u0435\u043d\u0438\u044f"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Volume ambiente"
+            },
+            {
+              "language": "de",
+              "_value": "Umgebungslautst\u00e4rke"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Credit",
+          "originalValue": "\u0641\u0631\u064a\u0642 \u0627\u0644\u0639\u0645\u0644",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Credits"
+            },
+            {
+              "language": "ko",
+              "_value": "\uc81c\uc791\uc9c4"
+            },
+            {
+              "language": "es",
+              "_value": "Cr\u00e9ditos"
+            },
+            {
+              "language": "zh",
+              "_value": "\u5236\u4f5c\u4eba\u5458"
+            },
+            {
+              "language": "ja",
+              "_value": "\u30af\u30ec\u30b8\u30c3\u30c8"
+            },
+            {
+              "language": "fr",
+              "_value": "Cr\u00e9dits"
+            },
+            {
+              "language": "pl",
+              "_value": "Tw\u00f3rcy"
+            },
+            {
+              "language": "ru",
+              "_value": "\u0410\u0432\u0442\u043e\u0440\u044b"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Cr\u00e9ditos"
+            },
+            {
+              "language": "de",
+              "_value": "Mitwirkende"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u88fd\u4f5c\u5718\u968a"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Found",
+          "originalValue": "\u0648\u062c\u062f\u062a:",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Found:"
+            },
+            {
+              "language": "ko",
+              "_value": "\ubc1c\uacac: "
+            },
+            {
+              "language": "de",
+              "_value": "Gefunden:"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Encontradas:"
+            },
+            {
+              "language": "ru",
+              "_value": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e:"
+            },
+            {
+              "language": "pl",
+              "_value": "Znaleziono:"
+            },
+            {
+              "language": "fr",
+              "_value": "Trouv\u00e9es :"
+            },
+            {
+              "language": "ja",
+              "_value": "\u767a\u898b\u6e08\u307f\uff1a"
+            },
+            {
+              "language": "zh",
+              "_value": "\u5df2\u53d1\u73b0\uff1a"
+            },
+            {
+              "language": "es",
+              "_value": "Encontradas:"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u5df2\u767c\u73fe\uff1a"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Pause",
+          "originalValue": "\u062a\u0648\u0642\u0641",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Pause"
+            },
+            {
+              "language": "ko",
+              "_value": "\uc77c\uc2dc \uc815\uc9c0"
+            },
+            {
+              "language": "es",
+              "_value": "Pausa"
+            },
+            {
+              "language": "zh",
+              "_value": "\u6682\u505c"
+            },
+            {
+              "language": "ja",
+              "_value": "\u30dd\u30fc\u30ba"
+            },
+            {
+              "language": "fr",
+              "_value": "Pause"
+            },
+            {
+              "language": "pl",
+              "_value": "Pauza"
+            },
+            {
+              "language": "ru",
+              "_value": "\u041f\u0430\u0443\u0437\u0430"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Pausa"
+            },
+            {
+              "language": "de",
+              "_value": "Pause"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u66ab\u505c"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "AnomalySFX",
+          "originalValue": "\u0635\u0648\u062a \u0627\u0644\u0638\u0648\u0627\u0647\u0631 \u0627\u0644\u063a\u0631\u064a\u0628\u0647",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Anomaly Volume"
+            },
+            {
+              "language": "ko",
+              "_value": "\uc774\uc0c1 \ud604\uc0c1 \uc74c\ub7c9"
+            },
+            {
+              "language": "es",
+              "_value": "Volumen de las anomal\u00edas"
+            },
+            {
+              "language": "zh",
+              "_value": "\u5f02\u5e38\u97f3\u6548\u97f3\u91cf"
+            },
+            {
+              "language": "ja",
+              "_value": "\u7570\u5909\u306e\u97f3\u91cf"
+            },
+            {
+              "language": "fr",
+              "_value": "Volume des anomalies"
+            },
+            {
+              "language": "pl",
+              "_value": "G\u0142o\u015bno\u015b\u0107 anomalii"
+            },
+            {
+              "language": "ru",
+              "_value": "\u0413\u0440\u043e\u043c\u043a\u043e\u0441\u0442\u044c \u0430\u043d\u043e\u043c\u0430\u043b\u0438\u0439"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Volume das anomalias"
+            },
+            {
+              "language": "de",
+              "_value": "Anomalie-Lautst\u00e4rke"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u7570\u5e38\u97f3\u6548\u97f3\u91cf"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Back",
+          "originalValue": "\u0631\u062c\u0648\u0639",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Back"
+            },
+            {
+              "language": "ko",
+              "_value": "\ub4a4\ub85c"
+            },
+            {
+              "language": "es",
+              "_value": "Atr\u00e1s"
+            },
+            {
+              "language": "zh",
+              "_value": "\u8fd4\u56de"
+            },
+            {
+              "language": "ja",
+              "_value": "\u623b\u308b"
+            },
+            {
+              "language": "fr",
+              "_value": "Retour"
+            },
+            {
+              "language": "pl",
+              "_value": "Wstecz"
+            },
+            {
+              "language": "ru",
+              "_value": "\u041d\u0430\u0437\u0430\u0434"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Voltar"
+            },
+            {
+              "language": "de",
+              "_value": "Zur\u00fcck"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u8fd4\u56de"
+            }
+          ],
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "pageId": "Screen Mode",
+      "aboutPage": "New Page",
+      "pageFiles": [
+        {
+          "key": "Fullscreen",
+          "originalValue": "\u0643\u0627\u0645\u0644 \u0627\u0644\u0634\u0627\u0634\u0629",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Full Screen"
+            },
+            {
+              "language": "ko",
+              "_value": "\uc804\uccb4 \ud654\uba74"
+            },
+            {
+              "language": "es",
+              "_value": "Pantalla completa"
+            },
+            {
+              "language": "zh",
+              "_value": "\u5168\u5c4f"
+            },
+            {
+              "language": "ja",
+              "_value": "\u30d5\u30eb\u30b9\u30af\u30ea\u30fc\u30f3"
+            },
+            {
+              "language": "fr",
+              "_value": "Plein \u00e9cran"
+            },
+            {
+              "language": "pl",
+              "_value": "Pe\u0142ny ekran"
+            },
+            {
+              "language": "ru",
+              "_value": "\u041f\u043e\u043b\u043d\u044b\u0439 \u044d\u043a\u0440\u0430\u043d"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Tela cheia"
+            },
+            {
+              "language": "de",
+              "_value": "Vollbild"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u5168\u87a2\u5e55"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Windowed",
+          "originalValue": "\u0646\u0627\u0641\u0630\u0629",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Window"
+            },
+            {
+              "language": "ko",
+              "_value": "\ucc3d \ubaa8\ub4dc"
+            },
+            {
+              "language": "es",
+              "_value": "Modo ventana"
+            },
+            {
+              "language": "zh",
+              "_value": "\u7a97\u53e3\u6a21\u5f0f"
+            },
+            {
+              "language": "ja",
+              "_value": "\u30a6\u30a3\u30f3\u30c9\u30a6\u30e2\u30fc\u30c9"
+            },
+            {
+              "language": "fr",
+              "_value": "Mode fen\u00eatr\u00e9"
+            },
+            {
+              "language": "pl",
+              "_value": "Tryb okienkowy"
+            },
+            {
+              "language": "ru",
+              "_value": "\u041e\u043a\u043e\u043d\u043d\u044b\u0439 \u0440\u0435\u0436\u0438\u043c"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Modo janela"
+            },
+            {
+              "language": "de",
+              "_value": "Fenstermodus"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u8996\u7a97\u6a21\u5f0f"
+            }
+          ],
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "pageId": "LanguagesList",
+      "aboutPage": "New Page",
+      "pageFiles": [
+        {
+          "key": "Arabic",
+          "originalValue": "\u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Arabic"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "English",
+          "originalValue": "English",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "English"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "Korean",
+          "originalValue": "\ud55c\uad6d\uc5b4",
+          "variants": [],
+          "aliases": []
+        },
+        {
+          "key": "Spanish",
+          "originalValue": "Espa\u00f1ol",
+          "variants": [],
+          "aliases": []
+        },
+        {
+          "key": "Chinese",
+          "originalValue": "\u4e2d\u6587",
+          "variants": [],
+          "aliases": []
+        },
+        {
+          "key": "Japanese",
+          "originalValue": "\u65e5\u672c\u8a9e",
+          "variants": [],
+          "aliases": []
+        },
+        {
+          "key": "French",
+          "originalValue": "Fran\u00e7ais",
+          "variants": [],
+          "aliases": []
+        },
+        {
+          "key": "Polish",
+          "originalValue": "Polski",
+          "variants": [],
+          "aliases": []
+        },
+        {
+          "key": "Russian",
+          "originalValue": "\u0420\u0443\u0441\u0441\u043a\u0438\u0439",
+          "variants": [],
+          "aliases": []
+        },
+        {
+          "key": "Portuguese (Brazil)",
+          "originalValue": "Portugu\u00eas",
+          "variants": [],
+          "aliases": []
+        },
+        {
+          "key": "German",
+          "originalValue": "Deutsch",
+          "variants": [],
+          "aliases": []
+        },
+        {
+          "key": "Chinese (Traditional)",
+          "originalValue": "\u7e41\u9ad4\u4e2d\u6587",
+          "variants": [],
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "pageId": "StoryPanel",
+      "aboutPage": "New Page",
+      "pageFiles": [
+        {
+          "key": "InGameStory_1",
+          "originalValue": "\u063a\u0627\u062f\u0631 \u0644\u0623\u0646\u0647 \u0644\u0645 \u064a\u0643\u0646 \u064a\u0645\u0644\u0643 \u0645\u0627 \u064a\u0642\u0648\u0644\u0647... \u0648\u0639\u0627\u062f \u064a\u062d\u0645\u0644 \u0627\u0644\u062d\u0643\u0627\u064a\u0629 \u0627\u0644\u0648\u062d\u064a\u062f\u0629 \u0627\u0644\u062a\u064a \u062a\u0633\u062a\u062d\u0642 \u0623\u0646 \u062a\u064f\u0631\u0648\u0649.",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "\"He left because he had nothing to say. He came back with the only story worth telling.\""
+            },
+            {
+              "language": "es",
+              "_value": "Se march\u00f3 porque no ten\u00eda nada que decir. Volvi\u00f3 con la \u00fanica historia que merec\u00eda ser contada."
+            },
+            {
+              "language": "zh",
+              "_value": "\u4ed6\u79bb\u5f00\u65f6\u65e0\u8bdd\u53ef\u8bf4\u3002\u5f52\u6765\u65f6\uff0c\u5374\u5e26\u56de\u4e86\u552f\u4e00\u503c\u5f97\u8bb2\u8ff0\u7684\u6545\u4e8b\u3002"
+            },
+            {
+              "language": "fr",
+              "_value": "Il est parti parce qu\u2019il n\u2019avait rien \u00e0 dire. Il est revenu avec la seule histoire qui m\u00e9ritait d\u2019\u00eatre racont\u00e9e."
+            },
+            {
+              "language": "pl",
+              "_value": "Odszed\u0142, bo nie mia\u0142 nic do powiedzenia. Wr\u00f3ci\u0142 z jedyn\u0105 histori\u0105, kt\u00f3r\u0105 warto by\u0142o opowiedzie\u0107."
+            },
+            {
+              "language": "ko",
+              "_value": "\uadf8\ub294 \ud560 \ub9d0\uc774 \uc5c6\uc5b4 \ub5a0\ub0ac\ub2e4. \ub3cc\uc544\uc62c \ub550 \ub4e4\ub824\uc904 \uac00\uce58\uac00 \uc788\ub294 \ub2e8 \ud558\ub098\uc758 \uc774\uc57c\uae30\ub97c \ud488\uace0 \uc788\uc5c8\ub2e4."
+            },
+            {
+              "language": "ru",
+              "_value": "\u041e\u043d \u0443\u0448\u0451\u043b, \u043f\u043e\u0442\u043e\u043c\u0443 \u0447\u0442\u043e \u0435\u043c\u0443 \u043d\u0435\u0447\u0435\u0433\u043e \u0431\u044b\u043b\u043e \u0441\u043a\u0430\u0437\u0430\u0442\u044c. \u041e\u043d \u0432\u0435\u0440\u043d\u0443\u043b\u0441\u044f \u0441 \u0435\u0434\u0438\u043d\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0439 \u0438\u0441\u0442\u043e\u0440\u0438\u0435\u0439, \u043a\u043e\u0442\u043e\u0440\u0443\u044e \u0441\u0442\u043e\u0438\u043b\u043e \u0440\u0430\u0441\u0441\u043a\u0430\u0437\u0430\u0442\u044c."
+            },
+            {
+              "language": "de",
+              "_value": "Er ging fort, weil er nichts zu sagen hatte. Zur\u00fcck kam er mit der einzigen Geschichte, die es wert war, erz\u00e4hlt zu werden."
+            },
+            {
+              "language": "ja",
+              "_value": "\u5f7c\u306f\u4f55\u3082\u8a9e\u308b\u3053\u3068\u304c\u306a\u304f\u3066\u53bb\u3063\u305f\u3002\u305d\u3057\u3066\u3001\u8a9e\u308b\u4fa1\u5024\u306e\u3042\u308b\u552f\u4e00\u306e\u7269\u8a9e\u3092\u643a\u3048\u3066\u623b\u3063\u3066\u304d\u305f\u3002"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Ele foi embora porque n\u00e3o tinha nada a dizer. Voltou com a \u00fanica hist\u00f3ria que valia a pena contar."
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u4ed6\u96e2\u958b\u6642\uff0c\u6c92\u6709\u6545\u4e8b\u53ef\u8aaa\u3002\u56de\u4f86\u6642\uff0c\u537b\u5e36\u56de\u4e86\u552f\u4e00\u503c\u5f97\u8aaa\u7684\u6545\u4e8b\u3002"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "InGameStory_2",
+          "originalValue": "\u0639\u0634\u0631\u0629 \u0645\u0633\u0627\u0645\u064a\u0631. \u0639\u0634\u0631\u0629 \u0623\u062e\u062a\u0627\u0645. \u062d\u0645\u0644\u0647\u0627 \u0637\u0641\u0644\u064c \u0628\u064a\u0646 \u064a\u062f\u064a\u0647... \u0648\u0644\u0645 \u064a\u0633\u0623\u0644 \u0623\u062d\u062f\u064c \u064a\u0648\u0645\u064b\u0627 \u0639\u0645\u0651\u0627 \u0643\u0627\u0646\u062a \u062a\u062e\u0641\u064a\u0647.",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "\"Ten nails. Ten seals. A child carrying all of them and not one question asked.\""
+            },
+            {
+              "language": "es",
+              "_value": "Diez clavos. Diez sellos. Un ni\u00f1o los llevaba todos y nadie hizo una sola pregunta."
+            },
+            {
+              "language": "zh",
+              "_value": "\u5341\u679a\u9489\u5b50\u3002\u5341\u9053\u5c01\u5370\u3002\u4e00\u4e2a\u5b69\u5b50\u5e26\u7740\u5b83\u4eec\uff0c\u5374\u6ca1\u6709\u4eba\u95ee\u8fc7\u4e00\u53e5\u3002"
+            },
+            {
+              "language": "fr",
+              "_value": "Dix clous. Dix sceaux. Un enfant les portait tous sans que personne ne pose la moindre question."
+            },
+            {
+              "language": "pl",
+              "_value": "Dziesi\u0119\u0107 gwo\u017adzi. Dziesi\u0119\u0107 piecz\u0119ci. Dziecko nios\u0142o je wszystkie i nikt nie zada\u0142 ani jednego pytania."
+            },
+            {
+              "language": "ko",
+              "_value": "\ubabb \uc5f4 \uac1c. \ubd09\uc778 \uc5f4 \uac1c. \uc544\uc774\ub294 \uadf8\uac78 \ubaa8\ub450 \ub4e4\uace0 \uc788\uc5c8\uc9c0\ub9cc, \ub204\uad6c \ud558\ub098 \ubb3b\uc9c0 \uc54a\uc558\ub2e4."
+            },
+            {
+              "language": "ru",
+              "_value": "\u0414\u0435\u0441\u044f\u0442\u044c \u0433\u0432\u043e\u0437\u0434\u0435\u0439. \u0414\u0435\u0441\u044f\u0442\u044c \u043f\u0435\u0447\u0430\u0442\u0435\u0439. \u0420\u0435\u0431\u0451\u043d\u043e\u043a \u043d\u0451\u0441 \u0438\u0445 \u0432\u0441\u0435, \u0438 \u043d\u0438\u043a\u0442\u043e \u043d\u0435 \u0437\u0430\u0434\u0430\u043b \u043d\u0438 \u0435\u0434\u0438\u043d\u043e\u0433\u043e \u0432\u043e\u043f\u0440\u043e\u0441\u0430."
+            },
+            {
+              "language": "de",
+              "_value": "Zehn N\u00e4gel. Zehn Siegel. Ein Kind trug sie alle, und niemand stellte auch nur eine Frage."
+            },
+            {
+              "language": "ja",
+              "_value": "\u5341\u672c\u306e\u91d8\u3002\u5341\u306e\u5c01\u5370\u3002\u305d\u308c\u3089\u3092\u3059\u3079\u3066\u62b1\u3048\u305f\u5b50\u3069\u3082\u306b\u3001\u8ab0\u3082\u3072\u3068\u3064\u3082\u5c0b\u306d\u306a\u304b\u3063\u305f\u3002"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Dez pregos. Dez selos. Um menino os carregava, e ningu\u00e9m fez uma pergunta sequer."
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u5341\u6839\u91d8\u5b50\u3002\u5341\u9053\u5c01\u5370\u3002\u4e00\u500b\u5b69\u5b50\u6367\u8457\u9019\u4e00\u5207\uff0c\u537b\u6c92\u4eba\u554f\u904e\u534a\u53e5\u3002"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "InGameStory_3",
+          "originalValue": "\u0644\u0645 \u064a\u0643\u0646 \u0627\u0644\u0648\u0627\u062f\u064a \u0637\u0631\u064a\u0642\u064b\u0627... \u0628\u0644 \u0628\u0627\u0628\u064b\u0627. \u0648\u0644\u0645 \u062a\u0643\u0646 \u0627\u0644\u0623\u0636\u0648\u0627\u0621 \u0625\u0644\u0627 \u062f\u0639\u0648\u0629. \u0639\u0628\u0631\u0647\u0627... \u0648\u0647\u0648 \u064a\u062c\u0647\u0644 \u0625\u0644\u0649 \u0623\u064a \u0639\u0627\u0644\u0645\u064d \u064a\u0645\u0636\u064a.",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "\"The valley was a door. The lights were an invitation. He walked through both without reading what was written above them.\""
+            },
+            {
+              "language": "es",
+              "_value": "El valle era una puerta. Las luces, una invitaci\u00f3n. Atraves\u00f3 ambas sin leer lo que estaba escrito sobre ellas."
+            },
+            {
+              "language": "zh",
+              "_value": "\u5c71\u8c37\u662f\u4e00\u6247\u95e8\uff0c\u706f\u5149\u662f\u4e00\u4efd\u9080\u8bf7\u3002\u4ed6\u7a7f\u8fc7\u4e86\u8fd9\u4e24\u9053\u95e8\uff0c\u5374\u6ca1\u6709\u8bfb\u8fc7\u95e8\u4e0a\u7684\u6587\u5b57\u3002"
+            },
+            {
+              "language": "fr",
+              "_value": "La vall\u00e9e \u00e9tait une porte. Les lumi\u00e8res, une invitation. Il les a travers\u00e9es toutes les deux sans lire ce qui \u00e9tait \u00e9crit au-dessus."
+            },
+            {
+              "language": "pl",
+              "_value": "Dolina by\u0142a bram\u0105. \u015awiat\u0142a by\u0142y zaproszeniem. Przeszed\u0142 przez jedno i drugie, nie czytaj\u0105c tego, co napisano nad nimi."
+            },
+            {
+              "language": "ko",
+              "_value": "\uacc4\uace1\uc740 \ubb38\uc774\uc5c8\ub2e4. \ubd88\ube5b\uc740 \ucd08\ub300\uc600\ub2e4. \uadf8\ub294 \uadf8 \ub458\uc744 \ubaa8\ub450 \ud1b5\uacfc\ud588\ub2e4. \uc704\uc5d0 \uc801\ud78c \uae00\uc740 \uc77d\uc9c0 \uc54a\uc740 \ucc44."
+            },
+            {
+              "language": "ru",
+              "_value": "\u0414\u043e\u043b\u0438\u043d\u0430 \u0431\u044b\u043b\u0430 \u0434\u0432\u0435\u0440\u044c\u044e. \u041e\u0433\u043d\u0438 \u0431\u044b\u043b\u0438 \u043f\u0440\u0438\u0433\u043b\u0430\u0448\u0435\u043d\u0438\u0435\u043c. \u041e\u043d \u043f\u0440\u043e\u0448\u0451\u043b \u0447\u0435\u0440\u0435\u0437 \u0442\u043e \u0438 \u0434\u0440\u0443\u0433\u043e\u0435, \u043d\u0435 \u043f\u0440\u043e\u0447\u0438\u0442\u0430\u0432, \u0447\u0442\u043e \u0431\u044b\u043b\u043e \u043d\u0430\u043f\u0438\u0441\u0430\u043d\u043e \u043d\u0430\u0434 \u043d\u0438\u043c\u0438."
+            },
+            {
+              "language": "de",
+              "_value": "Das Tal war eine T\u00fcr. Die Lichter waren eine Einladung. Er ging durch beides hindurch, ohne zu lesen, was dar\u00fcber geschrieben stand."
+            },
+            {
+              "language": "ja",
+              "_value": "\u8c37\u306f\u6249\u3060\u3063\u305f\u3002\u706f\u308a\u306f\u8a98\u3044\u3060\u3063\u305f\u3002\u5f7c\u306f\u305d\u306e\u4e21\u65b9\u3092\u304f\u3050\u308a\u629c\u3051\u305f\u3002\u982d\u4e0a\u306b\u8a18\u3055\u308c\u305f\u8a00\u8449\u3092\u8aad\u3080\u3053\u3068\u3082\u306a\u304f\u3002"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "O vale era uma porta. As luzes eram um convite. Ele atravessou os dois sem ler o que estava escrito acima deles."
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u5c71\u8c37\u662f\u4e00\u6247\u9580\uff0c\u9ede\u9ede\u5149\u8292\u662f\u4e00\u4efd\u9080\u8acb\u3002\u4ed6\u5faa\u5149\u7a7f\u904e\u4e86\u9580\uff0c\u537b\u6c92\u8b80\u904e\u4e0a\u982d\u5beb\u7684\u5b57\u3002"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "InGameStory_4",
+          "originalValue": "\u0644\u0645 \u064a\u0645\u062a \u0627\u0644\u062e\u0641\u0627\u0621... \u0628\u0644 \u062d\u0628\u0633 \u0623\u0646\u0641\u0627\u0633\u0647. \u0641\u0627\u0644\u0639\u0627\u0644\u0645 \u0627\u0644\u0630\u064a \u064a\u0641\u0642\u062f \u0642\u0644\u0628\u0647 \u0628\u0625\u0631\u0627\u062f\u062a\u0647\u060c \u064a\u0639\u062c\u0632 \u0639\u0646 \u0627\u0644\u0627\u062d\u062a\u0641\u0627\u0638 \u0628\u0635\u0648\u0631\u062a\u0647. \u0641\u064a\u062a\u0628\u062f\u0651\u0644\u060c \u0648\u064a\u0643\u0631\u0631 \u0646\u0641\u0633\u0647\u060c \u0648\u064a\u0646\u0633\u0649 \u0627\u0644\u0647\u064a\u0626\u0629 \u0627\u0644\u062a\u064a \u062e\u064f\u0644\u0642 \u0639\u0644\u064a\u0647\u0627.\u00bb",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "\"Al-Khafa did not die. It is holding its breath. A world without its willing heart cannot hold its own shape. It shifts. It repeats. It forgets what it looked like before.\""
+            },
+            {
+              "language": "es",
+              "_value": "Al-Khafa no muri\u00f3. Contiene la respiraci\u00f3n. Un mundo sin un coraz\u00f3n entregado por voluntad propia no puede conservar su forma. Cambia. Se repite. Olvida c\u00f3mo era antes."
+            },
+            {
+              "language": "zh",
+              "_value": "Al-Khafa\u6ca1\u6709\u6b7b\u3002\u5b83\u53ea\u662f\u5c4f\u4f4f\u4e86\u547c\u5438\u3002\u5931\u53bb\u90a3\u9897\u7518\u613f\u5949\u732e\u7684\u5fc3\uff0c\u8fd9\u4e2a\u4e16\u754c\u4fbf\u65e0\u6cd5\u7ef4\u6301\u539f\u672c\u7684\u5f62\u6001\u3002\u5b83\u4e0d\u65ad\u53d8\u5e7b\uff0c\u4e0d\u65ad\u91cd\u590d\uff0c\u6e10\u6e10\u5fd8\u4e86\u81ea\u5df1\u539f\u6765\u7684\u6a21\u6837\u3002"
+            },
+            {
+              "language": "fr",
+              "_value": "Al-Khafa n\u2019est pas morte. Elle retient son souffle. Sans son c\u0153ur offert de plein gr\u00e9, le monde ne peut conserver sa forme. Il change. Il se r\u00e9p\u00e8te. Il oublie ce qu\u2019il \u00e9tait avant."
+            },
+            {
+              "language": "pl",
+              "_value": "Al-Khafa nie umar\u0142a. Wstrzymuje oddech. \u015awiat pozbawiony serca, kt\u00f3re oddaje si\u0119 z w\u0142asnej woli, nie zdo\u0142a zachowa\u0107 swojego kszta\u0142tu. Zmienia si\u0119. Powtarza si\u0119. Zapomina, jak wygl\u0105da\u0142 wcze\u015bniej."
+            },
+            {
+              "language": "ko",
+              "_value": "Al-Khafa\ub294 \uc8fd\uc9c0 \uc54a\uc558\ub2e4. \uc228\uc744 \uc8fd\uc774\uace0 \uc788\uc744 \ubfd0\uc774\ub2e4. \uae30\uaebc\uc774 \ub0b4\uc5b4\uc900 \uc2ec\uc7a5 \uc5c6\uc774 \uc774 \uc138\uacc4\ub294 \uc81c \ubaa8\uc2b5\uc744 \uc720\uc9c0\ud560 \uc218 \uc5c6\ub2e4. \uc138\uc0c1\uc740 \ubcc0\ud55c\ub2e4. \ubc18\ubcf5\ub41c\ub2e4. \uc608\uc804 \ubaa8\uc2b5\uc744 \uc78a\uc5b4 \uac04\ub2e4."
+            },
+            {
+              "language": "ru",
+              "_value": "\u0410\u043b\u044c-\u0425\u0430\u0444\u0430 \u043d\u0435 \u0443\u043c\u0435\u0440\u043b\u0430. \u041e\u043d\u0430 \u0437\u0430\u0442\u0430\u0438\u043b\u0430 \u0434\u044b\u0445\u0430\u043d\u0438\u0435. \u0411\u0435\u0437 \u0441\u0435\u0440\u0434\u0446\u0430, \u043e\u0442\u0434\u0430\u043d\u043d\u043e\u0433\u043e \u043f\u043e \u0434\u043e\u0431\u0440\u043e\u0439 \u0432\u043e\u043b\u0435, \u044d\u0442\u043e\u0442 \u043c\u0438\u0440 \u043d\u0435 \u043c\u043e\u0436\u0435\u0442 \u0441\u043e\u0445\u0440\u0430\u043d\u0438\u0442\u044c \u0441\u0432\u043e\u0439 \u043e\u0431\u043b\u0438\u043a. \u041e\u043d \u043c\u0435\u043d\u044f\u0435\u0442\u0441\u044f. \u041f\u043e\u0432\u0442\u043e\u0440\u044f\u0435\u0442\u0441\u044f. \u0417\u0430\u0431\u044b\u0432\u0430\u0435\u0442, \u043a\u0430\u043a\u0438\u043c \u0431\u044b\u043b \u043f\u0440\u0435\u0436\u0434\u0435."
+            },
+            {
+              "language": "de",
+              "_value": "Al-Khafa ist nicht tot. Die Welt h\u00e4lt den Atem an. Ohne ein Herz, das sich freiwillig hingibt, kann diese Welt ihre eigene Gestalt nicht bewahren. Sie ver\u00e4ndert sich. Sie wiederholt sich. Sie vergisst, wie sie einst aussah."
+            },
+            {
+              "language": "ja",
+              "_value": "Al-Khafa\u306f\u6b7b\u3093\u3067\u306f\u3044\u306a\u3044\u3002\u305f\u3060\u606f\u3092\u6f5c\u3081\u3066\u3044\u308b\u3002\u81ea\u3089\u9032\u3093\u3067\u6367\u3052\u3089\u308c\u305f\u5fc3\u306a\u304f\u3057\u3066\u3001\u3053\u306e\u4e16\u754c\u306f\u305d\u306e\u59ff\u3092\u4fdd\u3066\u306a\u3044\u3002\u59ff\u3092\u5909\u3048\u3001\u7e70\u308a\u8fd4\u3057\u3001\u304b\u3064\u3066\u306e\u59ff\u3092\u5fd8\u308c\u3066\u3044\u304f\u3002"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Al-Khafa n\u00e3o morreu. Est\u00e1 prendendo a respira\u00e7\u00e3o. Um mundo sem o cora\u00e7\u00e3o que se entrega por vontade pr\u00f3pria n\u00e3o consegue manter a pr\u00f3pria forma. Ele muda. Se repete. Esquece como era antes."
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u963f\u723e\u54c8\u6cd5\u6c92\u6709\u6b7b\u53bb\u3002\u5b83\u53ea\u662f\u5c4f\u4f4f\u4e86\u6c23\u606f\u3002\u5c11\u4e86\u90a3\u9846\u7518\u9858\u5949\u737b\u7684\u5fc3\uff0c\u9019\u500b\u4e16\u754c\u4fbf\u7121\u6cd5\u7dad\u6301\u539f\u8c8c\u3002\u5b83\u4e0d\u65b7\u8b8a\u5316\uff0c\u4e0d\u65b7\u91cd\u8907\uff0c\u6f38\u6f38\u5fd8\u4e86\u81ea\u5df1\u539f\u672c\u7684\u6a21\u6a23\u3002"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "InGameStory_5",
+          "originalValue": "\u0641\u064a \u0642\u0644\u0628 \u0647\u0630\u0627 \u0627\u0644\u0639\u0627\u0644\u0645 \u0634\u062c\u0631\u0629\u064c \u0623\u0642\u062f\u0645 \u0645\u0646 \u0627\u0644\u062d\u0627\u0643\u0645 \u0646\u0641\u0633\u0647. \u0644\u0627 \u062a\u0623\u062e\u0630... \u0628\u0644 \u062a\u0633\u062a\u0642\u0628\u0644. \u0648\u0645\u0627 \u0644\u0627 \u064a\u064f\u0642\u062f\u0651\u064e\u0645 \u0625\u0644\u064a\u0647\u0627 \u0637\u0648\u0639\u064b\u0627\u060c \u062a\u0631\u0641\u0636\u0647... \u0648\u064a\u0631\u0641\u0636\u0647 \u0627\u0644\u0639\u0627\u0644\u0645 \u0645\u0639\u0647\u0627.",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "\"There is a tree at the center of this world that is older than its ruler. It does not take. It receives. And what it receives must come freely or it will reject it, and everything with it.\""
+            },
+            {
+              "language": "es",
+              "_value": "En el centro de este mundo hay un \u00e1rbol m\u00e1s antiguo que su gobernante. No toma. Recibe. Todo lo que recibe debe entreg\u00e1rsele de buen grado. Si no, lo rechazar\u00e1 junto con todo lo dem\u00e1s."
+            },
+            {
+              "language": "zh",
+              "_value": "\u8fd9\u4e16\u754c\u7684\u4e2d\u5fc3\u6709\u4e00\u68f5\u6811\uff0c\u5b83\u6bd4\u7edf\u6cbb\u8005\u66f4\u52a0\u53e4\u8001\u3002\u5b83\u4ece\u4e0d\u7d22\u53d6\uff0c\u53ea\u63a5\u53d7\u9988\u8d60\u3002\u5b83\u6240\u63a5\u6536\u7684\u4e00\u5207\uff0c\u90fd\u5fc5\u987b\u662f\u81ea\u613f\u5949\u4e0a\u7684\uff1b\u5426\u5219\uff0c\u5b83\u4fbf\u4f1a\u62d2\u7edd\uff0c\u800c\u6574\u4e2a\u4e16\u754c\u4e5f\u5c06\u968f\u4e4b\u88ab\u62d2\u7edd\u3002"
+            },
+            {
+              "language": "fr",
+              "_value": "Au c\u0153ur de ce monde se trouve un arbre plus ancien que son souverain. Il ne prend pas. Il re\u00e7oit. Tout ce qu\u2019il re\u00e7oit doit lui \u00eatre offert de plein gr\u00e9, sans quoi il le rejettera avec tout ce qui l\u2019accompagne."
+            },
+            {
+              "language": "pl",
+              "_value": "W samym sercu tego \u015bwiata ro\u015bnie drzewo starsze ni\u017c jego w\u0142adca. Nie zabiera. Przyjmuje. To, co otrzymuje, musi zosta\u0107 ofiarowane z w\u0142asnej woli. Inaczej odrzuci dar i wszystko, co si\u0119 z nim wi\u0105\u017ce."
+            },
+            {
+              "language": "ko",
+              "_value": "\uc774 \uc138\uacc4 \ud55c\uac00\uc6b4\ub370\uc5d0\ub294 \ud1b5\uce58\uc790\ubcf4\ub2e4 \uc624\ub798\ub41c \ub098\ubb34\uac00 \uc788\ub2e4. \ub098\ubb34\ub294 \ube7c\uc557\uc9c0 \uc54a\ub294\ub2e4. \ubc1b\uc544\ub4e4\uc778\ub2e4. \ub098\ubb34\uac00 \ubc1b\ub294 \uac83\uc740 \ubc18\ub4dc\uc2dc \uc790\ubc1c\uc801\uc73c\ub85c \ubc14\uccd0\uc838\uc57c \ud55c\ub2e4. \uadf8\ub807\uc9c0 \uc54a\uc73c\uba74 \ub098\ubb34\ub294 \uadf8\uac83\uc744 \uac70\ubd80\ud558\uace0, \uadf8\uac83\uacfc \ud568\uaed8 \uc628 \ubaa8\ub4e0 \uac83\uae4c\uc9c0 \uac70\ubd80\ud560 \uac83\uc774\ub2e4."
+            },
+            {
+              "language": "ru",
+              "_value": "\u0412 \u0446\u0435\u043d\u0442\u0440\u0435 \u044d\u0442\u043e\u0433\u043e \u043c\u0438\u0440\u0430 \u0440\u0430\u0441\u0442\u0451\u0442 \u0434\u0435\u0440\u0435\u0432\u043e, \u043a\u043e\u0442\u043e\u0440\u043e\u0435 \u0441\u0442\u0430\u0440\u0448\u0435 \u0441\u0430\u043c\u043e\u0433\u043e \u043f\u0440\u0430\u0432\u0438\u0442\u0435\u043b\u044f. \u041e\u043d\u043e \u043d\u0435 \u0431\u0435\u0440\u0451\u0442, \u0430 \u043f\u0440\u0438\u043d\u0438\u043c\u0430\u0435\u0442. \u0418 \u0442\u043e, \u0447\u0442\u043e \u043e\u043d\u043e \u043f\u0440\u0438\u043d\u0438\u043c\u0430\u0435\u0442, \u0434\u043e\u043b\u0436\u043d\u043e \u0431\u044b\u0442\u044c \u043e\u0442\u0434\u0430\u043d\u043e \u0434\u043e\u0431\u0440\u043e\u0432\u043e\u043b\u044c\u043d\u043e. \u0418\u043d\u0430\u0447\u0435 \u043e\u043d\u043e \u043e\u0442\u0432\u0435\u0440\u0433\u043d\u0435\u0442 \u0434\u0430\u0440, \u0430 \u0437\u0430\u043e\u0434\u043d\u043e \u0438 \u0432\u0441\u0451 \u043e\u0441\u0442\u0430\u043b\u044c\u043d\u043e\u0435."
+            },
+            {
+              "language": "de",
+              "_value": "Im Zentrum dieser Welt steht ein Baum, \u00e4lter als ihr Herrscher. Er nimmt nicht. Er empf\u00e4ngt. Was er empf\u00e4ngt, muss freiwillig gegeben werden. Sonst weist er es zur\u00fcck und mit ihm alles andere."
+            },
+            {
+              "language": "ja",
+              "_value": "\u3053\u306e\u4e16\u754c\u306e\u4e2d\u5fc3\u306b\u306f\u3001\u7d71\u6cbb\u8005\u3088\u308a\u3082\u53e4\u3044\u6728\u304c\u3042\u308b\u3002\u6728\u306f\u596a\u308f\u306a\u3044\u3002\u53d7\u3051\u53d6\u308b\u306e\u3060\u3002\u6728\u304c\u53d7\u3051\u53d6\u308b\u3082\u306e\u306f\u3001\u81ea\u3089\u306e\u610f\u5fd7\u3067\u6367\u3052\u3089\u308c\u306a\u3051\u308c\u3070\u306a\u3089\u306a\u3044\u3002\u305d\u3046\u3067\u306a\u3051\u308c\u3070\u3001\u6728\u306f\u305d\u308c\u3092\u62d2\u307f\u3001\u305d\u308c\u306b\u4f34\u3046\u3059\u3079\u3066\u3092\u62d2\u3080\u3002"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "No centro deste mundo h\u00e1 uma \u00e1rvore mais antiga que seu governante. Ela n\u00e3o toma. Ela recebe. Tudo o que recebe precisa ser oferecido de livre vontade. Caso contr\u00e1rio, ela o rejeitar\u00e1, junto com tudo o que vier com ele."
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u4e16\u754c\u7684\u4e2d\u5fc3\u6709\u4e00\u68f5\u6a39\uff0c\u6bd4\u7d71\u6cbb\u9019\u500b\u4e16\u754c\u7684\u541b\u738b\u9084\u8981\u53e4\u8001\u3002\u5b83\u5f9e\u4e0d\u7d22\u53d6\uff0c\u53ea\u63a5\u53d7\u8d08\u8207\u3002\u82e5\u975e\u51fa\u65bc\u81ea\u9858\uff0c\u90a3\u4efd\u737b\u79ae\uff0c\u9023\u540c\u5176\u9918\u7684\u4e00\u5207\uff0c\u5b83\u90fd\u6703\u62d2\u7d55\u3002"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "InGameStory_6",
+          "originalValue": "\u0623\u062d\u0628\u0651 \u0627\u0628\u0646\u062a\u0647 \u0643\u0645\u0627 \u064a\u064f\u062d\u0628 \u0627\u0644\u062d\u0627\u0643\u0645 \u062a\u0627\u062c\u0647. \u0644\u0645 \u064a\u0633\u0623\u0644\u0647\u0627 \u064a\u0648\u0645\u064b\u0627: \u0645\u0627\u0630\u0627 \u062a\u0631\u064a\u062f\u064a\u0646\u061f \u0623\u0642\u0646\u0639 \u0646\u0641\u0633\u0647 \u0623\u0646 \u0630\u0644\u0643 \u062d\u0628. \u0648\u0644\u0639\u0644\u0647 \u0643\u0627\u0646 \u0643\u0630\u0644\u0643... \u0644\u0643\u0646 \u0627\u0644\u062d\u0628 \u0627\u0644\u0630\u064a \u0644\u0627 \u064a\u064f\u0635\u063a\u064a\u060c \u0644\u064a\u0633 \u0625\u0644\u0627 \u0648\u062c\u0647\u064b\u0627 \u0622\u062e\u0631 \u0644\u062a\u0633\u0644\u0637.",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "\"He loved his daughter the way a ruler loves his crown. He never once asked: what do you want? He told himself it was love. It may have been. But love that does not listen is just another word for force.\""
+            },
+            {
+              "language": "es",
+              "_value": "La amaba como un gobernante ama su corona. Nunca le pregunt\u00f3: \u00ab\u00bfQu\u00e9 quieres?\u00bb Se dijo a s\u00ed mismo que era amor. Tal vez lo fuera. Pero el amor que no escucha no es m\u00e1s que una forma de coacci\u00f3n."
+            },
+            {
+              "language": "zh",
+              "_value": "\u4ed6\u7231\u5973\u513f\uff0c\u5c31\u50cf\u7edf\u6cbb\u8005\u7231\u81ea\u5df1\u7684\u738b\u51a0\u3002\u4ed6\u4ece\u672a\u95ee\u8fc7\u5979\uff1a\u201c\u4f60\u60f3\u8981\u4ec0\u4e48\uff1f\u201d\u4ed6\u544a\u8bc9\u81ea\u5df1\uff0c\u90a3\u5c31\u662f\u7231\u3002\u4e5f\u8bb8\u66fe\u7ecf\u662f\u5427\u3002\u4f46\u4e0d\u61c2\u503e\u542c\u7684\u7231\uff0c\u4e0d\u8fc7\u662f\u5f3a\u8feb\u7684\u53e6\u4e00\u79cd\u8bf4\u6cd5\u3002"
+            },
+            {
+              "language": "fr",
+              "_value": "Il aimait sa fille comme un souverain aime sa couronne. Jamais il ne lui a demand\u00e9 : \u00ab Que veux-tu ? \u00bb Il se disait que c\u2019\u00e9tait de l\u2019amour. Peut-\u00eatre que \u00e7a l\u2019\u00e9tait. Mais un amour qui n\u2019\u00e9coute pas, c\u2019est une autre fa\u00e7on d\u2019imposer sa volont\u00e9."
+            },
+            {
+              "language": "pl",
+              "_value": "Kocha\u0142 c\u00f3rk\u0119 tak, jak w\u0142adca kocha swoj\u0105 koron\u0119. Ani razu nie zapyta\u0142: \u201eCzego pragniesz?\u201d Wmawia\u0142 sobie, \u017ce to mi\u0142o\u015b\u0107. Mo\u017ce rzeczywi\u015bcie ni\u0105 by\u0142a. Ale mi\u0142o\u015b\u0107, kt\u00f3ra nie s\u0142ucha, to tylko inna forma przymusu."
+            },
+            {
+              "language": "ko",
+              "_value": "\uadf8\ub294 \ud1b5\uce58\uc790\uac00 \uc655\uad00\uc744 \uc0ac\ub791\ud558\ub4ef \ub538\uc744 \uc0ac\ub791\ud588\ub2e4. \ub2e8 \ud55c \ubc88\ub3c4 \ubb3c\uc5b4\ubcf8 \uc801\uc774 \uc5c6\uc5c8\ub2e4. \u201c\ub10c \ubb58 \uc6d0\ud558\ub2c8?\u201d \uc2a4\uc2a4\ub85c\ub294 \uadf8\uac83\uc774 \uc0ac\ub791\uc774\ub77c\uace0 \ubbff\uc5c8\ub2e4. \uc5b4\uca4c\uba74 \uc0ac\ub791\uc774\uc5c8\uc744\uc9c0\ub3c4 \ubaa8\ub978\ub2e4. \ud558\uc9c0\ub9cc \uadc0 \uae30\uc6b8\uc774\uc9c0 \uc54a\ub294 \uc0ac\ub791\uc740 \uadf8\uc800 \uac15\uc694\uc758 \ub2e4\ub978 \uc774\ub984\uc77c \ubfd0\uc774\ub2e4."
+            },
+            {
+              "language": "ru",
+              "_value": "\u041e\u043d \u043b\u044e\u0431\u0438\u043b \u0434\u043e\u0447\u044c, \u043a\u0430\u043a \u043f\u0440\u0430\u0432\u0438\u0442\u0435\u043b\u044c \u043b\u044e\u0431\u0438\u0442 \u0441\u0432\u043e\u044e \u043a\u043e\u0440\u043e\u043d\u0443. \u041e\u043d \u043d\u0438 \u0440\u0430\u0437\u0443 \u043d\u0435 \u0441\u043f\u0440\u043e\u0441\u0438\u043b \u0435\u0451: \u00ab\u0427\u0435\u0433\u043e \u0442\u044b \u0445\u043e\u0447\u0435\u0448\u044c?\u00bb \u041e\u043d \u0443\u0432\u0435\u0440\u044f\u043b \u0441\u0435\u0431\u044f, \u0447\u0442\u043e \u044d\u0442\u043e \u043b\u044e\u0431\u043e\u0432\u044c. \u041c\u043e\u0436\u0435\u0442, \u0442\u0430\u043a \u0438 \u0431\u044b\u043b\u043e. \u041d\u043e \u043b\u044e\u0431\u043e\u0432\u044c, \u043a\u043e\u0442\u043e\u0440\u0430\u044f \u043d\u0435 \u0443\u043c\u0435\u0435\u0442 \u0441\u043b\u0443\u0448\u0430\u0442\u044c, \u0432\u0441\u0435\u0433\u043e \u043b\u0438\u0448\u044c \u0434\u0440\u0443\u0433\u043e\u0435 \u0441\u043b\u043e\u0432\u043e \u0434\u043b\u044f \u043f\u0440\u0438\u043d\u0443\u0436\u0434\u0435\u043d\u0438\u044f."
+            },
+            {
+              "language": "de",
+              "_value": "Er liebte seine Tochter, wie ein Herrscher seine Krone liebt. Nicht ein einziges Mal fragte er sie: \u201eWas willst du?\u201c Er redete sich ein, es sei Liebe. Vielleicht war es das auch. Aber Liebe, die nicht zuh\u00f6rt, ist nur ein anderes Wort f\u00fcr Zwang."
+            },
+            {
+              "language": "ja",
+              "_value": "\u5f7c\u306f\u5a18\u3092\u3001\u7d71\u6cbb\u8005\u304c\u738b\u51a0\u3092\u611b\u3059\u308b\u3088\u3046\u306b\u611b\u3057\u305f\u3002\u4e00\u5ea6\u3082\u5c0b\u306d\u305f\u3053\u3068\u306f\u306a\u304b\u3063\u305f\u3002\u300c\u541b\u306f\u4f55\u3092\u671b\u3080\uff1f\u300d\u3068\u3002\u305d\u308c\u3092\u611b\u3060\u3068\u8a00\u3044\u805e\u304b\u305b\u3066\u3044\u305f\u3002\u305d\u3046\u3060\u3063\u305f\u306e\u304b\u3082\u3057\u308c\u306a\u3044\u3002\u3060\u304c\u3001\u8033\u3092\u50be\u3051\u306a\u3044\u611b\u306f\u3001\u305f\u3060\u5f37\u3044\u308b\u3053\u3068\u306e\u5225\u306e\u547c\u3073\u540d\u306b\u3059\u304e\u306a\u3044\u3002"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Ele amava a filha como um governante ama a pr\u00f3pria coroa. Nunca perguntou: \u201cO que voc\u00ea quer?\u201d Dizia a si mesmo que aquilo era amor. Talvez fosse. Mas o amor que n\u00e3o sabe ouvir \u00e9 s\u00f3 outra forma de impor a pr\u00f3pria vontade."
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u4ed6\u611b\u5973\u5152\uff0c\u5c31\u50cf\u541b\u738b\u611b\u8457\u81ea\u5df1\u7684\u738b\u51a0\u3002\u4ed6\u5f9e\u6c92\u554f\u904e\u5979\u4e00\u53e5\uff1a\u300c\u59b3\u60f3\u8981\u4ec0\u9ebc\uff1f\u300d\u4ed6\u544a\u8a34\u81ea\u5df1\uff0c\u90a3\u5c31\u662f\u611b\u3002\u4e5f\u8a31\u771f\u7684\u662f\u5427\u3002\u53ef\u82e5\u662f\u4e0d\u80af\u50be\u807d\uff0c\u518d\u600e\u9ebc\u8aaa\u662f\u611b\uff0c\u4e5f\u53ea\u662f\u5f37\u6c42\u3002"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "InGameStory_7",
+          "originalValue": "\u0623\u062f\u0631\u0643 \u062d\u0627\u0631\u0633 \u0627\u0644\u0628\u0648\u0627\u0628\u0629 \u0645\u0627 \u0639\u062c\u0632 \u0627\u0644\u062d\u0627\u0643\u0645 \u0639\u0646 \u0625\u062f\u0631\u0627\u0643\u0647. \u0641\u0645\u0627 \u064a\u064f\u0645\u0646\u062d \u0637\u0648\u0639\u0627 \u064a\u0634\u0641\u064a, \u0648\u0645\u0627 \u064a\u0646\u0632\u0639 \u0628\u0627\u0644\u0642\u0648\u0629 \u064a\u0647\u0644\u0643. \u0644\u0630\u0644\u0643 \u062e\u062a\u0645\u0647\u0627\u060c \u0648\u0647\u0648 \u064a\u0639\u0644\u0645 \u0623\u0646 \u0627\u0644\u0639\u0627\u0644\u0645 \u0633\u064a\u0648\u0627\u0635\u0644 \u0627\u0644\u0627\u0646\u0647\u064a\u0627\u0631\u060c \u0648\u0623\u0646 \u0627\u0644\u062d\u0627\u0643\u0645 \u0644\u0646 \u064a\u063a\u0641\u0631 \u0644\u0647 \u0623\u0628\u062f\u064b\u0627.",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "\u201cThe gatekeeper understood what the ruler could not. Power given freely heals. Power taken by force destroys. So he sealed her away knowing the world would keep deteriorating, knowing the ruler would never forgive him.\u201d"
+            },
+            {
+              "language": "es",
+              "_value": "El guardi\u00e1n de la puerta comprendi\u00f3 lo que el gobernante no. El poder que se entrega libremente sana. El poder arrebatado por la fuerza destruye. Por eso la sell\u00f3, sabiendo que el mundo seguir\u00eda deterior\u00e1ndose y que el gobernante nunca se lo perdonar\u00eda."
+            },
+            {
+              "language": "zh",
+              "_value": "\u5b88\u95e8\u4eba\u660e\u767d\u7edf\u6cbb\u8005\u4e0d\u660e\u767d\u7684\u9053\u7406\uff1a\u81ea\u613f\u7ed9\u4e88\u7684\u529b\u91cf\u80fd\u591f\u6cbb\u6108\uff0c\u5f3a\u884c\u593a\u53d6\u7684\u529b\u91cf\u53ea\u4f1a\u5e26\u6765\u6bc1\u706d\u3002\u56e0\u6b64\uff0c\u4ed6\u5c01\u5370\u4e86\u5979\uff0c\u660e\u77e5\u4e16\u754c\u4f1a\u7ee7\u7eed\u8870\u8d25\uff0c\u4e5f\u660e\u77e5\u7edf\u6cbb\u8005\u6c38\u8fdc\u4e0d\u4f1a\u539f\u8c05\u4ed6\u3002"
+            },
+            {
+              "language": "fr",
+              "_value": "Le gardien du portail avait compris ce que le souverain ne pouvait pas comprendre. Le pouvoir offert librement gu\u00e9rit. Le pouvoir arrach\u00e9 par la force d\u00e9truit. Alors il l\u2019a scell\u00e9e, sachant que le monde continuerait de d\u00e9p\u00e9rir et que le souverain ne lui pardonnerait jamais."
+            },
+            {
+              "language": "pl",
+              "_value": "Stra\u017cnik Bramy poj\u0105\u0142 to, czego nie rozumia\u0142 w\u0142adca. Moc ofiarowana dobrowolnie leczy. Moc zdobyta si\u0142\u0105 niszczy. Dlatego zapiecz\u0119towa\u0142 j\u0105, wiedz\u0105c, \u017ce \u015bwiat b\u0119dzie dalej podupada\u0107 i \u017ce w\u0142adca nigdy mu tego nie wybaczy."
+            },
+            {
+              "language": "ko",
+              "_value": "\ubb38\uc9c0\uae30\ub294 \ud1b5\uce58\uc790\uac00 \uc54c\uc9c0 \ubabb\ud55c \uac83\uc744 \uc774\ud574\ud588\ub2e4. \uc790\ubc1c\uc801\uc73c\ub85c \ub0b4\uc5b4\uc900 \ud798\uc740 \uce58\uc720\ud55c\ub2e4. \uac15\uc81c\ub85c \ube7c\uc557\uc740 \ud798\uc740 \ud30c\uad34\ud55c\ub2e4. \uadf8\ub798\uc11c \uadf8\ub294 \uadf8\ub140\ub97c \ubd09\uc778\ud588\ub2e4. \uc138\uc0c1\uc774 \uacc4\uc18d \uc1e0\ub77d\ud560 \uac83\uc784\uc744, \ud1b5\uce58\uc790\uac00 \uacb0\ucf54 \uc790\uc2e0\uc744 \uc6a9\uc11c\ud558\uc9c0 \uc54a\uc73c\ub9ac\ub780 \uac83\uc744 \uc54c\uba74\uc11c\ub3c4."
+            },
+            {
+              "language": "ru",
+              "_value": "\u0421\u0442\u0440\u0430\u0436 \u0432\u043e\u0440\u043e\u0442 \u043f\u043e\u043d\u044f\u043b \u0442\u043e, \u0447\u0435\u0433\u043e \u043d\u0435 \u043f\u043e\u043d\u044f\u043b \u043f\u0440\u0430\u0432\u0438\u0442\u0435\u043b\u044c. \u0421\u0438\u043b\u0430, \u043e\u0442\u0434\u0430\u043d\u043d\u0430\u044f \u0434\u043e\u0431\u0440\u043e\u0432\u043e\u043b\u044c\u043d\u043e, \u0438\u0441\u0446\u0435\u043b\u044f\u0435\u0442. \u0421\u0438\u043b\u0430, \u043e\u0442\u043d\u044f\u0442\u0430\u044f \u0441\u0438\u043b\u043e\u0439, \u0440\u0430\u0437\u0440\u0443\u0448\u0430\u0435\u0442. \u041f\u043e\u044d\u0442\u043e\u043c\u0443 \u043e\u043d \u0437\u0430\u043f\u0435\u0447\u0430\u0442\u0430\u043b \u0435\u0451, \u0437\u043d\u0430\u044f, \u0447\u0442\u043e \u043c\u0438\u0440 \u0431\u0443\u0434\u0435\u0442 \u0438 \u0434\u0430\u043b\u044c\u0448\u0435 \u043f\u0440\u0438\u0445\u043e\u0434\u0438\u0442\u044c \u0432 \u0443\u043f\u0430\u0434\u043e\u043a \u0438 \u0447\u0442\u043e \u043f\u0440\u0430\u0432\u0438\u0442\u0435\u043b\u044c \u043d\u0438\u043a\u043e\u0433\u0434\u0430 \u0435\u0433\u043e \u043d\u0435 \u043f\u0440\u043e\u0441\u0442\u0438\u0442."
+            },
+            {
+              "language": "de",
+              "_value": "Der Torw\u00e4chter begriff, was der Herrscher nicht begriff. Freiwillig gegebene Macht heilt. Mit Gewalt entrissene Macht zerst\u00f6rt. Also versiegelte er sie, wohl wissend, dass die Welt weiter verfallen und der Herrscher ihm niemals verzeihen w\u00fcrde."
+            },
+            {
+              "language": "ja",
+              "_value": "\u9580\u756a\u306f\u3001\u7d71\u6cbb\u8005\u306b\u306f\u308f\u304b\u3089\u306a\u304b\u3063\u305f\u3053\u3068\u3092\u7406\u89e3\u3057\u3066\u3044\u305f\u3002\u81ea\u3089\u9032\u3093\u3067\u4e0e\u3048\u3089\u308c\u305f\u529b\u306f\u7652\u3084\u3059\u3002\u529b\u305a\u304f\u3067\u596a\u308f\u308c\u305f\u529b\u306f\u7834\u58ca\u3092\u3082\u305f\u3089\u3059\u3002\u3060\u304b\u3089\u5f7c\u306f\u5f7c\u5973\u3092\u5c01\u3058\u305f\u3002\u4e16\u754c\u304c\u8870\u3048\u7d9a\u3051\u308b\u3053\u3068\u3082\u3001\u7d71\u6cbb\u8005\u304c\u6c7a\u3057\u3066\u81ea\u5206\u3092\u8a31\u3055\u306a\u3044\u3053\u3068\u3082\u627f\u77e5\u306e\u4e0a\u3067\u3002"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "O guardi\u00e3o do portal entendeu o que o governante n\u00e3o conseguiu. O poder oferecido de livre vontade cura. O poder tomado \u00e0 for\u00e7a destr\u00f3i. Por isso, ele a selou, sabendo que o mundo continuaria se deteriorando e que o governante jamais o perdoaria."
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u6709\u500b\u9053\u7406\uff0c\u541b\u738b\u59cb\u7d42\u4e0d\u61c2\uff0c\u5b88\u9580\u4eba\u537b\u660e\u767d\u3002\u81ea\u9858\u7d66\u4e88\u7684\u529b\u91cf\u80fd\u6cbb\u7652\uff0c\u5f37\u884c\u596a\u4f86\u7684\u529b\u91cf\u53ea\u6703\u6bc0\u6ec5\u3002\u4ed6\u660e\u77e5\u4e16\u754c\u6703\u7e7c\u7e8c\u8870\u6557\uff0c\u4e5f\u660e\u77e5\u541b\u738b\u6c38\u9060\u4e0d\u6703\u539f\u8ad2\u4ed6\uff0c\u4ecd\u9078\u64c7\u5c01\u5370\u4e86\u5979\u3002"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "InGameStory_8",
+          "originalValue": "\u0645\u0627 \u062d\u0645\u0644\u062a\u0647 \u0628\u064a\u0646 \u064a\u062f\u064a\u0643 \u0644\u0645 \u064a\u0643\u0646 \u0644\u0639\u0628\u0629\u064b \u0644\u0637\u0641\u0644. \u0643\u0627\u0646 \u0631\u0648\u062d\u064b\u0627 \u0646\u0633\u064a \u0627\u0644\u0639\u0627\u0644\u0645 \u0627\u0633\u0645\u0647\u0627\u060c \u0648\u0644\u0645 \u062a\u0646\u0633\u064e \u0647\u064a \u0637\u0631\u064a\u0642 \u0627\u0644\u0639\u0648\u062f\u0629.",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "\u201cThe doll in your hands is not a doll. A soul was sealed inside it. A soul that has felt every loop through your hands, every decision you made, every moment you carried it without knowing what it was. It did not choose to be sealed. But it chose to stay. And it has already decided what comes next.\""
+            },
+            {
+              "language": "es",
+              "_value": "La mu\u00f1eca que tienes entre las manos no es una mu\u00f1eca. Un alma fue sellada en su interior. Un alma que ha sentido, a trav\u00e9s de tus manos, cada bucle, cada decisi\u00f3n que tomaste y cada instante que la llevaste contigo sin saber lo que era. No eligi\u00f3 ser sellada, pero s\u00ed quedarse. Y ya ha decidido lo que vendr\u00e1."
+            },
+            {
+              "language": "zh",
+              "_value": "\u4f60\u624b\u4e2d\u7684\u90a3\u4e2a\u5a03\u5a03\uff0c\u5e76\u975e\u771f\u6b63\u7684\u5a03\u5a03\u3002\u5b83\u4f53\u5185\u5c01\u7740\u4e00\u4e2a\u7075\u9b42\u3002\u8fd9\u4e2a\u7075\u9b42\u900f\u8fc7\u4f60\u7684\u53cc\u624b\uff0c\u611f\u53d7\u8fc7\u6bcf\u4e00\u6b21\u5faa\u73af\u3001\u4f60\u505a\u51fa\u7684\u6bcf\u4e00\u4e2a\u51b3\u5b9a\uff0c\u4e5f\u611f\u53d7\u8fc7\u4f60\u5728\u4e0d\u77e5\u5b83\u4e3a\u4f55\u7269\u65f6\u5e26\u7740\u5b83\u8d70\u8fc7\u7684\u6bcf\u4e00\u523b\u3002\u5b83\u5e76\u975e\u81ea\u613f\u88ab\u5c01\u5370\u5176\u4e2d\uff0c\u5374\u9009\u62e9\u7559\u4e0b\u3002\u800c\u63a5\u4e0b\u6765\u4f1a\u53d1\u751f\u4ec0\u4e48\uff0c\u5b83\u65e9\u5df2\u505a\u51fa\u51b3\u5b9a\u3002"
+            },
+            {
+              "language": "fr",
+              "_value": "La poup\u00e9e que tu tiens entre les mains n\u2019est pas une poup\u00e9e. Une \u00e2me y a \u00e9t\u00e9 scell\u00e9e. Cette \u00e2me a ressenti, au creux de tes mains, chaque boucle, chacune de tes d\u00e9cisions et chaque instant o\u00f9 tu l\u2019as port\u00e9e sans savoir ce qu\u2019elle \u00e9tait. Elle n\u2019a pas choisi d\u2019\u00eatre scell\u00e9e. Mais elle a choisi de rester. Et elle a d\u00e9j\u00e0 d\u00e9cid\u00e9 de la suite."
+            },
+            {
+              "language": "pl",
+              "_value": "Lalka w twoich r\u0119kach nie jest lalk\u0105. Zapiecz\u0119towano w niej dusz\u0119. Dusz\u0119, kt\u00f3ra w twoich r\u0119kach odczu\u0142a ka\u017cd\u0105 p\u0119tl\u0119, ka\u017cd\u0105 twoj\u0105 decyzj\u0119 i ka\u017cd\u0105 chwil\u0119, gdy j\u0105 nios\u0142e\u015b, nie wiedz\u0105c, czym jest. Nie zdecydowa\u0142a o swoim zapiecz\u0119towaniu. Ale sama zdecydowa\u0142a, by pozosta\u0107. I ju\u017c postanowi\u0142a, co b\u0119dzie dalej."
+            },
+            {
+              "language": "ko",
+              "_value": "\ub124 \uc190\uc5d0 \ub4e0 \uc778\ud615\uc740 \uc778\ud615\uc774 \uc544\ub2c8\ub2e4. \uadf8 \uc548\uc5d0\ub294 \uc601\ud63c \ud558\ub098\uac00 \ubd09\uc778\ub418\uc5b4 \uc788\uc5c8\ub2e4. \uadf8 \uc601\ud63c\uc740 \ub124 \uc190\uc5d0 \ub4e4\ub824 \ub9e4 \ub8e8\ud504\ub97c \uacaa\uc5c8\ub2e4. \ub124\uac00 \ub0b4\ub9b0 \uacb0\uc815 \ud558\ub098\ud558\ub098\ub3c4, \uc778\ud615\uc758 \uc815\uccb4\ub97c \ubaa8\ub978 \ucc44 \ub4e4\uace0 \ub2e4\ub2cc \ubaa8\ub4e0 \uc21c\uac04\ub3c4 \ub290\uaf08\ub2e4. \uadf8 \uc601\ud63c\uc740 \ubd09\uc778\ub418\uae30\ub97c \uc120\ud0dd\ud558\uc9c0 \uc54a\uc558\ub2e4. \ud558\uc9c0\ub9cc \ub0a8\uae30\ub85c\ub294 \uc2a4\uc2a4\ub85c \uc120\ud0dd\ud588\ub2e4. \uadf8\ub9ac\uace0 \ub2e4\uc74c\uc5d0 \uc77c\uc5b4\ub0a0 \uc77c\uc740 \uc774\ubbf8 \uacb0\uc815\ud588\ub2e4."
+            },
+            {
+              "language": "ru",
+              "_value": "\u041a\u0443\u043a\u043b\u0430 \u0432 \u0442\u0432\u043e\u0438\u0445 \u0440\u0443\u043a\u0430\u0445 \u0432\u043e\u0432\u0441\u0435 \u043d\u0435 \u043a\u0443\u043a\u043b\u0430. \u0412\u043d\u0443\u0442\u0440\u0438 \u043d\u0435\u0451 \u0437\u0430\u043f\u0435\u0447\u0430\u0442\u0430\u043d\u0430 \u0434\u0443\u0448\u0430. \u041e\u043d\u0430 \u0447\u0443\u0432\u0441\u0442\u0432\u043e\u0432\u0430\u043b\u0430 \u043a\u0430\u0436\u0434\u044b\u0439 \u0446\u0438\u043a\u043b, \u043f\u0440\u043e\u0439\u0434\u0435\u043d\u043d\u044b\u0439 \u0432\u043c\u0435\u0441\u0442\u0435 \u0441 \u0442\u043e\u0431\u043e\u0439, \u043a\u0430\u0436\u0434\u043e\u0435 \u0442\u0432\u043e\u0451 \u0440\u0435\u0448\u0435\u043d\u0438\u0435 \u0438 \u043a\u0430\u0436\u0434\u043e\u0435 \u043c\u0433\u043d\u043e\u0432\u0435\u043d\u0438\u0435, \u043a\u043e\u0433\u0434\u0430 \u0442\u044b \u043d\u0451\u0441 \u0435\u0451, \u043d\u0435 \u0437\u043d\u0430\u044f, \u0447\u0442\u043e \u043e\u043d\u0430 \u0442\u0430\u043a\u043e\u0435. \u041e\u043d\u0430 \u043d\u0435 \u0432\u044b\u0431\u0438\u0440\u0430\u043b\u0430 \u0431\u044b\u0442\u044c \u0437\u0430\u043f\u0435\u0447\u0430\u0442\u0430\u043d\u043d\u043e\u0439, \u043d\u043e \u043e\u0441\u0442\u0430\u0442\u044c\u0441\u044f \u0440\u0435\u0448\u0438\u043b\u0430 \u0441\u0430\u043c\u0430. \u0418 \u0443\u0436\u0435 \u0440\u0435\u0448\u0438\u043b\u0430, \u0447\u0442\u043e \u0431\u0443\u0434\u0435\u0442 \u0434\u0430\u043b\u044c\u0448\u0435."
+            },
+            {
+              "language": "de",
+              "_value": "Die Puppe in deinen H\u00e4nden ist keine Puppe. In ihr wurde eine Seele versiegelt. Eine Seele, die in deinen H\u00e4nden jeden Durchlauf gesp\u00fcrt hat, jede deiner Entscheidungen und jeden Augenblick, in dem du sie getragen hast, ohne zu wissen, was sie war. Sie hat nicht gew\u00e4hlt, versiegelt zu werden. Doch zu bleiben war ihre Entscheidung. Und sie hat bereits entschieden, was als N\u00e4chstes kommt."
+            },
+            {
+              "language": "ja",
+              "_value": "\u3042\u306a\u305f\u306e\u624b\u306e\u4e2d\u306b\u3042\u308b\u4eba\u5f62\u306f\u3001\u4eba\u5f62\u3067\u306f\u306a\u3044\u3002\u305d\u306e\u4e2d\u306b\u306f\u9b42\u304c\u5c01\u3058\u3089\u308c\u3066\u3044\u305f\u3002\u305d\u306e\u9b42\u306f\u3001\u3042\u306a\u305f\u306e\u624b\u306e\u4e2d\u3067\u904e\u3054\u3057\u305f\u3059\u3079\u3066\u306e\u30eb\u30fc\u30d7\u3068\u3001\u3042\u306a\u305f\u304c\u4e0b\u3057\u305f\u3059\u3079\u3066\u306e\u6c7a\u65ad\u3001\u305d\u3057\u3066\u305d\u308c\u304c\u4f55\u304b\u3082\u77e5\u3089\u305a\u306b\u904b\u3093\u3067\u3044\u305f\u4e00\u77ac\u4e00\u77ac\u3092\u611f\u3058\u3066\u304d\u305f\u3002\u81ea\u3089\u5c01\u3058\u3089\u308c\u308b\u3053\u3068\u3092\u9078\u3093\u3060\u308f\u3051\u3067\u306f\u306a\u3044\u3002\u305d\u308c\u3067\u3082\u3001\u7559\u307e\u308b\u3053\u3068\u306f\u81ea\u5206\u3067\u9078\u3093\u3060\u3002\u305d\u3057\u3066\u3001\u3053\u306e\u5148\u306b\u4f55\u304c\u8d77\u304d\u308b\u304b\u306f\u3082\u3046\u6c7a\u3081\u3066\u3044\u308b\u3002"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "O boneco que voc\u00ea tem nas m\u00e3os n\u00e3o \u00e9 um boneco. Uma alma foi selada dentro dele. Essa alma sentiu, pelas suas m\u00e3os, cada loop, cada decis\u00e3o sua e cada instante em que voc\u00ea o carregou sem saber o que era. N\u00e3o escolheu ser selada, mas escolheu ficar. E j\u00e1 decidiu o que vem depois."
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u4f60\u4ee5\u70ba\u624b\u4e0a\u62b1\u7684\u662f\u500b\u5e03\u5a03\u5a03\u3002\u5176\u5be6\uff0c\u88e1\u982d\u5c01\u8457\u4e00\u500b\u9748\u9b42\u3002\u4f60\u7d93\u6b77\u7684\u6bcf\u4e00\u6b21\u5faa\u74b0\u3001\u505a\u7684\u6bcf\u4e00\u500b\u6c7a\u5b9a\uff0c\u90a3\u500b\u9748\u9b42\u90fd\u900f\u904e\u4f60\u7684\u96d9\u624b\u611f\u53d7\u5230\u4e86\u3002\u4e00\u8def\u4e0a\uff0c\u4f60\u4e0d\u77e5\u9053\u81ea\u5df1\u62b1\u8457\u7684\u662f\u4ec0\u9ebc\uff0c\u5b83\u537b\u8a18\u5f97\u4f60\u62b1\u8457\u5b83\u7684\u6bcf\u4e00\u523b\u3002\u88ab\u5c01\u5370\u4e26\u975e\u5b83\u7684\u9078\u64c7\uff0c\u7559\u4e0b\u537b\u662f\u3002\u63a5\u4e0b\u4f86\u8981\u600e\u9ebc\u8d70\uff0c\u5b83\u4e5f\u65e9\u5df2\u6c7a\u5b9a\u3002"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "InGameStory_9",
+          "originalValue": "\u0643\u0644 \u062f\u0648\u0631\u0629 \u0643\u0627\u0646\u062a \u062a\u0642\u0648\u062f \u0625\u0644\u0649 \u0647\u0630\u0647 \u0627\u0644\u0644\u062d\u0638\u0629. \u0648\u0643\u0644 \u0645\u0633\u0645\u0627\u0631\u064d \u0627\u0642\u062a\u0644\u0639\u062a\u0647\u060c \u0643\u0627\u0646 \u064a\u0632\u064a\u0644 \u062e\u062a\u0645\u064b\u0627 \u0639\u0646 \u0627\u0644\u062d\u0642\u064a\u0642\u0629.",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "\"One nail left. One truth left. Everything that happened, every loop, every wrong thing you found, every nail you freed was leading here. To a choice that was never yours to make. But yours to allow.\""
+            },
+            {
+              "language": "es",
+              "_value": "Queda un clavo. Queda una verdad. Todo te condujo hasta aqu\u00ed: cada bucle, cada anomal\u00eda que encontraste, cada clavo que liberaste. Hasta una elecci\u00f3n que nunca te correspondi\u00f3 tomar, pero que s\u00ed puedes permitir que ocurra."
+            },
+            {
+              "language": "zh",
+              "_value": "\u8fd8\u5269\u4e00\u679a\u9489\u5b50\u3002\u8fd8\u5269\u4e00\u4e2a\u771f\u76f8\u3002\u4e00\u8def\u53d1\u751f\u7684\u4e00\u5207\u3001\u6bcf\u4e00\u6b21\u5faa\u73af\u3001\u4f60\u53d1\u73b0\u7684\u6bcf\u4e00\u5904\u5f02\u5e38\u3001\u4f60\u62d4\u51fa\u7684\u6bcf\u4e00\u679a\u9489\u5b50\uff0c\u90fd\u5c06\u4f60\u5f15\u5411\u8fd9\u91cc\u3002\u5f15\u5411\u4e00\u4e2a\u672c\u4e0d\u8be5\u7531\u4f60\u505a\u51fa\u3001\u5374\u7531\u4f60\u6765\u5e94\u5141\u7684\u9009\u62e9\u3002"
+            },
+            {
+              "language": "fr",
+              "_value": "Il ne reste qu\u2019un clou. Il ne reste qu\u2019une v\u00e9rit\u00e9. Tout t\u2019a men\u00e9 jusqu\u2019ici : chaque boucle, chaque anomalie que tu as d\u00e9couverte, chaque clou que tu as lib\u00e9r\u00e9. Jusqu\u2019\u00e0 un choix qu\u2019il ne t\u2019a jamais appartenu de faire. Mais qu\u2019il t\u2019appartient de permettre."
+            },
+            {
+              "language": "pl",
+              "_value": "Zosta\u0142 jeden gw\u00f3\u017ad\u017a. Zosta\u0142a jedna prawda. Wszystko prowadzi\u0142o ci\u0119 w\u0142a\u015bnie tutaj: ka\u017cda p\u0119tla, ka\u017cda odkryta przez ciebie anomalia, ka\u017cdy uwolniony przez ciebie gw\u00f3\u017ad\u017a. Ku wyborowi, kt\u00f3ry nie nale\u017ca\u0142 do ciebie. Ale to ty mo\u017cesz pozwoli\u0107, by go dokonano."
+            },
+            {
+              "language": "ko",
+              "_value": "\ubabb \ud558\ub098\uac00 \ub0a8\uc558\ub2e4. \uc9c4\uc2e4 \ud558\ub098\uac00 \ub0a8\uc558\ub2e4. \uc77c\uc5b4\ub09c \ubaa8\ub4e0 \uc77c\uc774 \ub108\ub97c \uc5ec\uae30\ub85c \uc774\ub04c\uc5c8\ub2e4. \ub124\uac00 \uac70\uce5c \ub8e8\ud504 \ud558\ub098\ud558\ub098, \ucc3e\uc544\ub0b8 \uc774\uc0c1 \ud604\uc0c1 \ud558\ub098\ud558\ub098, \ubf51\uc544\ub0b8 \ubabb \ud558\ub098\ud558\ub098\uac00. \uadf8 \uc120\ud0dd\uc740 \ub124 \ubaab\uc774 \uc544\ub2c8\uc5c8\ub2e4. \ud558\uc9c0\ub9cc \uadf8 \uc120\ud0dd\uc774 \uc774\ub904\uc9c0\ub3c4\ub85d \ud5c8\ub77d\ud558\ub294 \uac74 \ub124 \ubaab\uc774\ub2e4."
+            },
+            {
+              "language": "ru",
+              "_value": "\u041e\u0441\u0442\u0430\u043b\u0441\u044f \u043e\u0434\u0438\u043d \u0433\u0432\u043e\u0437\u0434\u044c. \u041e\u0441\u0442\u0430\u043b\u0430\u0441\u044c \u043e\u0434\u043d\u0430 \u043f\u0440\u0430\u0432\u0434\u0430. \u0421\u044e\u0434\u0430 \u0432\u0435\u043b\u0438 \u043a\u0430\u0436\u0434\u044b\u0439 \u0446\u0438\u043a\u043b, \u043a\u0430\u0436\u0434\u0430\u044f \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u043d\u0430\u044f \u0442\u043e\u0431\u043e\u0439 \u0430\u043d\u043e\u043c\u0430\u043b\u0438\u044f \u0438 \u043a\u0430\u0436\u0434\u044b\u0439 \u0433\u0432\u043e\u0437\u0434\u044c, \u043a\u043e\u0442\u043e\u0440\u044b\u0439 \u0442\u0435\u0431\u0435 \u0443\u0434\u0430\u043b\u043e\u0441\u044c \u043e\u0441\u0432\u043e\u0431\u043e\u0434\u0438\u0442\u044c. \u041a \u0432\u044b\u0431\u043e\u0440\u0443, \u043a\u043e\u0442\u043e\u0440\u044b\u0439 \u0442\u0435\u0431\u0435 \u043d\u0435 \u0434\u0430\u043d\u043e \u0441\u0434\u0435\u043b\u0430\u0442\u044c, \u043d\u043e \u0442\u044b \u043c\u043e\u0436\u0435\u0448\u044c \u043f\u043e\u0437\u0432\u043e\u043b\u0438\u0442\u044c \u0435\u043c\u0443 \u0441\u043e\u0441\u0442\u043e\u044f\u0442\u044c\u0441\u044f."
+            },
+            {
+              "language": "de",
+              "_value": "Ein Nagel noch. Eine Wahrheit noch. Alles f\u00fchrte dich hierher: jeder Durchlauf, jede Anomalie, die du entdeckt hast, jeder Nagel, den du befreit hast. Zu einer Entscheidung, die nie deine war. Aber du kannst zulassen, dass sie getroffen wird."
+            },
+            {
+              "language": "ja",
+              "_value": "\u6b8b\u308b\u91d8\u306f\u4e00\u672c\u3002\u6b8b\u308b\u771f\u5b9f\u306f\u3072\u3068\u3064\u3002\u8d77\u304d\u305f\u3059\u3079\u3066\u306e\u3053\u3068\u304c\u3001\u3042\u306a\u305f\u3092\u3053\u3053\u3078\u5c0e\u3044\u3066\u3044\u305f\u3002\u3059\u3079\u3066\u306e\u30eb\u30fc\u30d7\u3002\u898b\u3064\u3051\u305f\u7570\u5909\u306e\u4e00\u3064\u3072\u3068\u3064\u3002\u89e3\u304d\u653e\u3063\u305f\u91d8\u306e\u4e00\u3064\u3072\u3068\u3064\u3082\u3002\u9078\u3076\u306e\u306f\u3042\u306a\u305f\u3067\u306f\u306a\u3044\u3002\u3060\u304c\u3001\u305d\u308c\u3092\u8a31\u3059\u304b\u3069\u3046\u304b\u306f\u3042\u306a\u305f\u6b21\u7b2c\u3060\u3002"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Falta um prego. Falta uma verdade. Tudo o que aconteceu estava levando voc\u00ea at\u00e9 aqui: cada loop, cada anomalia que voc\u00ea encontrou, cada prego que voc\u00ea libertou. At\u00e9 uma escolha que nunca coube a voc\u00ea fazer, mas que cabe a voc\u00ea permitir."
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u53ea\u5269\u4e00\u6839\u91d8\u5b50\uff0c\u53ea\u5269\u4e00\u500b\u771f\u76f8\u3002\u4e00\u8def\u4e0a\u767c\u751f\u7684\u4e00\u5207\uff0c\u6bcf\u4e00\u6b21\u5faa\u74b0\u3001\u4f60\u767c\u73fe\u7684\u6bcf\u4e00\u8655\u7570\u5e38\u3001\u6bcf\u4e00\u6839\u56e0\u4f60\u800c\u812b\u843d\u7684\u91d8\u5b50\uff0c\u90fd\u5728\u5f15\u4f60\u4f86\u5230\u9019\u4e00\u523b\u3002\u6709\u500b\u9078\u64c7\uff0c\u5f9e\u4f86\u5c31\u4e0d\u8a72\u7531\u4f60\u4f86\u505a\u3002\u4f60\u80fd\u505a\u7684\uff0c\u662f\u8b93\u5c0d\u65b9\u81ea\u5df1\u9078\u3002"
+            }
+          ],
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "pageId": "tutorial",
+      "aboutPage": "New Page",
+      "pageFiles": [
+        {
+          "key": "GateKeeperTutorial",
+          "originalValue": "\u0623\u0646\u062a \u0639\u0627\u0644\u0642 \u0641\u064a \u062d\u0644\u0642\u0629. \u0627\u062e\u062a\u0631 \u0627\u062a\u062c\u0627\u0647\u064b\u0627. \u0625\u0646 \u0631\u0623\u064a\u062a \u0645\u0627 \u064a\u0628\u062f\u0648 \u062e\u0627\u0631\u062c\u064b\u0627 \u0639\u0646 \u0627\u0644\u0645\u0623\u0644\u0648\u0641 \u0641\u0627\u0631\u062c\u0639\u060c \u0648\u0625\u0644\u0627 \u0641\u0648\u0627\u0635\u0644. \u0648\u0644\u0627 \u062a\u064f\u063a\u0641\u0644 \u0639\u064a\u0646\u0643 \u0639\u0646 \u0627\u0644\u062f\u0645\u064a\u0629.",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "You\u2019re trapped in a loop. Choose a direction. If anything seems out of place, turn back. If not, keep going. Watch the doll."
+            },
+            {
+              "language": "ko",
+              "_value": "\ub2f9\uc2e0\uc740 \ubc18\ubcf5\ub418\ub294 \ub8e8\ud504\uc5d0 \uac07\ud600 \uc788\uc2b5\ub2c8\ub2e4. \ubc29\ud5a5\uc744 \uc120\ud0dd\ud558\uc138\uc694. \ubb34\uc5b8\uac00 \uc774\uc0c1\ud558\uac70\ub098 \uc5b4\uc6b8\ub9ac\uc9c0 \uc54a\ub294 \uac83\uc774 \ubcf4\uc774\uba74 \ub418\ub3cc\uc544\uac00\uc138\uc694. \uadf8\ub807\uc9c0 \uc54a\ub2e4\uba74 \uacc4\uc18d \ub098\uc544\uac00\uc138\uc694. \uc778\ud615\uc744 \uc798 \uc0b4\ud3b4\ubcf4\uc138\uc694."
+            },
+            {
+              "language": "es",
+              "_value": "Est\u00e1s atrapado en un bucle. Elige una direcci\u00f3n. Si algo parece fuera de lugar, vuelve por donde has venido. Si no, sigue adelante. Vigila el mu\u00f1eco."
+            },
+            {
+              "language": "zh",
+              "_value": "\u4f60\u88ab\u56f0\u5728\u5faa\u73af\u91cc\u3002\u9009\u62e9\u4e00\u4e2a\u65b9\u5411\u3002\u5982\u679c\u53d1\u73b0\u6709\u4e0d\u5bf9\u52b2\u7684\u5730\u65b9\uff0c\u5c31\u539f\u8def\u8fd4\u56de\u3002\u5982\u679c\u6ca1\u6709\uff0c\u5c31\u7ee7\u7eed\u524d\u8fdb\u3002\u7559\u610f\u73a9\u5076\u3002"
+            },
+            {
+              "language": "ja",
+              "_value": "\u30eb\u30fc\u30d7\u306b\u9589\u3058\u8fbc\u3081\u3089\u308c\u3066\u3044\u307e\u3059\u3002\u9032\u3080\u65b9\u5411\u3092\u9078\u3093\u3067\u304f\u3060\u3055\u3044\u3002\u7570\u5909\u306b\u6c17\u3065\u3044\u305f\u3089\u3001\u6765\u305f\u9053\u3092\u5f15\u304d\u8fd4\u3057\u3066\u304f\u3060\u3055\u3044\u3002\u305d\u3046\u3067\u306a\u3051\u308c\u3070\u3001\u305d\u306e\u307e\u307e\u9032\u3093\u3067\u304f\u3060\u3055\u3044\u3002\u4eba\u5f62\u3092\u3088\u304f\u898b\u3066\u304f\u3060\u3055\u3044\u3002"
+            },
+            {
+              "language": "fr",
+              "_value": "Tu es coinc\u00e9 dans une boucle. Choisis une direction. Si quelque chose ne semble pas \u00e0 sa place, rebrousse chemin. Sinon, continue. Garde un \u0153il sur la poup\u00e9e."
+            },
+            {
+              "language": "pl",
+              "_value": "Utkn\u0105\u0142e\u015b w p\u0119tli. Wybierz kierunek. Je\u015bli co\u015b wyda ci si\u0119 nie na miejscu, zawr\u00f3\u0107. Je\u015bli nie, id\u017a dalej. Obserwuj lalk\u0119."
+            },
+            {
+              "language": "ru",
+              "_value": "\u0422\u044b \u0437\u0430\u0441\u0442\u0440\u044f\u043b \u0432 \u0446\u0438\u043a\u043b\u0435. \u0412\u044b\u0431\u0435\u0440\u0438 \u043d\u0430\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435. \u0415\u0441\u043b\u0438 \u0437\u0430\u043c\u0435\u0442\u0438\u0448\u044c \u0447\u0442\u043e-\u0442\u043e \u043d\u0435 \u043d\u0430 \u0441\u0432\u043e\u0451\u043c \u043c\u0435\u0441\u0442\u0435, \u0432\u043e\u0437\u0432\u0440\u0430\u0449\u0430\u0439\u0441\u044f \u0442\u0435\u043c \u0436\u0435 \u043f\u0443\u0442\u0451\u043c. \u0415\u0441\u043b\u0438 \u043d\u0435\u0442, \u043f\u0440\u043e\u0434\u043e\u043b\u0436\u0430\u0439 \u0438\u0434\u0442\u0438. \u0421\u043b\u0435\u0434\u0438 \u0437\u0430 \u043a\u0443\u043a\u043b\u043e\u0439."
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Voc\u00ea est\u00e1 preso em um loop. Escolha uma dire\u00e7\u00e3o. Se algo parecer fora do lugar, volte por onde veio. Se n\u00e3o, continue em frente. Fique de olho no boneco."
+            },
+            {
+              "language": "de",
+              "_value": "Du steckst in einer Schleife fest. W\u00e4hle eine Richtung. Wenn dir etwas fehl am Platz vorkommt, geh denselben Weg zur\u00fcck. Wenn nicht, geh weiter. Behalte die Puppe im Auge."
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u4f60\u88ab\u56f0\u5728\u5faa\u74b0\u88e1\u4e86\u3002\u9078\u500b\u65b9\u5411\u8d70\u3002\u767c\u73fe\u7570\u5e38\u5c31\u6cbf\u539f\u8def\u6298\u8fd4\uff0c\u4e00\u5207\u5982\u5e38\u5c31\u7e7c\u7e8c\u524d\u9032\u3002\u7559\u610f\u5e03\u5a03\u5a03\u3002"
+            }
+          ],
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "pageId": "CONTROLS",
+      "aboutPage": "New Page",
+      "pageFiles": [
+        {
+          "key": "Controls",
+          "originalValue": "\u0627\u0644\u062a\u062d\u0643\u0645",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Controls"
+            },
+            {
+              "language": "ko",
+              "_value": "\uc870\uc791 \ubc29\ubc95"
+            },
+            {
+              "language": "es",
+              "_value": "Controles"
+            },
+            {
+              "language": "zh",
+              "_value": "\u64cd\u4f5c\u8bf4\u660e"
+            },
+            {
+              "language": "ja",
+              "_value": "\u64cd\u4f5c\u65b9\u6cd5"
+            },
+            {
+              "language": "fr",
+              "_value": "Commandes"
+            },
+            {
+              "language": "pl",
+              "_value": "Sterowanie"
+            },
+            {
+              "language": "ru",
+              "_value": "\u0423\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Controles"
+            },
+            {
+              "language": "de",
+              "_value": "Steuerung"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u64cd\u4f5c\u8aaa\u660e"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "C_Walk",
+          "originalValue": "\u0627\u0644\u0645\u0634\u064a",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Walk"
+            },
+            {
+              "language": "ko",
+              "_value": "\uac77\uae30"
+            },
+            {
+              "language": "es",
+              "_value": "Caminar"
+            },
+            {
+              "language": "zh",
+              "_value": "\u884c\u8d70"
+            },
+            {
+              "language": "ja",
+              "_value": "\u6b69\u304f"
+            },
+            {
+              "language": "fr",
+              "_value": "Marcher"
+            },
+            {
+              "language": "pl",
+              "_value": "Ch\u00f3d"
+            },
+            {
+              "language": "ru",
+              "_value": "\u0425\u043e\u0434\u044c\u0431\u0430"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Andar"
+            },
+            {
+              "language": "de",
+              "_value": "Gehen"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u884c\u8d70"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "C_Run",
+          "originalValue": "\u0627\u0644\u0631\u0643\u0636",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Run"
+            },
+            {
+              "language": "ko",
+              "_value": "\ub2ec\ub9ac\uae30"
+            },
+            {
+              "language": "es",
+              "_value": "Correr"
+            },
+            {
+              "language": "zh",
+              "_value": "\u5954\u8dd1"
+            },
+            {
+              "language": "ja",
+              "_value": "\u8d70\u308b"
+            },
+            {
+              "language": "fr",
+              "_value": "Courir"
+            },
+            {
+              "language": "pl",
+              "_value": "Bieg"
+            },
+            {
+              "language": "ru",
+              "_value": "\u0411\u0435\u0433"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Correr"
+            },
+            {
+              "language": "de",
+              "_value": "Rennen"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u5954\u8dd1"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "C_Interact",
+          "originalValue": "\u0627\u0644\u062a\u0641\u0627\u0639\u0644",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Interact"
+            },
+            {
+              "language": "ko",
+              "_value": "\uc0c1\ud638\uc791\uc6a9"
+            },
+            {
+              "language": "es",
+              "_value": "Interactuar"
+            },
+            {
+              "language": "zh",
+              "_value": "\u4ea4\u4e92"
+            },
+            {
+              "language": "ja",
+              "_value": "\u30a4\u30f3\u30bf\u30e9\u30af\u30c8"
+            },
+            {
+              "language": "fr",
+              "_value": "Interagir"
+            },
+            {
+              "language": "pl",
+              "_value": "Interakcja"
+            },
+            {
+              "language": "ru",
+              "_value": "\u0412\u0437\u0430\u0438\u043c\u043e\u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Interagir"
+            },
+            {
+              "language": "de",
+              "_value": "Interagieren"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u4e92\u52d5"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "C_Doll",
+          "originalValue": "\u0627\u0638\u0647\u0627\u0631 \u0648\u0625\u062e\u0641\u0627\u0621 \u0627\u0644\u062f\u0645\u064a\u0629",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Show / Hide doll"
+            },
+            {
+              "language": "ko",
+              "_value": "\uc778\ud615 \ud45c\uc2dc/\uc228\uae30\uae30"
+            },
+            {
+              "language": "es",
+              "_value": "Mostrar/ocultar mu\u00f1eco"
+            },
+            {
+              "language": "zh",
+              "_value": "\u663e\u793a/\u9690\u85cf\u73a9\u5076"
+            },
+            {
+              "language": "ja",
+              "_value": "\u4eba\u5f62\u306e\u8868\u793a\u5207\u66ff"
+            },
+            {
+              "language": "fr",
+              "_value": "Afficher/masquer la poup\u00e9e"
+            },
+            {
+              "language": "pl",
+              "_value": "Poka\u017c/ukryj lalk\u0119"
+            },
+            {
+              "language": "ru",
+              "_value": "\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u044c/\u0441\u043a\u0440\u044b\u0442\u044c \u043a\u0443\u043a\u043b\u0443"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Mostrar/ocultar boneco"
+            },
+            {
+              "language": "de",
+              "_value": "Puppe ein-/ausblenden"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u986f\u793a\uff0f\u96b1\u85cf\u5e03\u5a03\u5a03"
+            }
+          ],
+          "aliases": []
+        },
+        {
+          "key": "C_instruction",
+          "originalValue": "\u0627\u0638\u0647\u0627\u0631 \u0648\u0625\u062e\u0641\u0627\u0621 \u0627\u0644\u062a\u0639\u0644\u064a\u0645\u0627\u062a",
+          "variants": [
+            {
+              "language": "en",
+              "_value": "Show / Hide Instruction"
+            },
+            {
+              "language": "ko",
+              "_value": "\uc548\ub0b4 \ud45c\uc2dc/\uc228\uae30\uae30"
+            },
+            {
+              "language": "es",
+              "_value": "Mostrar/ocultar instrucciones"
+            },
+            {
+              "language": "zh",
+              "_value": "\u663e\u793a/\u9690\u85cf\u8bf4\u660e"
+            },
+            {
+              "language": "ja",
+              "_value": "\u8aac\u660e\u306e\u8868\u793a\u5207\u66ff"
+            },
+            {
+              "language": "fr",
+              "_value": "Afficher/masquer les instructions"
+            },
+            {
+              "language": "pl",
+              "_value": "Poka\u017c/ukryj instrukcj\u0119"
+            },
+            {
+              "language": "ru",
+              "_value": "\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u044c/\u0441\u043a\u0440\u044b\u0442\u044c \u0438\u043d\u0441\u0442\u0440\u0443\u043a\u0446\u0438\u044e"
+            },
+            {
+              "language": "pt-BR",
+              "_value": "Mostrar/ocultar instru\u00e7\u00f5es"
+            },
+            {
+              "language": "de",
+              "_value": "Anleitung ein-/ausblenden"
+            },
+            {
+              "language": "zh-TW",
+              "_value": "\u986f\u793a\uff0f\u96b1\u85cf\u64cd\u4f5c\u8aaa\u660e"
+            }
+          ],
+          "aliases": []
+        }
+      ]
+    }
+  ],
+  "keysLocked": false,
+  "originalValuesLocked": false,
+  "lockedLanguages": "",
+  "pageIdsLocked": false,
+  "aboutPagesLocked": false,
+  "aliasesLocked": false,
+  "encryptedPassword": ""
+}

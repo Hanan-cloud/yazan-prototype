@@ -45,30 +45,39 @@ public class AnomalyScore : MonoBehaviour
         localizationSubscription?.Dispose();
     }
 
-    public void LoadAndCountDiscovered()
+public void LoadAndCountDiscovered()
+{
+    discoveredCount = 0;
+
+    totalAnomalies = System.Enum.GetValues(typeof(AnomalyList)).Length;
+
+    data = new Dictionary<string, AnomalyData>();
+
+    if (ES3.KeyExists(Key))
     {
-        discoveredCount = 0;
+        data = ES3.Load<Dictionary<string, AnomalyData>>(Key);
+    }
 
-        if (ES3.KeyExists(Key))
+    if (data != null)
+    {
+        foreach (AnomalyList anomalyName in System.Enum.GetValues(typeof(AnomalyList)))
         {
-            data = ES3.Load<Dictionary<string, AnomalyData>>(Key);
+            string key = anomalyName.ToString();
 
-            if (data != null)
+            if (data.TryGetValue(key, out AnomalyData anomaly))
             {
-                foreach (var anomaly in data.Values)
+                if (anomaly != null && anomaly.isDiscovered)
                 {
-                    if (anomaly != null && anomaly.isDiscovered)
-                    {
-                        //Debug.Log($"Discovered Anomaly: {anomaly} - Count: {discoveredCount}");
-                        discoveredCount++;
-                    }
+                    discoveredCount++;
                 }
             }
         }
-
-        //Debug.Log($"Discovered Anomalies: {discoveredCount}");
-        UpdateDiscoveredCountText();
     }
+
+    Debug.Log($"Discovered: {discoveredCount}/{totalAnomalies}");
+
+    UpdateDiscoveredCountText();
+}
 
     private void UpdateDiscoveredCountText()
     {

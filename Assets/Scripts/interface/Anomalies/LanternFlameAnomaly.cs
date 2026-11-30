@@ -19,8 +19,9 @@ public class LanternFlameAnomaly : AnomalyBase
     [SerializeField] Color anomalyColor;
 
     [SerializeField] List<Light2D> flames;
+    [SerializeField] List<Animator> flamesAnim;
 
-    private void Start()
+    private void Awake()
     {
         SetAnomalyName();
     }
@@ -32,8 +33,13 @@ public class LanternFlameAnomaly : AnomalyBase
         foreach (Light2D light in flames) { 
         
             light.color= originalColor;
+            
         }
 
+        foreach (Animator anim in flamesAnim)
+        {
+            anim.SetBool("isGreen", false);
+        }
     }
 
     public override void SetAnomaly()
@@ -42,6 +48,11 @@ public class LanternFlameAnomaly : AnomalyBase
         {
 
             light.color = anomalyColor;
+        }
+
+        foreach (Animator anim in flamesAnim)
+        {
+            anim.SetBool("isGreen", true);
         }
     }
 

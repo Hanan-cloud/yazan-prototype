@@ -76,7 +76,7 @@ public class storyInteraction : MonoBehaviour
             lastPos
         );
 
-        if (distanceMoved > 0.5f)
+        if (distanceMoved > 0.3f)
         {
             CloseStory();
         }

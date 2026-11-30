@@ -33,7 +33,9 @@ public class LanguageSettingManager : MonoBehaviour
         "Polish",
         "Russian",
         "Portuguese (Brazil)",
-        "German"
+        "German",
+        "Chinese (Traditional)"
+        
    };
 
 

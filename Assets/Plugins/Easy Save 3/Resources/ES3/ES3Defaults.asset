@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp-firstpass::ES3Defaults
   settings:
     _location: 0
-    path: YazanFv3.4.es3
+    path: YazanGPlayerData.es3
     encryptionType: 0
     compressionType: 0
     encryptionPassword: password
@@ -40,7 +40,7 @@ MonoBehaviour:
     - ScreenRecorder.Runtime
     showAdvancedSettings: 0
   addMgrToSceneAutomatically: 0
-  autoUpdateReferences: 1
+  autoUpdateReferences: 0
   onlyAddReferencesFromObjectsWithES3Referenceable: 0
   addAllPrefabsToManager: 1
   collectDependenciesDepth: 4
@@ -50,5 +50,5 @@ MonoBehaviour:
   updateReferencesWhenSceneIsOpened: 1
   referenceFolders: []
   logDebugInfo: 0
-  logWarnings: 0
+  logWarnings: 1
   logErrors: 1

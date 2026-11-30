@@ -18,23 +18,49 @@ public class AnomalySaveManager : MonoBehaviour
 
 
 
-    public void Load()
+public void Load()
+{
+    if (ES3.KeyExists(Key))
     {
-
-        if (ES3.KeyExists(Key))
-        {
-            data = ES3.Load<Dictionary<string, AnomalyData>>(Key);
-        }
-        else
-        {
-            data = new Dictionary<string, AnomalyData>();
-            SaveAllDic(data); // first run: write an empty save
-
-        }
-
-
+        data = ES3.Load<Dictionary<string, AnomalyData>>(Key);
+    }
+    else
+    {
+        data = new Dictionary<string, AnomalyData>();
     }
 
+    CleanInvalidAnomalyData();
+
+    if (!ES3.KeyExists(Key))
+        SaveAllDic(data);
+}
+
+void CleanInvalidAnomalyData()
+{
+    List<string> invalidKeys = new List<string>();
+
+    foreach (string key in data.Keys)
+    {
+        // Check if key is a valid anomaly name
+        if (!Enum.TryParse(key, out AnomalyList result) ||
+            !Enum.IsDefined(typeof(AnomalyList), result))
+        {
+            invalidKeys.Add(key);
+        }
+    }
+
+    foreach (string key in invalidKeys)
+    {
+        Debug.LogWarning($"Removing invalid anomaly save key: {key}");
+        data.Remove(key);
+    }
+
+    if (invalidKeys.Count > 0)
+    {
+        SaveAllDic(data);
+        Debug.Log("Anomaly save data migration completed!");
+    }
+}
 
     public void Save(string a, AnomalyData d)
     {

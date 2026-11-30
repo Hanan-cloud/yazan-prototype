@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections.Generic;
 using System.Linq;
+using System;
 
 
 public class AnomallyManager : MonoBehaviour
@@ -68,7 +69,7 @@ public class AnomallyManager : MonoBehaviour
 
         SelectCandidates();
 
-        //print("anomaly count: "+anomalies.Count);
+        print("anomaly count: "+anomalies.Count);
 
     }
 
@@ -92,13 +93,17 @@ public class AnomallyManager : MonoBehaviour
 
 
     // 4- retrive saved data
-    void CallAllSavedAnomalyData(IAnomaly anomaly)
-    {
-        anomaly.SetSavedData(AnomalySaveManager.instance.GetData(anomaly.AnomalyName.ToString()));
-       //Debug.Log(anomaly.AnomalyName.ToString() + ", " + anomaly.AreaName + " || " + anomaly.AppearanceCount + ", " + anomaly.IsDiscoverd);
+void CallAllSavedAnomalyData(IAnomaly anomaly)
+{
+    Debug.Log(
+        $"Anomaly: {anomaly.AnomalyName} | " +
+        $"Numeric Value: {(int)anomaly.AnomalyName}"
+    );
 
-    }
-
+    anomaly.SetSavedData(
+        AnomalySaveManager.instance.GetData(anomaly.AnomalyName.ToString())
+    );
+}
 
 
     //5- Select candidates
@@ -277,7 +282,6 @@ public class AnomallyManager : MonoBehaviour
 
         isFirstRun = false;
         isAnomalyRun = false;
-        print("No anomaly");
 
 
     }
@@ -303,7 +307,7 @@ public class AnomallyManager : MonoBehaviour
             currentAnomaly = pool[UnityEngine.Random.Range(0, pool.Count)];
             lastAnomaly = currentAnomaly;   // <-- new
             currentAnomaly.UpdateAppearanceCount();
-            Debug.Log($"<color=green>  => currentAnomaly <= {currentAnomaly.AnomalyName} </color>");
+            //Debug.Log($"<color=green>  => currentAnomaly <= {currentAnomaly.AnomalyName} </color>");
 
             lastAreaSelected = currentAnomaly.AreaName;
             currentAnomaly.SetAnomaly();
@@ -319,7 +323,7 @@ public class AnomallyManager : MonoBehaviour
     {
         foreach (var item in anomalies)
         {
-         Debug.Log($"<color=green> {item.AnomalyName} , {item.AppearanceCount} , {item.IsDiscoverd} </color>");
+         //   Debug.Log($"<color=green> {item.AnomalyName} , {item.AppearanceCount} , {item.IsDiscoverd} </color>");
 
 
         }
@@ -339,7 +343,7 @@ public class AnomallyManager : MonoBehaviour
         }
 
         lastAnomaly = currentAnomaly;   // <-- new
-        Debug.Log("#####anomaly: " + currentAnomaly.AnomalyName + " , " + currentAnomaly.AppearanceCount + " , " + currentAnomaly.AreaName);
+        //Debug.Log("#####anomaly: " + currentAnomaly.AnomalyName + " , " + currentAnomaly.AppearanceCount + " , " + currentAnomaly.AreaName);
 
         currentAnomaly.UpdateAppearanceCount();
         lastAreaSelected = currentAnomaly.AreaName;

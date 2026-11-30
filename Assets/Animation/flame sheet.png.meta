@@ -1,0 +1,1391 @@
+fileFormatVersion: 2
+guid: e00089aafcd77e44a9a909a6df93155b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8149888976600433371
+    second: flame sheet_0
+  - first:
+      213: 6008740534268527079
+    second: flame sheet_1
+  - first:
+      213: 6000534434752317245
+    second: flame sheet_2
+  - first:
+      213: -8436876148523587623
+    second: flame sheet_3
+  - first:
+      213: 4641870284455427954
+    second: flame sheet_4
+  - first:
+      213: 1488969036196804793
+    second: flame sheet_5
+  - first:
+      213: -6976337170990342616
+    second: flame sheet_6
+  - first:
+      213: -6324104122862453850
+    second: flame sheet_7
+  - first:
+      213: -3624158915901781250
+    second: flame sheet_8
+  - first:
+      213: 7396122293939525573
+    second: flame sheet_9
+  - first:
+      213: 35924470165095905
+    second: flame sheet_10
+  - first:
+      213: 3197293443013406957
+    second: flame sheet_11
+  - first:
+      213: 9068832247141615052
+    second: flame sheet_12
+  - first:
+      213: -4983277382102833649
+    second: flame sheet_13
+  - first:
+      213: -719889790166570940
+    second: flame sheet_14
+  - first:
+      213: 3190484128426315213
+    second: flame sheet_15
+  - first:
+      213: -4981247695679980033
+    second: flame sheet_16
+  - first:
+      213: -2589834543065547560
+    second: flame sheet_17
+  - first:
+      213: -7663376272168465816
+    second: flame sheet_18
+  - first:
+      213: -4549246456913352703
+    second: flame sheet_19
+  - first:
+      213: 9164319997443201214
+    second: flame sheet_20
+  - first:
+      213: 605994295374949233
+    second: flame sheet_21
+  - first:
+      213: 2974331221987640420
+    second: flame sheet_22
+  - first:
+      213: -1058595064163813292
+    second: flame sheet_23
+  - first:
+      213: 4023065130293799321
+    second: flame sheet_24
+  - first:
+      213: 6738966257258833668
+    second: flame sheet_25
+  - first:
+      213: -1271959785707503927
+    second: flame sheet_26
+  - first:
+      213: 8565052989898587566
+    second: flame sheet_27
+  - first:
+      213: -5735179874296778435
+    second: flame sheet_28
+  - first:
+      213: 8771389039453131519
+    second: flame sheet_29
+  - first:
+      213: 5447649951121986305
+    second: flame sheet_30
+  - first:
+      213: 7913692292134222745
+    second: flame sheet_31
+  - first:
+      213: 3273106235642454082
+    second: flame sheet_32
+  - first:
+      213: -3958866814901030711
+    second: flame sheet_33
+  - first:
+      213: -3588779454802581257
+    second: flame sheet_34
+  - first:
+      213: 6644869672979852088
+    second: flame sheet_35
+  - first:
+      213: 7763014005914229555
+    second: flame sheet_36
+  - first:
+      213: -6320695406733571864
+    second: flame sheet_37
+  - first:
+      213: 6792356006099782500
+    second: flame sheet_38
+  - first:
+      213: 5285704751996122432
+    second: flame sheet_39
+  - first:
+      213: 7212528761865282220
+    second: flame sheet_40
+  - first:
+      213: -680656829007916701
+    second: flame sheet_41
+  - first:
+      213: 7532607985133119083
+    second: flame sheet_42
+  - first:
+      213: -367300434770622639
+    second: flame sheet_43
+  - first:
+      213: -4143813075979395752
+    second: flame sheet_44
+  - first:
+      213: 6709793057557739642
+    second: flame sheet_45
+  - first:
+      213: -2973205124830984954
+    second: flame sheet_46
+  - first:
+      213: -2448309064649645808
+    second: flame sheet_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flame sheet_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 268
+        width: 91
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2042128d83a1170800000000000000
+      internalID: 8149888976600433371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_1
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 268
+        width: 91
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e101942ea5536350800000000000000
+      internalID: 6008740534268527079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_2
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 268
+        width: 90
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3749e5b64e264350800000000000000
+      internalID: 6000534434752317245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_3
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 268
+        width: 91
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d72949e7d13aea80800000000000000
+      internalID: -8436876148523587623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_4
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 268
+        width: 90
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f38661e6c3b6040800000000000000
+      internalID: 4641870284455427954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 268
+        width: 90
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8f0141371e9a410800000000000000
+      internalID: 1488969036196804793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 268
+        width: 91
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e54c12e421f2f90800000000000000
+      internalID: -6976337170990342616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 268
+        width: 90
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab333a8ec44c38a0800000000000000
+      internalID: -6324104122862453850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 268
+        width: 90
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa0c18eaa664bdc0800000000000000
+      internalID: -3624158915901781250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 268
+        width: 90
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7dc9d3a0e44a660800000000000000
+      internalID: 7396122293939525573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 268
+        width: 91
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e54fe28d11af7000800000000000000
+      internalID: 35924470165095905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_11
+      rect:
+        serializedVersion: 2
+        x: 2187
+        y: 268
+        width: 90
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0ff7942711f5c20800000000000000
+      internalID: 3197293443013406957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_12
+      rect:
+        serializedVersion: 2
+        x: 2382
+        y: 268
+        width: 90
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5cb7a41e6fadd70800000000000000
+      internalID: 9068832247141615052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_13
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 268
+        width: 90
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06a58e9f97d7dab0800000000000000
+      internalID: -4983277382102833649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_14
+      rect:
+        serializedVersion: 2
+        x: 2770
+        y: 268
+        width: 90
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448e0bbcc007206f0800000000000000
+      internalID: -719889790166570940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_15
+      rect:
+        serializedVersion: 2
+        x: 2963
+        y: 268
+        width: 91
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd4f503960e64c20800000000000000
+      internalID: 3190484128426315213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_16
+      rect:
+        serializedVersion: 2
+        x: 3157
+        y: 268
+        width: 91
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdf2c0dc9d0fdab0800000000000000
+      internalID: -4981247695679980033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_17
+      rect:
+        serializedVersion: 2
+        x: 3351
+        y: 268
+        width: 91
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dcba81643f0f0cd0800000000000000
+      internalID: -2589834543065547560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_18
+      rect:
+        serializedVersion: 2
+        x: 3545
+        y: 268
+        width: 91
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86acd3df1e736a590800000000000000
+      internalID: -7663376272168465816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_19
+      rect:
+        serializedVersion: 2
+        x: 3740
+        y: 268
+        width: 90
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108a9fb4374ddd0c0800000000000000
+      internalID: -4549246456913352703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_20
+      rect:
+        serializedVersion: 2
+        x: 3933
+        y: 268
+        width: 90
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb85c97ab743e2f70800000000000000
+      internalID: 9164319997443201214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_21
+      rect:
+        serializedVersion: 2
+        x: 4128
+        y: 268
+        width: 90
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17bacb7d99ce86800800000000000000
+      internalID: 605994295374949233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_22
+      rect:
+        serializedVersion: 2
+        x: 4321
+        y: 268
+        width: 91
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4644deadc72f64920800000000000000
+      internalID: 2974331221987640420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_23
+      rect:
+        serializedVersion: 2
+        x: 4516
+        y: 268
+        width: 90
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458b887d56d1f41f0800000000000000
+      internalID: -1058595064163813292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_24
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 9
+        width: 91
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9992c6fbb6cc4d730800000000000000
+      internalID: 4023065130293799321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_25
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 9
+        width: 91
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407a14d3b1e958d50800000000000000
+      internalID: 6738966257258833668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_26
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 9
+        width: 90
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce72546057195ee0800000000000000
+      internalID: -1271959785707503927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_27
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 9
+        width: 91
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead7d41905e2dd670800000000000000
+      internalID: 8565052989898587566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_28
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 9
+        width: 90
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3132956a4c8860b0800000000000000
+      internalID: -5735179874296778435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_29
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 9
+        width: 90
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2db5bcbdb3ab970800000000000000
+      internalID: 8771389039453131519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 9
+        width: 91
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103dc4584c0f99b40800000000000000
+      internalID: 5447649951121986305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 9
+        width: 90
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b386e063513dd60800000000000000
+      internalID: 7913692292134222745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 9
+        width: 90
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240a59797c86c6d20800000000000000
+      internalID: 3273106235642454082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 9
+        width: 90
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0fdb85b974f09c0800000000000000
+      internalID: -3958866814901030711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1993
+        y: 9
+        width: 91
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8a54b9918123ec0800000000000000
+      internalID: -3588779454802581257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_35
+      rect:
+        serializedVersion: 2
+        x: 2187
+        y: 9
+        width: 90
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83beab4f2c1573c50800000000000000
+      internalID: 6644869672979852088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_36
+      rect:
+        serializedVersion: 2
+        x: 2382
+        y: 9
+        width: 90
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b56e0bb14cbbb60800000000000000
+      internalID: 7763014005914229555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_37
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 9
+        width: 90
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8c33c14016848a0800000000000000
+      internalID: -6320695406733571864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_38
+      rect:
+        serializedVersion: 2
+        x: 2770
+        y: 9
+        width: 90
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b8193dccb434e50800000000000000
+      internalID: 6792356006099782500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_39
+      rect:
+        serializedVersion: 2
+        x: 2963
+        y: 9
+        width: 91
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045b25297789a5940800000000000000
+      internalID: 5285704751996122432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_40
+      rect:
+        serializedVersion: 2
+        x: 3157
+        y: 9
+        width: 91
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2a44ff1bc081460800000000000000
+      internalID: 7212528761865282220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_41
+      rect:
+        serializedVersion: 2
+        x: 3351
+        y: 9
+        width: 91
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3611a056832dd86f0800000000000000
+      internalID: -680656829007916701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_42
+      rect:
+        serializedVersion: 2
+        x: 3545
+        y: 9
+        width: 91
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6661229d03398860800000000000000
+      internalID: 7532607985133119083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_43
+      rect:
+        serializedVersion: 2
+        x: 3740
+        y: 9
+        width: 90
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15786ab533617eaf0800000000000000
+      internalID: -367300434770622639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_44
+      rect:
+        serializedVersion: 2
+        x: 3933
+        y: 9
+        width: 90
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d11a656f73e76c0800000000000000
+      internalID: -4143813075979395752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_45
+      rect:
+        serializedVersion: 2
+        x: 4128
+        y: 9
+        width: 90
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a787c106c39fd1d50800000000000000
+      internalID: 6709793057557739642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_46
+      rect:
+        serializedVersion: 2
+        x: 4321
+        y: 9
+        width: 91
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605041211bd0db6d0800000000000000
+      internalID: -2973205124830984954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame sheet_47
+      rect:
+        serializedVersion: 2
+        x: 4516
+        y: 9
+        width: 90
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011603d90ebd50ed0800000000000000
+      internalID: -2448309064649645808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      flame sheet_0: 8149888976600433371
+      flame sheet_1: 6008740534268527079
+      flame sheet_10: 35924470165095905
+      flame sheet_11: 3197293443013406957
+      flame sheet_12: 9068832247141615052
+      flame sheet_13: -4983277382102833649
+      flame sheet_14: -719889790166570940
+      flame sheet_15: 3190484128426315213
+      flame sheet_16: -4981247695679980033
+      flame sheet_17: -2589834543065547560
+      flame sheet_18: -7663376272168465816
+      flame sheet_19: -4549246456913352703
+      flame sheet_2: 6000534434752317245
+      flame sheet_20: 9164319997443201214
+      flame sheet_21: 605994295374949233
+      flame sheet_22: 2974331221987640420
+      flame sheet_23: -1058595064163813292
+      flame sheet_24: 4023065130293799321
+      flame sheet_25: 6738966257258833668
+      flame sheet_26: -1271959785707503927
+      flame sheet_27: 8565052989898587566
+      flame sheet_28: -5735179874296778435
+      flame sheet_29: 8771389039453131519
+      flame sheet_3: -8436876148523587623
+      flame sheet_30: 5447649951121986305
+      flame sheet_31: 7913692292134222745
+      flame sheet_32: 3273106235642454082
+      flame sheet_33: -3958866814901030711
+      flame sheet_34: -3588779454802581257
+      flame sheet_35: 6644869672979852088
+      flame sheet_36: 7763014005914229555
+      flame sheet_37: -6320695406733571864
+      flame sheet_38: 6792356006099782500
+      flame sheet_39: 5285704751996122432
+      flame sheet_4: 4641870284455427954
+      flame sheet_40: 7212528761865282220
+      flame sheet_41: -680656829007916701
+      flame sheet_42: 7532607985133119083
+      flame sheet_43: -367300434770622639
+      flame sheet_44: -4143813075979395752
+      flame sheet_45: 6709793057557739642
+      flame sheet_46: -2973205124830984954
+      flame sheet_47: -2448309064649645808
+      flame sheet_5: 1488969036196804793
+      flame sheet_6: -6976337170990342616
+      flame sheet_7: -6324104122862453850
+      flame sheet_8: -3624158915901781250
+      flame sheet_9: 7396122293939525573
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

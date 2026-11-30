@@ -1675,7 +1675,7 @@ MonoBehaviour:
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
-  m_ScreenMatchMode: 0
+  m_ScreenMatchMode: 1
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
@@ -1691,7 +1691,7 @@ Canvas:
   m_GameObject: {fileID: 443187036}
   m_Enabled: 1
   serializedVersion: 3
-  m_RenderMode: 1
+  m_RenderMode: 0
   m_Camera: {fileID: 486478414}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
@@ -2200,6 +2200,7 @@ MonoBehaviour:
   sceneName: MainMenu
   blackCanvas: {fileID: 683336275}
   blackImg: {fileID: 1925721475}
+  fadeOutDuration: 3
 --- !u!4 &507162432
 Transform:
   m_ObjectHideFlags: 0
@@ -2225,6 +2226,7 @@ GameObject:
   m_Component:
   - component: {fileID: 530580471}
   - component: {fileID: 530580470}
+  - component: {fileID: 530580472}
   m_Layer: 0
   m_Name: Track 2 (Loop)
   m_TagString: Untagged
@@ -2245,7 +2247,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 318ed213dfe342d4db41c7f9b1442281, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -2344,6 +2346,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &530580472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 530580469}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57a2bb0f750cd2d48976ce6d3bab55e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioFadeController
+  fadeInDuration: 4
+  fadeOutDuration: 2
+  targetVolume: 1
 --- !u!1 &535210250
 GameObject:
   m_ObjectHideFlags: 0
@@ -2795,7 +2812,7 @@ Transform:
   m_GameObject: {fileID: 620773172}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.859, y: 2.409, z: 0}
+  m_LocalPosition: {x: -0.25, y: -2.47, z: 0}
   m_LocalScale: {x: 0.9316377, y: 0.9316377, z: 0.9316377}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -3953,8 +3970,8 @@ Transform:
   m_GameObject: {fileID: 904723094}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.859, y: -2.48, z: 0}
-  m_LocalScale: {x: 0.9316377, y: 0.9316377, z: 0.9316377}
+  m_LocalPosition: {x: 5.8738, y: -2.48, z: 0}
+  m_LocalScale: {x: 1.1684288, y: 1.1684288, z: 1.1684288}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1274117368}
@@ -4008,7 +4025,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8419024768148562069, guid: c4e1c851ae69d6c4cb312366a2b5d101, type: 3}
+  m_Sprite: {fileID: 7690373456965688501, guid: 85fe60611c3ba7f4c851fa6a32203d33, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_FlipX: 0
   m_FlipY: 0
@@ -5014,6 +5031,18 @@ MonoBehaviour:
         m_TargetAssemblyTypeName: SceneController, Assembly-CSharp
         m_MethodName: SetScene
         m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Credits
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 530580472}
+        m_TargetAssemblyTypeName: AudioFadeController, Assembly-CSharp
+        m_MethodName: FadeOut
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -6976,7 +7005,7 @@ MonoBehaviour:
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
-  m_ScreenMatchMode: 0
+  m_ScreenMatchMode: 1
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
@@ -7644,8 +7673,8 @@ Transform:
   m_GameObject: {fileID: 1975139850}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.22, y: -2.45, z: 0}
-  m_LocalScale: {x: 0.9316377, y: 0.9316377, z: 0.9316377}
+  m_LocalPosition: {x: 5.89, y: 2.4, z: 0}
+  m_LocalScale: {x: 1.1625, y: 1.1625, z: 1.1625}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1274117368}
@@ -7699,12 +7728,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1192843865154028290, guid: 0c3efbc9feaf4d0458c15e26c04761cb, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 0c3efbc9feaf4d0458c15e26c04761cb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 5.05, y: 4.07}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -8186,7 +8215,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 43c40b752e55bb748b01372bfef80138, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AHAKuo.Signalia.LocalizationStandalone.Internal.LanguageSwitcher
-  languageCode: kio
+  languageCode: ar
   switchTiming: 0
   savePreference: 1
 --- !u!1 &2048735310

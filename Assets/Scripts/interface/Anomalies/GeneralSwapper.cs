@@ -30,7 +30,7 @@ public class GeneralSwapper : AnomalyBase
         }
     }
 
-    void Start()
+    void Awake()
     {
         SetAnomalyName();
     }

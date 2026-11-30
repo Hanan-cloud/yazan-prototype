@@ -15,9 +15,12 @@ public class RavenScream : AnomalyBase
     private int screamCount;
     private Coroutine screamCoroutine;
 
-    void Start()
+    void Awake()
     {
         SetAnomalyName();
+    }
+    void Start()
+    {
         StartCoroutine(ScreamRoutine());
     }
 

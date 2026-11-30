@@ -5,7 +5,7 @@ public class BoxAnomaly : AnomalyBase
 
 
     [SerializeField] Animator animator;
-    void Start()
+    void Awake()
     {
         SetAnomalyName();
     }

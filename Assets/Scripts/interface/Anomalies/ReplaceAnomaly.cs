@@ -7,11 +7,15 @@ public class ReplaceAnomaly : AnomalyBase
     [SerializeField] GameObject originalObject;
     [SerializeField] GameObject anomalyObject;
 
+
+    void Awake()
+    {
+        SetAnomalyName();
+    }
     private void Start()
     {
         anomalyObject.SetActive(false);
 
-        SetAnomalyName();
     }
     public override void SetAnomaly()
     {

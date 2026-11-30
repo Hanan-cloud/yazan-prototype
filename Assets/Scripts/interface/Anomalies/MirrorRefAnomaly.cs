@@ -5,9 +5,13 @@ public class MirrorRefAnomaly : AnomalyBase
 
     [SerializeField] GameObject mirrorRef;
 
-    private void Start()
+    void Awake()
     {
         SetAnomalyName();
+    }
+    private void Start()
+{        mirrorRef.SetActive(true);
+
     }
 
     public  override void ResetAnomaly()

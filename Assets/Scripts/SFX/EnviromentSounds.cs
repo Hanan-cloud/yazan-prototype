@@ -113,7 +113,7 @@ public class EnviromentSounds : MonoBehaviour
                     AudioClip clip = currentClips[
                         Random.Range(0, currentClips.Count)
                     ];
-                    Debug.Log($"Playing ambient clip: {clip.name}");
+                    //Debug.Log($"Playing ambient clip: {clip.name}");
                     currentAudioSource.PlayOneShot(clip);
                 }
             }

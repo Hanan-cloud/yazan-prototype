@@ -10,6 +10,7 @@ public class SceneController : MonoBehaviour
 
     [SerializeField] GameObject blackCanvas;
     [SerializeField] Image blackImg;
+    [SerializeField] float fadeOutDuration = 1f;
 
     private void OnEnable()
     {
@@ -26,7 +27,7 @@ public class SceneController : MonoBehaviour
         blackCanvas.SetActive(true);
         Time.timeScale = 1;
 
-        blackImg.DOFade(1, 1).OnComplete(() => 
+        blackImg.DOFade(1, fadeOutDuration).OnComplete(() => 
             { 
                 //blackCanvas.SetActive(false);
                 SceneManager.LoadScene(sceneName);

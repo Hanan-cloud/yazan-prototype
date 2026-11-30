@@ -4,11 +4,15 @@ public class PopUpAnomaly : AnomalyBase
 {
     [SerializeField] GameObject anomaly;
 
+
+    void Awake()
+    {
+        SetAnomalyName();
+    }
     private void Start()
     {
         anomaly.SetActive(false);
 
-        SetAnomalyName();
     }
     public override void SetAnomaly()
     {

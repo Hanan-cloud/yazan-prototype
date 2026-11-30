@@ -11,7 +11,7 @@ public class GateKeeperInteraction : MonoBehaviour
     Vector3 lastPos;
 
     bool isInRange;
-    bool isTextOpen=false;
+    bool isTextOpen = false;
 
 
     private void Start()
@@ -29,11 +29,12 @@ public class GateKeeperInteraction : MonoBehaviour
 
     void ShowStory()
     {
-        if(PauseMenu.instance.IsStopped) return;
+        if (PauseMenu.instance.IsStopped) return;
 
-        if (isInRange) {
+        if (isInRange)
+        {
 
-            if (isTextOpen==false)
+            if (isTextOpen == false)
             {
                 isTextOpen = true;
                 storyCanvas.SetActive(true);
@@ -66,11 +67,11 @@ public class GateKeeperInteraction : MonoBehaviour
 
         if (playerPos != null)
         {
-           // Debug.Log(isInRange);
+            // Debug.Log(isInRange);
 
 
             float distanceMoved = Vector3.Distance(playerPos.position, lastPos);
-            if (distanceMoved > 0.5f)
+            if (distanceMoved > 0.3f)
             {
                 HideText();
                 distanceMoved = 0f;
@@ -110,7 +111,7 @@ public class GateKeeperInteraction : MonoBehaviour
             isInRange = false;
             playerPos = null;
 
-
+            HideText();
         }
     }
 
