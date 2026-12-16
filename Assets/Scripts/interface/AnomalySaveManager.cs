@@ -41,12 +41,18 @@ void CleanInvalidAnomalyData()
 
     foreach (string key in data.Keys)
     {
-        // Check if key is a valid anomaly name
-        if (!Enum.TryParse(key, out AnomalyList result) ||
-            !Enum.IsDefined(typeof(AnomalyList), result))
+        // ارفض أي مفتاح يكون عبارة عن رقم فقط
+        if (int.TryParse(key, out _))
+        {
+            invalidKeys.Add(key);
+            continue;
+        }
+
+        if (!Enum.TryParse(key, out AnomalyList result) || !Enum.IsDefined(typeof(AnomalyList), result))
         {
             invalidKeys.Add(key);
         }
+
     }
 
     foreach (string key in invalidKeys)
@@ -70,17 +76,22 @@ void CleanInvalidAnomalyData()
 
     }
 
-    void CheckAllAnomaliesDiscovered()
+   void CheckAllAnomaliesDiscovered()
+{
+    foreach (AnomalyList name in Enum.GetValues(typeof(AnomalyList)))
     {
-        foreach (AnomalyList name in Enum.GetValues(typeof(AnomalyList)))
-        {
-            if (!data.TryGetValue(name.ToString(), out AnomalyData d) || !d.isDiscovered)
-                return;
-        }
+        // Debug.Log($"Checking anomaly {name} for discovery status.");
 
-        if (SteamAchWatcher.instance != null)
-            SteamAchWatcher.instance.AllAnomaliesDiscovered();
+        if (!data.TryGetValue(name.ToString(), out AnomalyData d) || d == null || !d.isDiscovered)
+        {
+            // Debug.Log($"Anomaly {name} is not discovered yet.");
+            return;
+        }
     }
+
+    if (SteamAchWatcher.instance != null)
+        SteamAchWatcher.instance.AllAnomaliesDiscovered();
+}
 
     void SaveAllDic(Dictionary<string, AnomalyData> d)
     {

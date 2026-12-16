@@ -1,12 +1,17 @@
-
+using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.UI;
 using UnityEngine.UI;
 
 public class LanguageSelectionManager : MonoBehaviour
 {
+    [SerializeField] private InputActionReference ConfirmLanguageAction;
+    [SerializeField] private InputSystemUIInputModule uiInputModule;
+
     [Header("Canvases")]
     [SerializeField] private GameObject languageCanvas;
     [SerializeField] private CanvasGroup languageCanvasGroup;
@@ -22,17 +27,41 @@ public class LanguageSelectionManager : MonoBehaviour
     [SerializeField] private UnityEvent onConfirmLanguage;
 
     [Header("Fade Settings")]
-    [SerializeField] private float fadeDuration = 0.5f;
+    [SerializeField] private float fadeDuration = 0.2f;
 
     private const string LanguageSelectedKey = "LanguageSelectedOnStart";
 
     private bool isTransitioning = false;
 
+    bool isConfirmed = false;
+
+    private void OnEnable()
+    {
+        if (ConfirmLanguageAction != null)
+        {
+            ConfirmLanguageAction.action.Enable();
+            ConfirmLanguageAction.action.performed += OnConfirmLanguagePerformed;
+        }
+    }
+
+    private void OnDisable()
+    {
+        if (ConfirmLanguageAction != null)
+        {
+            ConfirmLanguageAction.action.performed -= OnConfirmLanguagePerformed;
+            ConfirmLanguageAction.action.Disable();
+        }
+    }
+
+    private void OnConfirmLanguagePerformed(InputAction.CallbackContext context)
+    {
+        ConfirmLanguage();
+    }
+
     private void Start()
     {
         if (PlayerPrefs.GetInt(LanguageSelectedKey, 0) == 0)
         {
-            // First time: Show language selection
             languageCanvas.SetActive(true);
             mainMenuCanvas.SetActive(false);
 
@@ -40,11 +69,11 @@ public class LanguageSelectionManager : MonoBehaviour
             languageCanvasGroup.interactable = true;
             languageCanvasGroup.blocksRaycasts = true;
 
+            SetNavigationEnabled(false);
             StartCoroutine(SetSelectedButton(languageSelectedButton));
         }
         else
         {
-            // Returning player: Show main menu
             languageCanvas.SetActive(false);
             mainMenuCanvas.SetActive(true);
 
@@ -52,20 +81,20 @@ public class LanguageSelectionManager : MonoBehaviour
             mainMenuCanvasGroup.interactable = true;
             mainMenuCanvasGroup.blocksRaycasts = true;
 
+            SetNavigationEnabled(true);
             StartCoroutine(SetSelectedButton(startButton));
+isConfirmed = true;
         }
     }
 
-    // Call this function from your Confirm / Continue button
     public void ConfirmLanguage()
-    {
+    {if (isConfirmed) return;
+        isConfirmed = true;
         if (isTransitioning)
             return;
 
-        // Apply the selected language
         onConfirmLanguage?.Invoke();
 
-        // Save that the player has selected a language
         PlayerPrefs.SetInt(LanguageSelectedKey, 1);
         PlayerPrefs.Save();
 
@@ -76,13 +105,11 @@ public class LanguageSelectionManager : MonoBehaviour
     {
         isTransitioning = true;
 
-        // Fade out language canvas
         yield return StartCoroutine(FadeCanvas(
             languageCanvasGroup, 1f, 0f));
 
         languageCanvas.SetActive(false);
 
-        // Show main menu
         mainMenuCanvas.SetActive(true);
 
         mainMenuCanvasGroup.alpha = 0f;
@@ -95,10 +122,23 @@ public class LanguageSelectionManager : MonoBehaviour
         mainMenuCanvasGroup.interactable = true;
         mainMenuCanvasGroup.blocksRaycasts = true;
 
-        // Select Start button
+        SetNavigationEnabled(true);
         yield return StartCoroutine(SetSelectedButton(startButton));
 
         isTransitioning = false;
+
+        gameObject.SetActive(false);
+    }
+
+    private void SetNavigationEnabled(bool enabled)
+    {
+        if (uiInputModule == null || uiInputModule.move == null)
+            return;
+
+        if (enabled)
+            uiInputModule.move.action.Enable();
+        else
+            uiInputModule.move.action.Disable();
     }
 
     private IEnumerator FadeCanvas(CanvasGroup canvasGroup,
@@ -128,9 +168,10 @@ public class LanguageSelectionManager : MonoBehaviour
     {
         yield return null;
 
-        EventSystem.current.SetSelectedGameObject(null);
+        if (EventSystem.current != null)
+            EventSystem.current.SetSelectedGameObject(null);
 
-        if (button != null && button.gameObject.activeInHierarchy)
+        if (button != null && button.gameObject.activeInHierarchy && EventSystem.current != null)
         {
             EventSystem.current.SetSelectedGameObject(button.gameObject);
         }

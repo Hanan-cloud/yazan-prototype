@@ -74,11 +74,37 @@ public void LoadAndCountDiscovered()
         }
     }
 
-    Debug.Log($"Discovered: {discoveredCount}/{totalAnomalies}");
+    
 
+    //Debug.Log($"Discovered: {discoveredCount}/{totalAnomalies}");
+LogNameMismatches();
     UpdateDiscoveredCountText();
 }
 
+
+public void LogNameMismatches()
+{
+    var enumNames = new HashSet<string>(System.Enum.GetNames(typeof(AnomalyList)));
+    var savedKeys = new HashSet<string>(data.Keys);
+
+    // Names present in the Enum but missing in the save data with the exact same name
+    foreach (string name in enumNames)
+    {
+        if (!savedKeys.Contains(name))
+        {
+            Debug.LogWarning($"[In Enum but missing in Save]: {name}");
+        }
+    }
+
+    // Keys present in the save data but missing in the Enum with the exact same name
+    foreach (string key in savedKeys)
+    {
+        if (!enumNames.Contains(key))
+        {
+            Debug.LogWarning($"[In Save but missing in Enum]: {key}");
+        }
+    }
+}
     private void UpdateDiscoveredCountText()
     {
         if (discoveredCountText != null)

@@ -62,10 +62,13 @@ public class SteamAch : MonoBehaviour
         if (!Achievements.TryGetValue(key, out string achId)) return;
 
         if (!SteamUserStats.GetAchievement(achId, out bool achievementCompleted))
+        {
+
             return;
 
-        if (achievementCompleted) return;
+        }
 
+        if (achievementCompleted) return;
         if (SteamUserStats.SetAchievement(achId))
         {
             SteamUserStats.StoreStats();

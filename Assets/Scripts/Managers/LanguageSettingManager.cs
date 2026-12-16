@@ -1,7 +1,6 @@
 using System.Collections.Generic;
 using AHAKuo.Signalia.LocalizationStandalone.Framework;
 using AHAKuo.Signalia.LocalizationStandalone.Internal;
-using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -69,7 +68,7 @@ public class LanguageSettingManager : MonoBehaviour
 
 
 
-    void SetLanguageIndex()
+    public void SetLanguageIndex()
     {
         string currentL = LocalizationRuntime.CurrentLanguageCode;
 

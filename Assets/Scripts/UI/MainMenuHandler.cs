@@ -22,7 +22,6 @@ public class MainMenuHandler : MonoBehaviour
             cancelAction.action.performed += OnCancelPerformed;
         }
 
-                Debug.Log($"Cancel enabled: {cancelAction.action.enabled}");
 
     }
 

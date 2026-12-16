@@ -43,6 +43,7 @@ public class SteamAchWatcher : MonoBehaviour
 
         if (SteamManager.Initialized && SteamAch.instance != null)
         allAnomaliesAchGiven = SteamAch.instance.IsAchieved(SteamAch.AchievKey.AllAnomalies);
+        //Debug.Log($"allAnomaliesAchGiven: {allAnomaliesAchGiven}");
 
     }
 
@@ -84,20 +85,23 @@ public class SteamAchWatcher : MonoBehaviour
 [ContextMenu("All anomaly ach")]
 public void AllAnomaliesDiscovered()
 {
-    // if (allAnomaliesAchGiven) return;
-    // if (!SteamManager.Initialized) return;
+    if (allAnomaliesAchGiven) return;
+    if (!SteamManager.Initialized) return;
 
-    // //SteamAch.instance.SetAchievment(SteamAch.AchievKey.AllAnomalies);
-    // allAnomaliesAchGiven = true;
+    SteamAch.instance.SetAchievment(SteamAch.AchievKey.AllAnomalies);
+    allAnomaliesAchGiven = true;
 }
-    [ContextMenu("check")]
 
-    public void check()
-    {
 
-        //SteamAch.instance.Checkkkk(SteamAch.AchievKey.AllAnomalies);
 
-    }
+
+    // [ContextMenu("check")]
+    // public void check()
+    // {
+
+    //     //SteamAch.instance.Checkkkk(SteamAch.AchievKey.AllAnomalies);
+
+    // }
 
     [ContextMenu("clear All anomaly ach")]
     public void ClearAllAnomaliesDiscovered()

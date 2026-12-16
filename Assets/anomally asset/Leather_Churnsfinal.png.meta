@@ -1,0 +1,477 @@
+fileFormatVersion: 2
+guid: 7d1caa16a9c7d1e4cb2bcccaba09cf8a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1199837087459267018
+    second: Leather_Churnsfinal_0
+  - first:
+      213: -1990534431636710186
+    second: Leather_Churnsfinal_1
+  - first:
+      213: 7809522735042337673
+    second: Leather_Churnsfinal_2
+  - first:
+      213: -8700071413638268642
+    second: Leather_Churnsfinal_3
+  - first:
+      213: 4492270307615988724
+    second: Leather_Churnsfinal_4
+  - first:
+      213: 5559182541206102306
+    second: Leather_Churnsfinal_5
+  - first:
+      213: -3946662414834366784
+    second: Leather_Churnsfinal_6
+  - first:
+      213: 9061974763724711222
+    second: Leather_Churnsfinal_7
+  - first:
+      213: 5929615718728881138
+    second: Leather_Churnsfinal_8
+  - first:
+      213: -2380766234748907234
+    second: Leather_Churnsfinal_9
+  - first:
+      213: -2163038559760604785
+    second: Leather_Churnsfinal_10
+  - first:
+      213: 1874474525618929689
+    second: Leather_Churnsfinal_11
+  - first:
+      213: 8138756145825506220
+    second: Leather_Churnsfinal_12
+  - first:
+      213: -2423399829223038360
+    second: Leather_Churnsfinal_13
+  - first:
+      213: 4214200576478421976
+    second: Leather_Churnsfinal_14
+  - first:
+      213: -1614698725889288159
+    second: Leather_Churnsfinal_15
+  - first:
+      213: 6141853317696199363
+    second: Leather_Churnsfinal_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Leather_Churnsfinal_2
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 404
+        width: 61
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b19870d8ff06c60800000000000000
+      internalID: 7809522735042337673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leather_Churnsfinal_3
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 438
+        width: 94
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e197f8de423234780800000000000000
+      internalID: -8700071413638268642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leather_Churnsfinal_6
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 226
+        width: 28
+        height: 140
+      alignment: 9
+      pivot: {x: 0.4695086, y: 0.9874804}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6896ba173aa39c0800000000000000
+      internalID: -3946662414834366784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leather_Churnsfinal_7
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 52
+        width: 265
+        height: 355
+      alignment: 9
+      pivot: {x: 0.4812265, y: 0.98583007}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635ad53090a92cd70800000000000000
+      internalID: 9061974763724711222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leather_Churnsfinal_8
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 7
+        width: 231
+        height: 412
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f35869641a3a4250800000000000000
+      internalID: 5929615718728881138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leather_Churnsfinal_9
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 22
+        width: 126
+        height: 399
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e111c8c29b1d5fed0800000000000000
+      internalID: -2380766234748907234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leather_Churnsfinal_11
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 330
+        width: 10
+        height: 21
+      alignment: 9
+      pivot: {x: 0.4871338, y: 0.92150587}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910090056a8730a10800000000000000
+      internalID: 1874474525618929689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leather_Churnsfinal_12
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 249
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3e479f79ba2f070800000000000000
+      internalID: 8138756145825506220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leather_Churnsfinal_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 7
+        width: 469
+        height: 477
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f16bc2b650b99a4d90ae30cb7dced47
+      internalID: 1199837087459267018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leather_Churnsfinal_1
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 7
+        width: 468
+        height: 477
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dd15086ee04e194c98b044ccaa14a47
+      internalID: -1990534431636710186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leather_Churnsfinal_13
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 9
+        width: 125
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccf3ec8ff74a17e42842cccdbaaec3b0
+      internalID: -2423399829223038360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Leather_Churnsfinal_14
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 105
+        width: 30
+        height: 68
+      alignment: 9
+      pivot: {x: 0.6188273, y: 0.9559943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44cb9be713115434da0a68e55806e3a3
+      internalID: 4214200576478421976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 450c51e2c926e744abf7ba4647a317dc
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Leather_Churnsfinal_0: 1199837087459267018
+      Leather_Churnsfinal_1: -1990534431636710186
+      Leather_Churnsfinal_10: -2163038559760604785
+      Leather_Churnsfinal_11: 1874474525618929689
+      Leather_Churnsfinal_12: 8138756145825506220
+      Leather_Churnsfinal_13: -2423399829223038360
+      Leather_Churnsfinal_14: 4214200576478421976
+      Leather_Churnsfinal_15: -1614698725889288159
+      Leather_Churnsfinal_16: 6141853317696199363
+      Leather_Churnsfinal_2: 7809522735042337673
+      Leather_Churnsfinal_3: -8700071413638268642
+      Leather_Churnsfinal_4: 4492270307615988724
+      Leather_Churnsfinal_5: 5559182541206102306
+      Leather_Churnsfinal_6: -3946662414834366784
+      Leather_Churnsfinal_7: 9061974763724711222
+      Leather_Churnsfinal_8: 5929615718728881138
+      Leather_Churnsfinal_9: -2380766234748907234
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

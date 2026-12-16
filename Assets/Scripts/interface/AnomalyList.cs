@@ -29,7 +29,15 @@ public enum AnomalyList
     FootprintsTrail,
     // == Ruins
     RedEyes,
-    InfantCry
+    InfantCry,
+    WellHands,
+    SnakeRope,
+    // == not organized anomaly
+    DeformedRabbit,
+    MeOwl,
+    HairStrands,
+    LeatherChurnAnimal,
+    LeatherChurnSwing,
 
 
 }

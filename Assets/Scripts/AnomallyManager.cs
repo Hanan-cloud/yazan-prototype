@@ -69,7 +69,6 @@ public class AnomallyManager : MonoBehaviour
 
         SelectCandidates();
 
-        print("anomaly count: "+anomalies.Count);
 
     }
 
@@ -95,10 +94,10 @@ public class AnomallyManager : MonoBehaviour
     // 4- retrive saved data
 void CallAllSavedAnomalyData(IAnomaly anomaly)
 {
-    Debug.Log(
-        $"Anomaly: {anomaly.AnomalyName} | " +
-        $"Numeric Value: {(int)anomaly.AnomalyName}"
-    );
+    // Debug.Log(
+    //     $"Anomaly: {anomaly.AnomalyName} | " +
+    //     $"Numeric Value: {(int)anomaly.AnomalyName}"
+    // );
 
     anomaly.SetSavedData(
         AnomalySaveManager.instance.GetData(anomaly.AnomalyName.ToString())
@@ -251,7 +250,7 @@ void CallAllSavedAnomalyData(IAnomaly anomaly)
             if(anomalyRunCounter > 8 && UnityEngine.Random.value < 0.6f )
             {
                 SetDiscoverdAnomaly();
-                Debug.Log($"<color=green> CHOOSE FROM => anomalyRunConter </color>");
+              //  Debug.Log($"<color=green> CHOOSE FROM => anomalyRunConter </color>");
 
             }
             else

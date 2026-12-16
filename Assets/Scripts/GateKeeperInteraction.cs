@@ -18,7 +18,7 @@ public class GateKeeperInteraction : MonoBehaviour
     {
         isInRange = false;
         InputManager.Instance.InteractionEvent += ShowStory;
-        interactionButton.SetActive(false);
+       // interactionButton.SetActive(false);
     }
 
     private void OnDisable()
@@ -106,12 +106,13 @@ public class GateKeeperInteraction : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
+                HideText();
             interactionButton.SetActive(false);
 
             isInRange = false;
             playerPos = null;
 
-            HideText();
+        
         }
     }
 
