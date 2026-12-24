@@ -37,6 +37,11 @@ MonoBehaviour:
     assemblyNames:
     - Assembly-CSharp
     - Assembly-CSharp-firstpass
+    - Flock.Runtime
+    - Flock.Samples.QuickStart
+    - Flock.Samples.Shop
+    - Protokite.Playtest
+    - Protokite.Playtest.Samples
     - ScreenRecorder.Runtime
     showAdvancedSettings: 0
   addMgrToSceneAutomatically: 0

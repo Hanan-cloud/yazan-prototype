@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4ea2c8da97c82e4b22a3c92ab2669dc, type: 3}
+  m_Name: FlockConfig
+  m_EditorClassIdentifier: Flock.Runtime::Flock.Config.FlockConfigAsset
+  apiUrl: https://api-flock.qwacks.com
+  apiKey: flock_702717ca64ae51848efccb3d604adc8be618f3587ddb61ae7d4c2b28204f3eb7
+  gameId: 'Yazan: Lost Child'
+  gameVersion: 1.0.0-dev
+  gameVersionId: 01MAHWS2PTT41M932XJAVM01FT
+  generatedCodePath: Assets/Flock/Generated
+  enableDebugLogs: 0
+  analyticsEnabled: 1
+  analyticsAutoStartSession: 1
+  analyticsAutoEndOnQuit: 1
+  analyticsSessionTimeout: 30
+  analyticsHeartbeatInterval: 60
+  analyticsBounceThreshold: 10
+  analyticsPersistSession: 1
+  analyticsTrackFps: 1
+  analyticsSendDefaultEvents: 1
+  analyticsFpsSampleInterval: 1
+  analyticsRequireExplicitConsent: 0
+  analyticsCaptureExceptions: 1
+  analyticsExceptionRepeatWindow: 60
+  analyticsCacheFailedEvents: 1
+  analyticsMaxCachedEvents: 1000
+  analyticsCacheFlushBatchSize: 50
+  analyticsEventBufferFlushInterval: 10
+  enableAssetCache: 1
+  assetCacheDirectory: 
+  assetCacheMaxSizeMB: 100
+  assetDownloadTimeoutSeconds: 0
+  assetDownloadRetryCount: 3
+  enableOfflineCache: 1
+  offlineCacheDirectory: 
+  retryMaxRetries: 3
+  retryUseJitter: 1
+  httpTimeoutSeconds: 30
+  partyRefreshSeconds: 10
+  autoInitializeOnLoad: 1
+  playModeGuardEnabled: 1
+  failBuildIfVersionUnresolved: 1

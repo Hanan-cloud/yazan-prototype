@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+using System.Collections.Generic;
 public class GateKeeperCanvasIntro : MonoBehaviour
 {
 
@@ -14,6 +15,9 @@ public class GateKeeperCanvasIntro : MonoBehaviour
 
     private void Start()
     {
+
+
+
         if (storyCanvas != null)
         {
             storyCanvas.SetActive(true);
@@ -34,6 +38,9 @@ public class GateKeeperCanvasIntro : MonoBehaviour
             InputManager.Instance.InteractionEvent += DismissOpeningStory;
             
         }
+
+
+
     }
 
 
@@ -75,6 +82,8 @@ public class GateKeeperCanvasIntro : MonoBehaviour
         isStoryDismissed = true;
         isPlayerInside = false;
 
+
+
         if (storyCanvas != null)
         {
             storyCanvas.SetActive(false);
@@ -91,5 +100,7 @@ public class GateKeeperCanvasIntro : MonoBehaviour
         }
         npcInteractionCanvas.SetActive(false);
         gameObject.SetActive(false);
+
+
     }
 }

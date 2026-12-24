@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81a0e1bfbb7beff60e64addfdb7f709d, type: 3}
+  m_Name: ProtokitePlaytestSettings
+  m_EditorClassIdentifier: Protokite.Playtest::Protokite.Playtest.ProtokitePlaytestSettings
+  playtestingEnabled: 1
+  protokiteApiUrl: https://api-protokite.qwacks.com
+  playtestId: 01MAJ490RCA4RX9N3Z95B9ZVMK
+  resolvedPlaytestVersionId: 01MAJ490RCA4RX9N3Z95B9ZVMK
+  resolvedFromPlaytestId: 01MAJ490RCA4RX9N3Z95B9ZVMK
+  resolvedWithFlockSettings: 3edab58bec977f3bec2757bb
+  startSessionAndRecordingAutomatically: 1
+  sessionLengthMinutes: 10
+  startSessionTimerAutomatically: 1
+  showSessionTimer: 1
+  sessionTimerPosition: 1
+  sessionTimerSize: 1
+  sessionTimerOpacity: 1
+  sessionTimerHideKey: 0
+  textLanguage: 0
+  askThePlayerForPlaytestConsent: 1
+  askForPlaytestConsentOnEveryLaunch: 1
+  feedbackFormKey: 290
+  pauseTheGameWhileTheFormIsOpen: 0
+  feedbackFormLogos: []
+  feedbackFormLogoHeight: 40
+  feedbackFormFooterLogo: {fileID: 0}
+  feedbackFormFooterLogoHeight: 22
+  videoWidth: 1280
+  videoHeight: 720
+  videoFramesPerSecond: 15
+  videoBitrateKbps: 1500
+  allowSoftwareEncoder: 0
+  recordVideoOnAndroid: 1
+  androidVideoLongSide: 1280
+  androidVideoFramesPerSecond: 15
+  androidVideoBitrateKbps: 1500
+  androidAllowSoftwareEncoder: 0
+  slowDownTheRecordingWhenThePhoneIsHot: 1
+  stopTheRecordingBelowBatteryPercent: 15
+  androidRecordingsDiskBudgetMb: 1024
+  maxRecordingMinutes: 60
+  maxRecordingSizeMb: 1536
+  recordingsDiskBudgetMb: 4096
+  hitchFrameTimeMs: 60

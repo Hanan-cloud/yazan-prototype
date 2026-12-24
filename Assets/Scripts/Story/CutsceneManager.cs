@@ -298,8 +298,8 @@ public class CutsceneManager : MonoBehaviour
 
     public IEnumerator EndCutscene()
     {       
-        SteamAchWatcher.instance.SetIntro();
-        SteamAchWatcher.instance.FinishStory();
+        // SteamAchWatcher.instance.SetIntro();
+        // SteamAchWatcher.instance.FinishStory();
         
         music.DOFade(0, 0.5f);
         yield return Fade(1f);

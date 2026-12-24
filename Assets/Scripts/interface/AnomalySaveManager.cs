@@ -89,8 +89,8 @@ void CleanInvalidAnomalyData()
         }
     }
 
-    if (SteamAchWatcher.instance != null)
-        SteamAchWatcher.instance.AllAnomaliesDiscovered();
+    // if (SteamAchWatcher.instance != null)
+    //     SteamAchWatcher.instance.AllAnomaliesDiscovered();
 }
 
     void SaveAllDic(Dictionary<string, AnomalyData> d)

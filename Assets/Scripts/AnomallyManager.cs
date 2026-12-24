@@ -4,6 +4,7 @@ using System.Linq;
 using System;
 
 
+
 public class AnomallyManager : MonoBehaviour
 {
     public static AnomallyManager Instance;
@@ -30,7 +31,7 @@ public class AnomallyManager : MonoBehaviour
     int normalRunCounter = 0;
     const int normalRunMax = 2;
     int forcedAnomalyCounter;
-    int forcedAnomalyCount=3;
+    int forcedAnomalyCount = 3;
 
 
 
@@ -60,7 +61,7 @@ public class AnomallyManager : MonoBehaviour
 
         isFirstRun = true;
         //SetAnomalyDic();
-        isAnomalyRun=false;
+        isAnomalyRun = false;
 
 
         //2- find all anomalies => 3- categorise
@@ -68,6 +69,7 @@ public class AnomallyManager : MonoBehaviour
 
 
         SelectCandidates();
+
 
 
     }
@@ -92,17 +94,17 @@ public class AnomallyManager : MonoBehaviour
 
 
     // 4- retrive saved data
-void CallAllSavedAnomalyData(IAnomaly anomaly)
-{
-    // Debug.Log(
-    //     $"Anomaly: {anomaly.AnomalyName} | " +
-    //     $"Numeric Value: {(int)anomaly.AnomalyName}"
-    // );
+    void CallAllSavedAnomalyData(IAnomaly anomaly)
+    {
+        // Debug.Log(
+        //     $"Anomaly: {anomaly.AnomalyName} | " +
+        //     $"Numeric Value: {(int)anomaly.AnomalyName}"
+        // );
 
-    anomaly.SetSavedData(
-        AnomalySaveManager.instance.GetData(anomaly.AnomalyName.ToString())
-    );
-}
+        anomaly.SetSavedData(
+            AnomalySaveManager.instance.GetData(anomaly.AnomalyName.ToString())
+        );
+    }
 
 
     //5- Select candidates
@@ -247,10 +249,10 @@ void CallAllSavedAnomalyData(IAnomaly anomaly)
 
         if (forcedAnomalyCounter > 0 || randomAnomaly)
         {
-            if(anomalyRunCounter > 8 && UnityEngine.Random.value < 0.6f )
+            if (anomalyRunCounter > 8 && UnityEngine.Random.value < 0.6f)
             {
                 SetDiscoverdAnomaly();
-              //  Debug.Log($"<color=green> CHOOSE FROM => anomalyRunConter </color>");
+                //  Debug.Log($"<color=green> CHOOSE FROM => anomalyRunConter </color>");
 
             }
             else
@@ -259,7 +261,7 @@ void CallAllSavedAnomalyData(IAnomaly anomaly)
                 SetAnomaly();
             }
 
-         
+
 
 
             if (currentAnomaly != null)
@@ -284,7 +286,7 @@ void CallAllSavedAnomalyData(IAnomaly anomaly)
 
 
     }
-    
+
 
 
 
@@ -322,7 +324,7 @@ void CallAllSavedAnomalyData(IAnomaly anomaly)
     {
         foreach (var item in anomalies)
         {
-         //   Debug.Log($"<color=green> {item.AnomalyName} , {item.AppearanceCount} , {item.IsDiscoverd} </color>");
+            //   Debug.Log($"<color=green> {item.AnomalyName} , {item.AppearanceCount} , {item.IsDiscoverd} </color>");
 
 
         }
@@ -348,14 +350,14 @@ void CallAllSavedAnomalyData(IAnomaly anomaly)
         lastAreaSelected = currentAnomaly.AreaName;
 
 
-       // Debug.Log("##anomaly name: " + currentAnomaly.AnomalyName);
+        // Debug.Log("##anomaly name: " + currentAnomaly.AnomalyName);
 
         currentAnomaly.SetAnomaly();
-        
+
 
     }
 
- 
+
     public void ResetAnomaly(bool isWin = false)
     {
         if (currentAnomaly == null) return;
@@ -363,13 +365,13 @@ void CallAllSavedAnomalyData(IAnomaly anomaly)
         if (isWin)
         {
             anomalyRunCounter++;
-          //  Debug.Log($"<color=orange> anomalyRunConter: {anomalyRunCounter} </color>");
+            //  Debug.Log($"<color=orange> anomalyRunConter: {anomalyRunCounter} </color>");
 
             currentAnomaly.UpdateDiscover();
             discoverdAnomaly.Add(currentAnomaly);
-            if (discoverdAnomaly.Count > 0) 
+            if (discoverdAnomaly.Count > 0)
             {
-             //   Debug.Log($"<color=orange> discoverdAnomaly last item {discoverdAnomaly[discoverdAnomaly.Count-1]} </color>");
+                //   Debug.Log($"<color=orange> discoverdAnomaly last item {discoverdAnomaly[discoverdAnomaly.Count-1]} </color>");
 
             }
         }
@@ -377,9 +379,9 @@ void CallAllSavedAnomalyData(IAnomaly anomaly)
         currentAnomaly.ResetAnomaly();
     }
 
- 
 
-   
+
+
 
     bool checkIfAllAnomalyDiscoverd(Dictionary<AnomalyList, bool> dict)
     {
@@ -394,32 +396,32 @@ void CallAllSavedAnomalyData(IAnomaly anomaly)
     }
 
 
-//    GUIStyle style = new GUIStyle();
+    //    GUIStyle style = new GUIStyle();
 
 
-//    void OnGUI()
-//    {
+    //    void OnGUI()
+    //    {
 
-//        style.fontSize = 30;
-//        style.normal.textColor = Color.white;
-//        GUI.Label(
-//           new Rect(20, 60, 300, 50),
-//           "is Anomaly " + isAnomalyRun,
-//           style
-//        );
+    //        style.fontSize = 30;
+    //        style.normal.textColor = Color.white;
+    //        GUI.Label(
+    //           new Rect(20, 60, 300, 50),
+    //           "is Anomaly " + isAnomalyRun,
+    //           style
+    //        );
 
-//     //    GUI.Label(
-//     //  new Rect(20, 60, 300, 50),
-//     //  "normal run counter " + normalRunCounter,
-//     //  style
-//     //   );
+    //     //    GUI.Label(
+    //     //  new Rect(20, 60, 300, 50),
+    //     //  "normal run counter " + normalRunCounter,
+    //     //  style
+    //     //   );
 
 
-//        if (currentAnomaly == null) return;
-//        GUI.Label(
-//            new Rect(20, 130, 300, 50),
-//            "anomaly name " + currentAnomaly.AnomalyName,
-//            style
-//        );
-//    }
+    //        if (currentAnomaly == null) return;
+    //        GUI.Label(
+    //            new Rect(20, 130, 300, 50),
+    //            "anomaly name " + currentAnomaly.AnomalyName,
+    //            style
+    //        );
+    //    }
 }
